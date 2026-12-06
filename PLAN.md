@@ -53,8 +53,8 @@ formater:
   langt slutkort. Logo og AI-mærkning står fast i hjørnet hele vejen, ikke som slutkort.
 - En kode-kontrol afviser en Short, der er under 60 s, slutter på en fade eller hvis sidste og første billede er for
   forskellige.
-- "The 60-Second Market" passer ikke til 60–90 s; forslag til nyt navn: "Market Minute" er også misvisende, så
-  "The Market Room Daily" eller "Today in the Market". Ejeren vælger.
+- "The 60-Second Market" passer ikke til 60–90 s. Forslag: "Today in the Market" eller "The Market Room Daily".
+  Ejeren vælger.
 
 Weekend og amerikanske helligdage: ingen "dagens tal"; ugeoversigt eller en forklaringsvideo, med sidste handelsdag vist.
 
