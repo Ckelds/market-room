@@ -12,3 +12,5 @@ history/
 /*.png
 models
 assets/media/
+node_modules/
+.env

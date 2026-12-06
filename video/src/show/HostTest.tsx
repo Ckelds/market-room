@@ -31,7 +31,7 @@ const DOWN = C.down;
 const FADE = 8; // frames of cross-dissolve between shots
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
-const ease = (t: number) => Easing.bezier(0.33, 0, 0.2, 1)(clamp01(t));
+export const ease = (t: number) => Easing.bezier(0.33, 0, 0.2, 1)(clamp01(t));
 
 // ------------------------------------------------------------------ building blocks
 
@@ -91,7 +91,7 @@ const NameTag: React.FC<{ host: "nolan" | "maya"; env: number[]; frame: number; 
   );
 };
 
-const DemoPill: React.FC<{ label: string; scale?: number }> = ({ label, scale = 1 }) => (
+export const DemoPill: React.FC<{ label: string; scale?: number }> = ({ label, scale = 1 }) => (
   <div
     style={{
       display: "inline-block",
@@ -130,7 +130,7 @@ function captionAt(lines: Line[], t: number) {
   return null;
 }
 
-const Caption: React.FC<{ lines: Line[]; t: number; size: number }> = ({ lines, t, size }) => {
+export const Caption: React.FC<{ lines: Line[]; t: number; size: number }> = ({ lines, t, size }) => {
   const c = captionAt(lines, t);
   if (!c) return null;
   const accent = c.line.speaker === "nolan" ? C.teal : C.amber;
@@ -154,7 +154,7 @@ const Caption: React.FC<{ lines: Line[]; t: number; size: number }> = ({ lines, 
 
 // ------------------------------------------------------------------ graphics (DEMO data only)
 
-const Panel: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
+export const Panel: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
   <div
     style={{
       position: "absolute",
@@ -178,7 +178,7 @@ const Title: React.FC<{ kicker: string; title: string; size?: number }> = ({ kic
   </>
 );
 
-const Disclaimer: React.FC<{ label: string; p: number; size?: number }> = ({ label, p, size = 1 }) => (
+export const Disclaimer: React.FC<{ label: string; p: number; size?: number }> = ({ label, p, size = 1 }) => (
   <>
     <Title kicker="STUDIO TEST" title="Everything here is demo data" size={size} />
     <div style={{ marginTop: 34 * size, opacity: ease(p * 3) }}>
@@ -198,7 +198,7 @@ const Disclaimer: React.FC<{ label: string; p: number; size?: number }> = ({ lab
   </>
 );
 
-const IndexChart: React.FC<{ d: HostTestProps["demo"]; p: number; reveal: number; w: number; h: number; size?: number }> = ({ d, p, reveal, w, h, size = 1 }) => {
+export const IndexChart: React.FC<{ d: HostTestProps["demo"]; p: number; reveal: number; w: number; h: number; size?: number }> = ({ d, p, reveal, w, h, size = 1 }) => {
   const pts = d.index.path;
   const lo = Math.min(...pts) - 0.2;
   const hi = Math.max(...pts) + 0.2;
@@ -231,7 +231,7 @@ const IndexChart: React.FC<{ d: HostTestProps["demo"]; p: number; reveal: number
   );
 };
 
-const Sectors: React.FC<{ d: HostTestProps["demo"]; p: number; reveal: number; w: number; size?: number }> = ({ d, p, reveal, w, size = 1 }) => {
+export const Sectors: React.FC<{ d: HostTestProps["demo"]; p: number; reveal: number; w: number; size?: number }> = ({ d, p, reveal, w, size = 1 }) => {
   const max = Math.max(...d.sectors.map((s) => Math.abs(s[1])));
   const up = d.sectors.filter((s) => s[1] > 0).length;
   const mid = w * 0.42;
@@ -261,7 +261,7 @@ const Sectors: React.FC<{ d: HostTestProps["demo"]; p: number; reveal: number; w
   );
 };
 
-const TitleCard: React.FC<{ size?: number }> = ({ size = 1 }) => (
+export const TitleCard: React.FC<{ size?: number }> = ({ size = 1 }) => (
   <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 22 * size }}>
     <Logo size={110 * size} />
     <Wordmark size={46 * size} />

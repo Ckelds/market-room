@@ -27,13 +27,23 @@ Reply to the owner in Danish. Code, prompts and everything in the videos are in 
 
 - `studio/tts.py` (Kokoro, `speakable()`, `SAY_AS`), `studio/align.py` (Whisper word times), `studio/render.py`,
   `studio/config.py`: copied from greatness-studio; `studio/eodhd.py` from shorts-studio (for phase 3).
+- `studio/lipsync.py`: visemes from Kokoro's own phonemes, spread over Whisper's word times.
+- `studio/poc.py`: phase 1 proof of concept: script lines with behaviour tags (act, look, react, shot), one voice
+  track per host, props for Remotion, render + render times (`out/poc/render-times.txt`).
 - `studio/hosttest.py`: phase 0 test with the owner's photos as camera shots (superseded by the rig PoC).
-- `video/`: Remotion 4.0.548. `src/brand.tsx` (logo, ON AIR), `src/show/` compositions.
+- `video/src/rig/`: the hosts. `geom.ts` (2.5D turn on a sphere), `Head.tsx` (eyes/lids, brows, nose, 9 mouth
+  shapes, painted shading), `characters.tsx` (Nolan and Maya: hair, clothes, colours), `Host.tsx` (layers, forearms,
+  hands: clasp/rest/open/steeple/point).
+- `video/src/set/Studio.tsx`: the studio in layers after the reference images. `video/src/show/Scene.tsx`: camera with
+  per-layer parallax. `behavior.ts`: tags + word times -> pose per frame (gaze, blinks, nods, listening reactions,
+  gestures, breathing), seeded. `Podcast.tsx`: camera planner and the 16:9 and 9:16 compositions.
+- `video/src/brand.tsx` (logo, ON AIR), `src/show/HostTest.tsx` (graphics shared by the compositions).
 
 ## Commands
 
 ```bash
 bash scripts/setup.sh                       # venv, npm, Kokoro model (Whisper downloads itself)
+.venv/bin/python -m studio poc [--skip-voice] [--only 16x9]   # rig proof of concept -> out/poc/
 .venv/bin/python -m studio hosttest         # photo-shot test, 16:9 + 9:16 -> out/hosttest/
 .venv/bin/python -m studio audition         # one line in several Kokoro voices -> out/voice-audition/
 ```
