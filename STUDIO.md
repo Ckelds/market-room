@@ -1,0 +1,147 @@
+# The studio: the owner's YouTube channels
+
+Shared notes for every channel repo and every Claude session that works on one of them. The channels are separate
+repos and are usually worked on in separate sessions; this file is how they stay in step.
+
+- **Read it** before changing anything that could matter to another channel: content rules, disclosure wording,
+  voice and pronunciation, music, motion, thumbnails, upload settings, schedules, costs.
+- **Update it** when you make such a change: add a line to the change log at the bottom (date, what, which repos have
+  it, which still need it as `TODO <repo>`).
+- **Canonical copy:** `Ckelds/shorts-studio/STUDIO.md`. The private channel repos carry an identical copy;
+  money-twins is public and only points here (it must not describe the other channels). The top-level session
+  "Studio (overmappe)" copies this file to the other private repos and works through the `TODO` lines in
+  its daily review. A session that can only see its own repo writes its change log line in its own copy; the
+  top-level session merges it into the canonical copy.
+- **Before work in a repo:** `git pull` its main branch. Work on main, or rebase a branch onto main before merging
+  (a branch cut from an old main silently drops later fixes). Never start the same GitHub Actions run from two
+  sessions; say in the change log which session owns a running job.
+
+## Sessions (who to ask)
+
+Each channel has its own Claude session in the owner's Claude app. Above them sits "Studio (overmappe)", the
+owner's top-level session for all channels and repos: it keeps this file, runs the daily review of every channel,
+starts new channels and passes work to the right channel session.
+A session can message another with `send_message` (find it by title with `list_sessions`). Message another channel's
+session only when it matters there: a change to a shared building block or rule, a fix it should copy, a job you
+own in its repo. Say what changed and where (repo, commit); the receiving session decides and tells the owner. Then
+add the change log line here. Never ask another session to upload, publish, push to a public repo or change secrets.
+
+| Session title | Repo |
+|---|---|
+| Studio (overmappe): all channels, this file, daily review | all repos |
+| Market Rewind | shorts-studio |
+| Youtube Deep Dive Studio | deep-dive-studio |
+| Odd Footnotes | odd-footnotes |
+| Money twins | money-twins (public: send it no private details) |
+| The History of Greatness | greatness-studio |
+| The Market Room | market-room |
+
+## Channels
+
+| Channel | Repo | Format | Schedule | Voice | Upload |
+|---|---|---|---|---|---|
+| Market Rewind | shorts-studio (private) | Shorts only (owner, Dec 2026): 9 data formats + World Race (2 min, 16:9) | several a day, see `.github/workflows/` | Kokoro, several (`config/channels/*.json`) | private |
+| Deep Dive | deep-dive-studio (private) | long 8-15 min, 16:9, animated finance history, plus a Shorts teaser per episode (cold open) | every other day 05:23 UTC for the first month, then 2-3 a week | Kokoro `af_heart` | private only |
+| Odd Footnotes | odd-footnotes (private) | long only (owner): 5-20 min 16:9 with chapters, branch `claude/long-form-v2` (module `studio/oddlong.py`, Shorts code kept), not merged until the owner approves the first long video | workflow disabled; long-form plan: Mon, Wed, Fri | Kokoro `af_bella` | scheduled with a review window |
+| Money Twins | money-twins (PUBLIC) | long only (owner): 5-20 min 16:9, twins Max and Sam, facts computed from EODHD SPY prices; branch `claude/long-videos`, not merged until the owner approves the first long video; daily Shorts workflow disabled | Mon, Wed, Fri 13:47 UTC once merged | Kokoro `bm_fable` | private |
+| The History of Greatness | greatness-studio (private) | long ~10 min 16:9 + 2-3 Shorts per person (owner approved the Wright pilot), real archive photos/film only with a licence register that blocks rendering, facts proven on their pages; plan in `PLAN.md` | phase 1: one long video every 2 weeks, no workflow yet (made in its session) | Kokoro `am_michael` (speed 0.92) | private |
+| The Market Room | market-room (private) | daily two-host AI market podcast (owner's brief, Dec 2026): Market Close 7-12 min 16:9 + 2 own 9:16 Shorts per US trading day; fictional virtual hosts; every number from licensed data with a source id; plan in its `PLAN.md` | phase 0 (planning); then rendered overnight, owner approves in the morning, out ~06:30 ET | Kokoro, two voices (to test) | private, owner approves each |
+| Ember & Moss | red-pandas (local only, no GitHub repo) | AI 3D Shorts (Veo) | paused by the owner | none (no dialogue) | scheduled with a review window |
+
+Owner's voice decision (Dec 2026): stay with Kokoro `af_heart`-quality voices; ElevenLabs was tested (same passage,
+George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secret on the cloud environment
+(api.elevenlabs.io) for tests, never in a repo.
+
+## Rules for every channel
+
+- **One Short a day** on Deep Dive, Odd Footnotes and Money Twins (owner, December 2026; Market Rewind already posts several a day). Shorts are uploaded private with a publish time about 24 hours later, so the owner can stop each one; full long videos stay private until the owner publishes. Find the matching long video on the channel by title (no ids by hand); the Shorts "related video" field has no API, the owner sets it in Studio.
+- **Claude runs on the owner's Claude Max subscription** (owner, December 2026, all channels): GitHub Actions calls headless Claude Code (`llm.py` backend `cli`, run in an empty temp folder) with the secret `CLAUDE_CODE_OAUTH_TOKEN` (one token from `claude setup-token`, the same value in every repo). The workflow unsets `ANTHROPIC_API_KEY` when the token is there; the API key secret has been deleted (Dec 2026).
+- **Web research only in the Claude app** (owner, December 2026, all channels): research with web search is done in the Claude sessions (the owner's subscription) and committed to the repo; GitHub Actions uses the Anthropic API key only to write from research files already in the repo, and skips a run when none is waiting. Data downloads (EODHD, FRED, World Bank, Finnhub) are not research and stay in Actions.
+- The owner is Danish: reply in Danish. Code, prompts and everything in the videos are in English.
+- Never invent numbers, quotes, causes or sources; every figure traces to a cited fact or downloaded data. Finance
+  content describes what happened: no advice, predictions or hype.
+- No clips, faces or cloned voices of real people, no news footage, no copyrighted music. Cartoon people are generic
+  roles. Genre inspiration only: never copy another creator's characters, names, scripts, voice, art or titles.
+- A human approves every video: automated uploads are private, or scheduled with a review window where the repo says
+  so (daily Shorts: about 24 hours). Never publish instantly.
+- Disclose AI: `containsSyntheticMedia` plus a description line that says the video was made "with AI assistance"
+  (never a model or vendor name) and reviewed by a human.
+- Secrets: API keys live only in GitHub secrets (the owner adds them) or as cloud-environment network secrets. Never
+  print keys or URLs that contain them (EODHD and Pixabay take the key as a query parameter), never store the
+  Anthropic key in the cloud environment, never put the owner's personal details in requests to outside services,
+  never commit secrets, EODHD price data, unapproved videos or personal details to the public money-twins repo.
+- The owner creates repos and secrets; do not work around a blocked `gh repo create`, a denied push or a download
+  that a site refuses.
+- Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`, with the session's attribution
+  lines; no model names in repo files.
+
+## Shared building blocks (keep them in step)
+
+- **Voice:** Kokoro (kokoro-onnx) through `speakable()` in `studio/tts.py`; word times from faster-whisper.
+  Pronunciation fixes go in `SAY_AS` (word -> spelling the voice says right). A fix found in one channel goes into
+  every channel's `SAY_AS`.
+- **Music and sound:** code-made music bed (`studio/music.py`), whooshes on cuts; Odd Footnotes also has cued pops and
+  booms (`_sfx_events`), the model for the others.
+- **Video:** Remotion 4.0.548; in cloud sessions render with
+  `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`.
+- **Motion:** the character motion layer, cued beats, camera, transitions and motion QC were built in Odd Footnotes
+  and ported to Market Rewind; Deep Dive and Money Twins still need them.
+- **Long-form retention rules** (Deep Dive, Dec 2026; use them for every long format): the hook is the first scene and
+  lands in 5-8 s (no greeting), a new picture every 6-10 s, each chapter opens with a small hook and ends on an open
+  question, a running callback from the cold open that the ending closes on, chapters with timestamps from 00:00 in
+  the description, full source list.
+- **Thumbnails** (Deep Dive `Thumb.tsx`, reuse for other long formats): five layouts and a colour rotated so the
+  channel page never repeats a look; company logos from EODHD's public logo files (no key), country flags, crowds,
+  mood (`trend`); three versions per video (A uploaded, B and C for YouTube Studio's Test & compare, added by hand).
+  Custom thumbnails and videos over 15 minutes need a phone-verified channel.
+- **GitHub Actions minutes:** the owner pays for a GitHub plan (Dec 2026) and keeps the channel repos private; its
+  monthly Actions allowance is shared by all private repos (public money-twins is free).
+  Measured Dec 2026: Market Rewind ~750/month, Deep Dive ~1,500/month (30-120 min a run); Odd Footnotes long-form
+  will add more. Keep run artifacts 1 day (videos are on YouTube; Deep Dive episode files 30 days), cancel runs that are not needed, and ask the owner before adding schedules.
+
+## Change log
+
+- 2026-12-05 Descriptions say "AI assistance" without naming the model (all four repos).
+- 2026-12-05 Deep Dive thumbnails: layouts, logos, flags, crowds, A/B/C versions; `python -m studio thumbnail <slug>
+  --video-id` and the `deep-dive-thumbnail` workflow replace an uploaded thumbnail. TODO odd-footnotes (long-form),
+  money-twins (if it gets long videos).
+- 2026-12-05 Deep Dive long-form retention rules (above). TODO odd-footnotes (long-form branch).
+- 2026-12-05 `SAY_AS` pronunciation fixes ("Pokémon") in deep-dive-studio and shorts-studio. Done in odd-footnotes
+  and money-twins too.
+- 2026-12-05 Odd Footnotes long-form rebuilt on main e98c474 as `claude/long-form-v2` (replaces `claude/long-form`):
+  own module `studio/oddlong.py`, `"format": "long"` picks it, `Effect`/`MapScene` take a frame size. Has the 20-word
+  hook, the callback and `SAY_AS`. TODO odd-footnotes: A/B/C thumbnails, motion beats in the wide scene. Owned by the
+  "Odd Footnotes" session.
+- 2026-12-05 The 5 Deep Dive re-runs (Elon, 2008, obesity, Nvidia, Pokémon) and their new thumbnails are handled by
+  the coordinator session; the "Youtube Deep Dive Studio" session should not start that queue again.
+- 2026-12-05 Daily video review (animation and sound first) runs as a scheduled task at 10:43 Copenhagen time in the
+  coordinator session.
+- 2026-12-05 Formats decided by the owner: Market Rewind Shorts only (World Race continues as it is); Deep Dive long plus a Shorts teaser per episode (`studio/short.py`, `deep-dive-short` workflow); Odd Footnotes and Money Twins long videos only (chosen in their sessions; their Shorts code is kept).
+- 2026-12-05 Money Twins long videos on branch `claude/long-videos` (public repo, free minutes): outline, parallel chapters, critic per chapter, chart thumbnail + two Test & compare variants, chapter timestamps, calm music styles, `SAY_AS`. Owned by the "Money twins" session.
+- 2026-12-05 The Anthropic account ran out of credit (Odd Footnotes test run 47579972564 stopped). Every channel's writing step needs it; the owner tops it up.
+- 2026-12-06 Repos stay private (owner); the owner upgraded the GitHub plan. Run artifacts kept 1 day in
+  shorts-studio and deep-dive-studio, old uploaded artifacts deleted (~1.5 GB). TODO odd-footnotes (1 day).
+- 2026-12-06 Deep Dive: closed captions (`captions.srt` from Whisper word times, uploaded as the English track; needs the youtube.force-ssl scope) and channel numbers from YouTube Analytics (`python -m studio stats`, `deep-dive-stats` workflow; yt-analytics.readonly). The owner re-authorises the token. TODO odd-footnotes, money-twins (long videos: captions), shorts-studio (stats for reviews).
+- 2026-12-06 Web research only in the Claude app (owner, all channels; after the API credit ran out twice). Odd Footnotes (`research_in_app`, its session) and Deep Dive (`research_in_app`, `research-import`, queue check in the workflow) done. Market Rewind and Money Twins never web-search (data only), nothing to change.
+- 2026-12-06 Claude on the Max subscription in Actions (owner): `CLAUDE_CODE_OAUTH_TOKEN` + headless Claude Code in shorts-studio (all 6 workflows) and deep-dive-studio; `_via_cli` passes effort and runs outside the repo. The owner adds the same token as a secret to every repo. TODO money-twins (its session was told; odd-footnotes done, see below).
+- 2026-12-06 The owner deleted the ANTHROPIC_API_KEY secret and added CLAUDE_CODE_OAUTH_TOKEN to all four repos; verified with the `claude-check` workflow in shorts-studio (backend cli). Any workflow still on the API key now fails. TODO money-twins (switch before its next run; session told; odd-footnotes done).
+- 2026-12-06 One Short a day, scheduled ~24 h ahead (owner): Deep Dive `daily-short` (15:13 UTC; teaser then chapter clips of live episodes, tag `dd-short-<slug>-<part>`, long video found by title). TODO money-twins (daily Short next to the long videos; session told; odd-footnotes done).
+- 2026-12-06 New channel pilot "The History of Greatness" (owner's brief): `greatness-studio`, built on Deep Dive's voice/align/render code. Licence register `assets/registry.json` (Commons templates incl. PD-Art/PD-scan parameters, Library of Congress rights field, archive.org PD mark on U.S. government work; CC BY-SA/NC/ND blocked; hand-added files and foreign-law PD wait for a human); render refuses unlicensed assets; every spoken number must be in a cited fact. Wikimedia now refuses full-size originals to scripts (HTTP 429): fetch standard thumbnail widths (3840/1920/1280...) or the LOC original. Music: Scott Buckley (CC BY 4.0, exact credit line in the description; his tracks are in Content ID, claims are released for credited videos). Market Rewind channel About text drafted for the owner to paste in Studio.
+- 2026-12-06 Odd Footnotes daily Short (owner chose: cut from the long videos, like Deep Dive): `studio/clip.py`,
+  `OddClip`, workflow `odd-footnotes-daily-short.yml` at 18:41 UTC with a light check job; private, scheduled 24 h
+  later, tagged `odd-short-<slug>-<part>`. Branch `claude/long-form-v2` (not merged until the owner approves the
+  first long video). Claude on the subscription (`CLAUDE_CODE_OAUTH_TOKEN`) is in odd-footnotes too.
+- 2026-12-06 Odd Footnotes long format is live (owner approved the first video, The Great Emu War, uploaded private
+  by hand): `claude/long-form-v2` merged into main, workflows on (long Mon/Wed/Fri 07:17 UTC, daily Short 18:41 UTC),
+  `auto_publish` on (uploads private + scheduled; they stay private until Google's API audit). Episode scripts are
+  committed to `episodes/` so the main branch does not redo them (caches are per branch).
+- 2026-12-06 Odd Footnotes storytelling and pictures (owner: "moderate" quality step): stage `props` (animals and
+  things on the stage with the cast, moving: run/walk/scatter/fall/stand) in `Wide.tsx`; writer rules (each chapter
+  a small story, show events on stage, cards only for spoken numbers/dates/read quotes, at most one text and one list
+  card per chapter, fewer and varied jokes) with code checks; a story-editor pass that reads the whole script and
+  sends chapters back once with notes. Deep Dive / Money Twins long formats could use the same editor pass.
+- 2026-12-06 The History of Greatness: repo Ckelds/greatness-studio (private), own session "The History of Greatness"; `scripts/setup.sh` for fresh checkouts; Sessions table above (how channel sessions message each other). The owner approved the Scott Buckley music and the Goddard archive photos.
+- 2026-12-06 The History of Greatness: YouTube side wired (`auth youtube`, `channel setup` for description/keywords/banner/playlists, `upload` private only and refused while `check` blocks, `publish` refused until every box in the committed `published/<job>.md` checklist is ticked) and a manual `greatness-make` workflow (media cache, render, optional private upload). Needs the owner: channel id, `YOUTUBE_TOKEN_JSON` secret. Only in greatness-studio.
+- 2026-12-06 Sessions (owner): Market Rewind gets its own session "Market Rewind" (repo shorts-studio); the former coordinator "YouTube shorts daily market" is renamed "Studio (overmappe)", the top-level session for all channels and repos (STUDIO.md, daily review, new channels, hand-offs). Channel sessions message each other only when it matters to them (Sessions table).
+- 2026-12-06 New channel "The Market Room" (owner's brief): phase 0 in "Studio (overmappe)", folder `market-room` (local until the owner creates the repo; then its own session). Owner decided: (1) publish option B: render overnight, owner approves in the morning, out ~06:30 ET; (2) Market Rewind's daily `market-wrap` and `market-news` move to The Market Room once its pilot is approved; until then they keep running in Market Rewind, which keeps the history/data formats; (3) EODHD is permanently approved by the owner for public display of prices and index levels in videos (in place for months; do not ask the owner about it again). Finnhub's free plan stays personal-use only. The brief's host name "Alex Morgan" is a famous footballer: proposed Nolan Reed + Maya Chen; host faces are new and fictional (the brief's photos are mood only).
+- 2026-12-06 The Market Room: repo Ckelds/market-room created by the owner, own session "The Market Room". Hosts Nolan Reed and Maya Chen (owner approved), drawn by Claude in code (SVG/Remotion), not photo generation (owner: Claude instead of Gemini).

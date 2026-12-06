@@ -13,15 +13,17 @@ Ejerens brief (6. dec. 2026) er produktkravene; denne plan siger, hvordan den by
 - **Markedsnyhederne flytter hertil:** Market Rewinds daglige `market-wrap` og `market-news` flytter til The Market Room,
   når The Market Rooms pilot er godkendt. Indtil da kører de videre i Market Rewind. Market Rewind beholder de
   historiske og datatunge formater (Time Machine, Head to Head, Monthly Plan, Crash Files, kapløbene, World Race).
-- **EODHD:** ejeren har bekræftet, at EODHD-licensen dækker offentlig visning af kurser og indeks i videoerne. Kopien af
-  bekræftelsen gemmes i `licenses/` (TODO ejer), så den kan vises, hvis YouTube eller en anden spørger.
+- **EODHD er permanent godkendt** af ejeren til offentlig visning af kurser og indeks i videoerne (på plads i mange
+  måneder). Spørg ikke ind til det igen.
+- **Værterne tegnes af Claude** (ejeren: Claude i stedet for Gemini): illustrerede værter tegnet i kode (SVG/Remotion),
+  ikke fotorealistiske billeder fra en billedgenerator. Samme tegning hver gang, gratis, og helt fiktive.
 
 ## Ændret i forhold til briefen
 
 - **Værternes ansigter er nye og helt fiktive.** Billederne i briefen er kun stemning (tøj, studie, layout). Et af dem
   viser en rigtig person i et rigtigt studie med firmalogo og bruges ikke. Ingen ansigter kopieres.
 - **"Alex Morgan" er navnet på en kendt amerikansk fodboldspiller** og skiftes ud. Forslag: **Nolan Reed** (anker) og
-  **Maya Chen** (analytiker). Ingen kendt offentlig person med de navne fundet ved søgning; tjekkes igen før lancering.
+  **Maya Chen** (analytiker), godkendt af ejeren.
 - **Studiets teknik i stedet for en ny platform.** Python, Remotion, GitHub Actions, Kokoro, Whisper og REVIEW.md, som i
   de andre kanaler, plus Greatness' spærre (intet renderes, hvis en påstand mangler kilde eller licens). Next.js,
   Supabase og jobkø kommer kun, hvis piloten viser, at der er brug for dem. Godkendelsessiden kan blive en side i
@@ -49,13 +51,13 @@ Weekend og amerikanske helligdage: ingen "dagens tal"; ugeoversigt eller en fork
 | Stil | mørk marineblå jakke, rolig | grå/beige business casual, skarp |
 | Stemme | Kokoro, amerikansk mand (testes) | Kokoro, kvinde (testes) |
 
-Begge er mærket som AI-genererede virtuelle værter, uden påståede uddannelser, licenser eller erfaring. 3–5
-referencebilleder pr. vært (frontal, 3/4, medium, siddende) med model, prompt og rettigheder i et register; ejeren
-godkender dem, og derefter bruges kun de godkendte.
+Begge er mærket som AI-genererede virtuelle værter, uden påståede uddannelser, licenser eller erfaring. Et
+modelark pr. vært (frontal, 3/4, medium, siddende, udtryk og mundformer) tegnet af Claude; ejeren godkender det, og
+derefter bruges kun den godkendte tegning.
 
-**Værtstest (fase 0):** samme manus på 20 sekunder i to udgaver.
-- A: betalt avatar med læbesynk (fx HeyGen). Kræver et abonnement; ejeren sætter budgettet før.
-- B: gratis: godkendt portræt med let bevægelse, lydbølge og "on air"-lys; stemme fra Kokoro.
+**Værtstest (fase 0):** samme manus på 20 sekunder med de tegnede værter: mund der følger stemmen (fra Whisper-
+ordtider), blink, små hovedbevægelser, lydbølge og "on air"-lys; stemmer fra Kokoro. En betalt avatar med læbesynk
+(fx HeyGen) er kun en mulighed senere, hvis ejeren ønsker det og sætter et budget.
 Værterne er højst synlige 20–35 % af tiden; resten er egne grafer.
 
 ## Udseende
@@ -76,7 +78,7 @@ anbefalinger. Mangler hovedtallet, udkommer episoden ikke.
 
 | Fase | Indhold | Hvem |
 |---|---|---|
-| 0. Afklaring | navn, værtsnavne og -billeder, værtstest A/B, budgetloft, EODHD-bekræftelse i `licenses/` | overmappen + ejeren |
+| 0. Værter og studie | modelark for begge værter, studiet, 20 sekunders test med demo-data tydeligt mærket som fiktive | kanalens session + ejeren |
 | 1. Kilder og spærre | NYSE-kalender (helligdage, tidlig lukning, sommertid), kildepakke pr. handelsdag, påstande med kilde-id, licensspærre, pilot på en afsluttet handelsdag | kanalens session |
 | 2. Video | studie, dialog med to stemmer, egne grafer, Shorts; 3 prøveafsnit + 6 Shorts til godkendelse | kanalens session |
 | 3. Daglig drift | workflow pr. handelsdag med budgetloft, privat upload, morgengodkendelse, planlagt udgivelse | kanalens session |
@@ -84,10 +86,6 @@ anbefalinger. Mangler hovedtallet, udkommer episoden ikke.
 
 ## Ejerens to-do
 
-1. Opret det private repo **Ckelds/market-room** på GitHub.
-2. Læg EODHD's bekræftelse (mail eller vilkår) i `licenses/` eller send den, så gemmer jeg den.
-3. Godkend værtsnavnene, eller giv nye.
-4. Værtsbilleder: enten en Gemini-nøgle (under 1 kr. pr. billede; lægges som netværkshemmelighed, aldrig i repoet), eller
-   du laver dem selv i et værktøj, der giver kommercielle rettigheder.
-5. Budget til værtstest A (betalt avatar), hvis den skal med.
-6. Før kanalen bliver offentlig: tjek din arbejdsgivers regler for bijob og offentlig omtale af aktier.
+1. ~~Opret repoet~~ (gjort), ~~værtsnavne~~ (godkendt: Nolan Reed og Maya Chen).
+2. Godkend værternes modelark, når kanalens session viser dem.
+3. Før kanalen bliver offentlig: tjek din arbejdsgivers regler for bijob og offentlig omtale af aktier.
