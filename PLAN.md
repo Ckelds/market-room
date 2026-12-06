@@ -15,8 +15,9 @@ Ejerens brief (6. dec. 2026) er produktkravene; denne plan siger, hvordan den by
   historiske og datatunge formater (Time Machine, Head to Head, Monthly Plan, Crash Files, kapløbene, World Race).
 - **EODHD er permanent godkendt** af ejeren til offentlig visning af kurser og indeks i videoerne (på plads i mange
   måneder). Spørg ikke ind til det igen.
-- **Værterne tegnes af Claude** (ejeren: Claude i stedet for Gemini): illustrerede værter tegnet i kode (SVG/Remotion),
-  ikke fotorealistiske billeder fra en billedgenerator. Samme tegning hver gang, gratis, og helt fiktive.
+- **Værterne er ejerens fotorealistiske billeder fra ChatGPT** (6. dec. 2026, `assets/hosts/`, register i
+  `assets/hosts/register.json`): identitetsportrætter af Nolan og Maya, et fælles studiebillede og fire vinkler af hver.
+  De erstatter de tegnede værter. Fiktive personer; YouTubes markering for syntetisk indhold slås til.
 
 ## Ændret i forhold til briefen
 

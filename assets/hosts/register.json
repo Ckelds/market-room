@@ -1,0 +1,85 @@
+{
+  "note": "Register of the channel's host and studio images. Fictional AI-generated people; never present them as real presenters. Videos with them need YouTube's altered/synthetic disclosure.",
+  "assets": [
+    {
+      "file": "assets/hosts/01_Nolan_Reed_Master_Portrait.png",
+      "depicts": "Nolan Reed, identity master (2:3)",
+      "px": [
+        1024,
+        1536
+      ],
+      "sha256": "f4e26008e83974b7d51e920852653c7d8663e564e0a2e3aa689d0e49d8aadaf5",
+      "made_with": "ChatGPT image generation (owner's subscription), made by the owner",
+      "made": "2026-12-06",
+      "rights": "AI output owned by the owner under OpenAI's terms; commercial use allowed",
+      "synthetic": true,
+      "fictional": true,
+      "status": "approved",
+      "approved_by": "owner, 2026-12-06 (supplied as the channel's hosts)"
+    },
+    {
+      "file": "assets/hosts/02_Maya_Chen_Master_Portrait.png",
+      "depicts": "Maya Chen, identity master (2:3)",
+      "px": [
+        1024,
+        1536
+      ],
+      "sha256": "c99aed9cf19b958d7eb1c4d8522106cd7f9cee1257993891b8d0f853cb373b55",
+      "made_with": "ChatGPT image generation (owner's subscription), made by the owner",
+      "made": "2026-12-06",
+      "rights": "AI output owned by the owner under OpenAI's terms; commercial use allowed",
+      "synthetic": true,
+      "fictional": true,
+      "status": "approved",
+      "approved_by": "owner, 2026-12-06 (supplied as the channel's hosts)"
+    },
+    {
+      "file": "assets/hosts/03_Studio_Two_Shot.png",
+      "depicts": "Studio two-shot, Nolan left, Maya right (16:9)",
+      "px": [
+        1672,
+        941
+      ],
+      "sha256": "f1dbb509694ebbe3c5627a84e1f794b1bffd8679b7a4f997e7e06b0d47976116",
+      "made_with": "ChatGPT image generation (owner's subscription), made by the owner",
+      "made": "2026-12-06",
+      "rights": "AI output owned by the owner under OpenAI's terms; commercial use allowed",
+      "synthetic": true,
+      "fictional": true,
+      "status": "approved",
+      "approved_by": "owner, 2026-12-06 (supplied as the channel's hosts)"
+    },
+    {
+      "file": "assets/hosts/04_Nolan_Reed_Four_Camera_Angles.png",
+      "depicts": "Nolan Reed contact sheet: camera, 3/4 speaking, listening, close-up (16:9, each frame ~836x470)",
+      "px": [
+        1672,
+        941
+      ],
+      "sha256": "804ab9da282ec2dc17ad32973f74078c67b2f282d74361c285452abcdcfe12fe",
+      "made_with": "ChatGPT image generation (owner's subscription), made by the owner",
+      "made": "2026-12-06",
+      "rights": "AI output owned by the owner under OpenAI's terms; commercial use allowed",
+      "synthetic": true,
+      "fictional": true,
+      "status": "approved",
+      "approved_by": "owner, 2026-12-06 (supplied as the channel's hosts)"
+    },
+    {
+      "file": "assets/hosts/05_Maya_Chen_Four_Camera_Angles.png",
+      "depicts": "Maya Chen contact sheet: camera, 3/4 speaking, listening, close-up (16:9, each frame ~836x470)",
+      "px": [
+        1672,
+        941
+      ],
+      "sha256": "ab5b3de04428f2c7a0411dbd3904bf348e5213fe46947cf2dc3d5318a4d5348f",
+      "made_with": "ChatGPT image generation (owner's subscription), made by the owner",
+      "made": "2026-12-06",
+      "rights": "AI output owned by the owner under OpenAI's terms; commercial use allowed",
+      "synthetic": true,
+      "fictional": true,
+      "status": "approved",
+      "approved_by": "owner, 2026-12-06 (supplied as the channel's hosts)"
+    }
+  ]
+}
