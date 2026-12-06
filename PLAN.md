@@ -58,6 +58,18 @@ formater:
 
 Weekend og amerikanske helligdage: ingen "dagens tal"; ugeoversigt eller en forklaringsvideo, med sidste handelsdag vist.
 
+**NYSE-kalender:** `config/nyse_calendar.json` (fra nyse.com, tjekket 6. dec. 2026; 2026 og 2027) og `studio/calendar.py`.
+December 2026: tidlig lukning kl. 13:00 ET torsdag 24. dec. (priserne vises "As of 13:00 ET"), lukket fredag 25. dec.
+Market Close udkommer morgenen efter hver handelsdag (normalt tirsdag–lørdag); 25. dec. dækker altså 24. dec., og
+mandag 28. dec. får en forklaringsvideo, fordi der ikke har været handel siden.
+
+**Forklaringsvideoer til dage uden ny handel** (tidløse, ingen dagsaktuelle tal; eksempler med demo-tal eller officielle
+data med kilde):
+1. *Percent vs. percentage points:* hvorfor en rente fra 4,25 % til 4,50 % er 25 basispunkter og ikke "6 % højere".
+2. *What an index really measures:* S&P 500, Nasdaq Composite, Nasdaq-100 og Dow (prisvægtet) – samme dag, forskellige tal.
+3. *The closing bell:* regular session vs. pre- og after-market, og hvorfor "as of 4:00 pm ET" står ved hver kurs.
+4. *Reading an inflation report:* CPI måned-over-måned vs. år-over-år, kerne vs. samlet, ud fra BLS' egen udgivelse.
+
 ## Værter
 
 | | Nolan Reed | Maya Chen |
