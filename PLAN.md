@@ -1,5 +1,18 @@
 # The Market Room – kanalplan
 
+> **Paused by the owner, 6 Dec 2026** ("Market Room venter vi med"). Byg ikke videre, start ikke fase 2 og ingen
+> workflows. Åbne spørgsmål til ejeren (Live2D eller vej A, navnet på den daglige Short) er sat i bero.
+>
+> **Hvor fase 1 står:** proof of concept færdig (40 s, 16:9 + 9:16, demo-data; `studio/poc.py`, rig i `video/src/rig/`,
+> adfærdsmotor `video/src/show/behavior.ts`, mundformer fra Kokoros fonemer). Render-tider i `docs/render-tider.md`,
+> arkitektur i `docs/arkitektur.md`, NYSE-kalender 2026–2027 i `config/nyse_calendar.json`, YouTube-tokenscript klar.
+> Ikke lavet: data, kildepakke og faktaspærre (fase 3), daglig drift, uploads.
+>
+> **Før en genstart:** YouTubes opdatering om uautentisk indhold (juli 2026) siger, at AI-personaer, der diskuterer
+> følsomme emner som finans, ikke skal have annonceindtægter. To AI-værter, der dagligt diskuterer markeder, er den
+> mest risikable del af konceptet for YouTube Partner Program og skal vurderes igen, før kanalen genoptages.
+
+
 *Two voices. One market. Every trading day.*
 
 Engelsksproget daglig markedspodcast på YouTube med to faste, fiktive AI-værter, egne grafer og dokumenterede kilder.
