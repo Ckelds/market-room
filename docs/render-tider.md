@@ -19,3 +19,9 @@ Stemmer og ordtider (Kokoro + Whisper) for 40 s: under 1 minut.
 Erfaring fra Odd Footnotes (via overmappen): et fuldskærms SVG-filter (feTurbulence + feDisplacementMap) stod for ca.
 70 % af renderingstiden. Her er de største kandidater blur-filtrene på baggrundslaget og skyggerne i ansigterne; baggrunden
 kan renderes én gang som billede, og tekstur/korn skal være færdige billeder, ikke filtre.
+
+Erfaring fra The History of Greatness (via overmappen): CSS/SVG-blur på et stort billede i hvert billede kostede ca.
+halvdelen af renderingstiden; en forud-sløret lille kopi (ffmpeg gblur, ca. 480 px) tegnet skaleret op gjorde rendering
+ca. 45 % hurtigere. Det gælder vores `BackLayer` (blur2/blur24) direkte: mål det før fase 2. Deres øvrige fund, som
+også ses i PoC'ens 9:16-version: tekstkort, der krydstoner, overlapper (dæk først, ton så ind), og citat-/tekstkort skal
+stå ca. 1,8 s efter sidste ord.
