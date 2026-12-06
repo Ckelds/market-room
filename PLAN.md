@@ -37,10 +37,24 @@ Ejerens brief (6. dec. 2026) er produktkravene; denne plan siger, hvordan den by
 | Format | Længde | Hvornår | Fase |
 |---|---|---|---|
 | Market Close (gårsdagens lukning) | 7–12 min, 16:9 | hver amerikansk handelsdag | pilot |
-| The 60-Second Market | 35–60 s, 9:16 | dagligt, egen komposition | pilot |
-| One Stock in Focus | 40–70 s, 9:16 | dagligt, et regnskab eller en selskabsbegivenhed | pilot |
+| The 60-Second Market (navn skal måske ændres, se nedenfor) | 60–90 s, 9:16 | dagligt, egen komposition | pilot |
+| One Stock in Focus | 60–90 s, 9:16 | dagligt, et regnskab eller en selskabsbegivenhed | pilot |
 | Weekly Review | 10–15 min | lørdag | fase 4 |
 | Market Open, Weekend Explained | | | senere |
+
+**Shorts (ejerens regel for alle kanaler, 6. dec. 2026, se STUDIO.md):** hver Short løser det, den stiller op (svaret
+siges og vises), sigter mod 60–90 s (op til 3 min, hvis historien kræver det) og looper sømløst. Sådan bygges begge
+formater:
+- Spørgsmålet eller tallet kommer i de første 2–3 sekunder; svaret i sidste tredjedel; ingen "følg med i morgen" i stedet
+  for svaret.
+- Sidste replik leder direkte ind i første (fx slutter Maya "… and that is why the index closed where it did:", og
+  Shorten starter igen på Nolans "The Demo Index rose 1.2 percent").
+- Første og sidste billede har samme kamera og samme grafik-tilstand; ingen fade til sort, ingen døde billeder, intet
+  langt slutkort. Logo og AI-mærkning står fast i hjørnet hele vejen, ikke som slutkort.
+- En kode-kontrol afviser en Short, der er under 60 s, slutter på en fade eller hvis sidste og første billede er for
+  forskellige.
+- "The 60-Second Market" passer ikke til 60–90 s; forslag til nyt navn: "Market Minute" er også misvisende, så
+  "The Market Room Daily" eller "Today in the Market". Ejeren vælger.
 
 Weekend og amerikanske helligdage: ingen "dagens tal"; ugeoversigt eller en forklaringsvideo, med sidste handelsdag vist.
 
