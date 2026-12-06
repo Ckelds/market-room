@@ -14,3 +14,5 @@ models
 assets/media/
 node_modules/
 .env
+scripts/client_secret.json
+scripts/youtube_token.json
