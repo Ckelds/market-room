@@ -70,7 +70,7 @@ derfra, lagt ind i Whispers målte ordtider. Vil du have Rhubarb med, kan det by
 
 - Software og stemmer: 0 kr. Claude: dit Max-abonnement (ingen API-regning).
 - Den reelle udgift er **GitHub Actions-minutter** (privat repo). Rendering måles i PoC'en; tallet står i
-  `docs/render-tider.md`, når den er kørt.
+  `docs/render-tider.md`: PoC'en tog 6,5 s pr. videosekund i 16:9 (4 kerner) – ca. 1.600–3.300 Actions-minutter om måneden før optimering.
 - Ingen betalt avatar-tjeneste. HeyGen o.l. koster pr. genereret minut; et dagligt afsnit på 10 minutter + Shorts ville
   gøre det til en fast månedlig udgift. Det vælges kun, hvis du siger ja og sætter et budget.
 
