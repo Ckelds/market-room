@@ -35,6 +35,7 @@ add the change log line here. Never ask another session to upload, publish, push
 | Money twins | money-twins (public: send it no private details) |
 | The History of Greatness | greatness-studio |
 | The Market Room | market-room |
+| Planlægger: starts scheduled workflows on time (only `gh workflow run` from its slot table) | shorts-studio, deep-dive-studio, odd-footnotes |
 
 ## Channels
 
@@ -153,3 +154,4 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - 2026-12-06 The Market Room: repo Ckelds/market-room created by the owner, own session "The Market Room". Hosts Nolan Reed and Maya Chen (owner approved), drawn by Claude in code (SVG/Remotion), not photo generation (owner: Claude instead of Gemini).
 - 2026-12-06 The Market Room: route A chosen by the owner (hosts rigged in code, no paid avatar service; Live2D parked). Phase 1 proof of concept in market-room: rig in `video/src/rig/`, behaviour engine `video/src/show/behavior.ts`, visemes from Kokoro's own phonemes on Whisper word times (`studio/lipsync.py`, no Rhubarb binary: running downloaded binaries is blocked in cloud sessions), one Kokoro track per host (Nolan `am_michael`, Maya `af_heart`). Only in market-room.
 - 2026-12-06 Shorts rule (owner, all channels): Shorts must resolve what they set up (no teaser that ends before the answer), aim 60-90 s (up to 3 min when needed), and loop seamlessly (end leads back into the start; no fade-out or long end card). See "Rules for every channel". Each channel session adapts its writer prompts, checks and Short compositions.
+- 2026-12-06 Scheduling (owner approved): GitHub cron started runs 5-13 h late on Dec 3-6, so from Dec 7 the session "Planlægger" dispatches the scheduled workflows on time. It is driven by 11 Claude scheduled tasks named "Planlægger: ..." at the same UTC times as the crons (evergreen/history/weekly at :27 instead of :30). It skips a dispatch if the workflow ran in the last 3 h (race 2 h). GitHub crons stay as a backup; each channel adds a guard so a scheduled run stops when the workflow already ran in the last 4 h (race 2 h). New or changed schedules: tell the overmappe so the Planlægger tasks match.
