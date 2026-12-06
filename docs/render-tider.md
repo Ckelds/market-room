@@ -15,3 +15,7 @@ Stemmer og ordtider (Kokoro + Whisper) for 40 s: under 1 minut.
 - Ca. 21 handelsdage: **ca. 1.600–3.300 Actions-minutter om måneden**, hvilket kan æde det meste af planens kvote.
 - Optimering i fase 5: rendering i bidder parallelt, enklere skygger (blur-filtre er det dyre), genbrug af det statiske
   studie som billede, eller rendering på en billig egen maskine. Målet er under 2 s pr. videosekund.
+
+Erfaring fra Odd Footnotes (via overmappen): et fuldskærms SVG-filter (feTurbulence + feDisplacementMap) stod for ca.
+70 % af renderingstiden. Her er de største kandidater blur-filtrene på baggrundslaget og skyggerne i ansigterne; baggrunden
+kan renderes én gang som billede, og tekstur/korn skal være færdige billeder, ikke filtre.
