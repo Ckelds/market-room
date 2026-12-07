@@ -1,0 +1,498 @@
+{
+  "angle": "The most powerful man in the Roman world spent his war years writing private reminders to control his own reactions, and the method still works.",
+  "slug": "marcus-aurelius",
+  "series": "The Stoic Mind",
+  "person": "Marcus Aurelius",
+  "title": "Master Your Mind | Marcus Aurelius #shorts",
+  "youtube_title": "The Emperor's Private Notebook: Master Your Mind #shorts",
+  "tags": [
+    "Marcus Aurelius",
+    "Stoicism",
+    "Meditations",
+    "mindset",
+    "self-discipline",
+    "philosophy",
+    "history"
+  ],
+  "description_intro": "Marcus Aurelius ruled Rome through plague and war. In a notebook written only for himself, he kept coming back to one idea: you can't choose what happens, but you can choose the judgment you add to it.",
+  "film_note": "The statue in the opening and the runner near the end are AI-generated illustrations, labelled on screen; they are not historical records. The quotes are from George Long's 1862 translation of the Meditations.",
+  "hashtags": [
+    "#shorts",
+    "#MarcusAurelius",
+    "#Stoicism"
+  ],
+  "music": [
+    {
+      "asset": "music_hymn_dawn",
+      "from_chapter": 0,
+      "offset": 0
+    }
+  ],
+  "chapters": [
+    {
+      "title": "",
+      "scenes": [
+        {
+          "narration": "The emperor of Rome kept a *private notebook*.",
+          "speed": 0.92,
+          "facts": [
+            "to_himself"
+          ],
+          "visual": {
+            "type": "photo",
+            "asset": "ai_statue",
+            "zoom": [
+              1.0,
+              1.12
+            ],
+            "focus": [
+              0.6,
+              0.4
+            ]
+          }
+        },
+        {
+          "narration": "And again and again, he told himself the same thing.",
+          "visual": {
+            "type": "words",
+            "kicker": "THE STOIC MIND",
+            "text": "Master your mind"
+          }
+        },
+        {
+          "narration": "His name was *Marcus Aurelius*, and he ruled Rome from 161 to 180.",
+          "facts": [
+            "reign"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "bust_munich",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.35
+              ]
+            },
+            {
+              "type": "photo",
+              "asset": "aureus",
+              "zoom": [
+                1.0,
+                1.08
+              ],
+              "at": "ruled"
+            }
+          ]
+        },
+        {
+          "narration": "His reign brought almost *no peace*.",
+          "facts": [
+            "plague",
+            "danube_war"
+          ],
+          "visual": {
+            "type": "photo",
+            "asset": "equestrian",
+            "zoom": [
+              1.0,
+              1.1
+            ],
+            "focus": [
+              0.5,
+              0.35
+            ]
+          }
+        },
+        {
+          "narration": "A plague swept through the empire, from 165 to 180.",
+          "facts": [
+            "plague"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "vien",
+              "zoom": [
+                1.0,
+                1.1
+              ]
+            },
+            {
+              "type": "timeline",
+              "from": 165,
+              "to": 180,
+              "labels": [
+                "the plague begins",
+                "still raging"
+              ],
+              "at": "from"
+            }
+          ]
+        },
+        {
+          "narration": "War broke out on the *Danube frontier*, and the emperor went north with his army.",
+          "facts": [
+            "danube_war",
+            "meditations_written"
+          ],
+          "shots": [
+            {
+              "type": "map",
+              "from": "Rome",
+              "to": "Danube frontier"
+            },
+            {
+              "type": "photo",
+              "asset": "column_detail",
+              "zoom": [
+                1.0,
+                1.12
+              ],
+              "at": "emperor"
+            }
+          ]
+        },
+        {
+          "narration": "There, on campaign, he wrote in Greek, for his own guidance. Not for us.",
+          "facts": [
+            "meditations_written"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "column",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ]
+            },
+            {
+              "type": "words",
+              "kicker": "WRITTEN 170–180",
+              "text": "For his own guidance",
+              "at": "Not"
+            }
+          ]
+        },
+        {
+          "narration": "Its Greek title means, roughly, *to himself*.",
+          "facts": [
+            "to_himself"
+          ],
+          "visual": {
+            "type": "words",
+            "kicker": "TA EIS HEAUTON",
+            "text": "“To himself”"
+          }
+        },
+        {
+          "narration": "One part ends with a single line. *Among the Quadi, at the Granua.* Most likely a river on the war front.",
+          "facts": [
+            "quadi_line"
+          ],
+          "shots": [
+            {
+              "type": "words",
+              "kicker": "THE END OF BOOK ONE",
+              "text": "Among the Quadi, at the Granua."
+            },
+            {
+              "type": "map",
+              "from": "Rome",
+              "to": "Granua",
+              "at": "Most"
+            }
+          ]
+        },
+        {
+          "narration": "So what did a man with that much power write about?",
+          "visual": {
+            "type": "photo",
+            "asset": "bust_munich",
+            "zoom": [
+              1.15,
+              1.3
+            ],
+            "focus": [
+              0.5,
+              0.3
+            ],
+            "move": "in"
+          }
+        },
+        {
+          "narration": "Mostly, how to handle his *own reactions*.",
+          "visual": {
+            "type": "photo",
+            "asset": "delacroix",
+            "zoom": [
+              1.0,
+              1.1
+            ]
+          }
+        },
+        {
+          "narration": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.",
+          "speed": 0.84,
+          "facts": [
+            "pained"
+          ],
+          "visual": {
+            "type": "quote",
+            "fact": "pained"
+          }
+        },
+        {
+          "narration": "He took that idea from *Epictetus*, a philosopher who was born a slave.",
+          "facts": [
+            "epictetus_slave"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "epictetus",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ]
+            },
+            {
+              "type": "photo",
+              "asset": "epictetus",
+              "zoom": [
+                1.25,
+                1.35
+              ],
+              "focus": [
+                0.5,
+                0.22
+              ],
+              "at": "philosopher"
+            }
+          ]
+        },
+        {
+          "narration": "His teacher, Rusticus, had lent him the discourses of Epictetus, from his own collection.",
+          "facts": [
+            "rusticus"
+          ],
+          "visual": {
+            "type": "words",
+            "kicker": "MEDITATIONS, BOOK ONE",
+            "text": "A borrowed book changed an emperor"
+          }
+        },
+        {
+          "narration": "The idea is simple. You don't control what happens. You control the *judgment* you add to it.",
+          "shots": [
+            {
+              "type": "words",
+              "kicker": "THE STOIC IDEA",
+              "text": "What happens is not yours to choose"
+            },
+            {
+              "type": "words",
+              "kicker": "THE STOIC IDEA",
+              "text": "Your judgment is",
+              "at": "You"
+            }
+          ]
+        },
+        {
+          "narration": "That's not pretending pain isn't real. It's choosing where your *attention* goes.",
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "delacroix",
+              "zoom": [
+                1.12,
+                1.24
+              ],
+              "focus": [
+                0.45,
+                0.45
+              ],
+              "move": "left"
+            },
+            {
+              "type": "words",
+              "kicker": "THE STOIC IDEA",
+              "text": "Choose where your attention goes",
+              "at": "choosing"
+            }
+          ]
+        },
+        {
+          "narration": "So the next time a plan collapses, or someone tears your work apart, pause before you react. Ask three questions.",
+          "visual": {
+            "type": "questions",
+            "items": [
+              "What has actually happened?",
+              "What can I influence right now?",
+              "What would I respect myself for doing tomorrow?"
+            ],
+            "n": 0
+          }
+        },
+        {
+          "narration": "What has actually happened? What can I influence right now? What would I respect myself for doing tomorrow?",
+          "speed": 0.86,
+          "shots": [
+            {
+              "type": "questions",
+              "items": [
+                "What has actually happened?",
+                "What can I influence right now?",
+                "What would I respect myself for doing tomorrow?"
+              ],
+              "n": 1
+            },
+            {
+              "type": "questions",
+              "items": [
+                "What has actually happened?",
+                "What can I influence right now?",
+                "What would I respect myself for doing tomorrow?"
+              ],
+              "n": 2,
+              "at": "What"
+            },
+            {
+              "type": "questions",
+              "items": [
+                "What has actually happened?",
+                "What can I influence right now?",
+                "What would I respect myself for doing tomorrow?"
+              ],
+              "n": 3,
+              "at": "What"
+            }
+          ]
+        },
+        {
+          "narration": "Why dost thou not rather act than complain?",
+          "speed": 0.84,
+          "facts": [
+            "act_not_complain"
+          ],
+          "visual": {
+            "type": "quote",
+            "fact": "act_not_complain"
+          }
+        },
+        {
+          "narration": "He couldn't stop the plague. He couldn't end the war. But he could choose his next judgment.",
+          "facts": [
+            "plague",
+            "danube_war"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "vien",
+              "zoom": [
+                1.1,
+                1.2
+              ],
+              "move": "right"
+            },
+            {
+              "type": "photo",
+              "asset": "column_detail",
+              "zoom": [
+                1.15,
+                1.25
+              ],
+              "focus": [
+                0.5,
+                0.6
+              ],
+              "at": "couldn't"
+            },
+            {
+              "type": "photo",
+              "asset": "equestrian",
+              "zoom": [
+                1.1,
+                1.22
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "at": "But"
+            }
+          ]
+        },
+        {
+          "narration": "And so can you.",
+          "visual": {
+            "type": "photo",
+            "asset": "ai_runner",
+            "zoom": [
+              1.0,
+              1.1
+            ],
+            "focus": [
+              0.35,
+              0.4
+            ]
+          }
+        },
+        {
+          "narration": "Start with your *next decision*. It's what the emperor of Rome was practising, in a notebook he wrote only for himself.",
+          "speed": 0.88,
+          "facts": [
+            "to_himself"
+          ],
+          "shots": [
+            {
+              "type": "words",
+              "kicker": "THE GREATNESS CODE",
+              "text": "Master your next decision"
+            },
+            {
+              "type": "photo",
+              "asset": "column",
+              "zoom": [
+                1.0,
+                1.12
+              ],
+              "focus": [
+                0.5,
+                0.25
+              ],
+              "at": "emperor"
+            },
+            {
+              "type": "photo",
+              "asset": "ai_statue",
+              "zoom": [
+                1.12,
+                1.0
+              ],
+              "focus": [
+                0.6,
+                0.4
+              ],
+              "move": "out",
+              "at": "notebook"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

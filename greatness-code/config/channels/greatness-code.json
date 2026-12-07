@@ -1,0 +1,20 @@
+{
+  "name": "The Greatness Code",
+  "youtube": {
+    "channel_id": "",
+    "category_id": "27",
+    "default_language": "en",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  },
+  "keywords": ["stoicism", "philosophy", "psychology", "self-discipline", "mindset", "history", "true stories",
+               "marcus aurelius", "resilience", "motivation"],
+  "playlists": {
+    "The Stoic Mind": "Self-control, philosophy and mental resilience, from the people who practised it. Every quote checked against its source.",
+    "Hard Decisions": "Leaders and explorers at the moment everything went wrong, and what their choices teach us today.",
+    "Minds That Changed the World": "Inventors and thinkers, the facts separated from the myths."
+  },
+  "episodes": {
+    "marcus-aurelius": ["The Stoic Mind"]
+  }
+}

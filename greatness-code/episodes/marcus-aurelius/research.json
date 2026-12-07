@@ -1,0 +1,122 @@
+{
+  "slug": "marcus-aurelius",
+  "person": "Marcus Aurelius",
+  "researched": "2026-12-07",
+  "researched_by": "Claude Code session with web access (owner's rule: research only in Claude sessions)",
+  "sources": {
+    "long": "Thoughts of Marcus Aurelius Antoninus, translated by George Long (1862), Project Gutenberg #15877 (public domain)",
+    "wiki": "Wikipedia (only for well-cited, uncontroversial facts)"
+  },
+  "facts": [
+    {
+      "id": "reign",
+      "kind": "fact",
+      "text": "Marcus Aurelius was Roman emperor from 161 to 180.",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "evidence": [
+        "Roman emperor from 161 to 180"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "plague",
+      "kind": "fact",
+      "text": "The Antonine Plague, from 165 to 180, affected the Roman Empire during his reign.",
+      "url": "https://en.wikipedia.org/wiki/Antonine_Plague",
+      "evidence": [
+        "165 to 180 (named for the emperors Marcus Aurelius and Lucius Verus",
+        "was a prolonged and destructive epidemic which affected the Roman Empire"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "danube_war",
+      "kind": "fact",
+      "text": "He fought the Marcomannic Wars against Germanic tribes along the Danube frontier.",
+      "url": "https://en.wikipedia.org/wiki/Antonine_Plague",
+      "evidence": [
+        "Marcomannic Wars against the Germanic tribes along the Danube frontier"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "meditations_written",
+      "kind": "fact",
+      "text": "While on campaign between 170 and 180, Marcus wrote the Meditations in Greek as a source for his own guidance and self-improvement.",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+      "evidence": [
+        "between 170 and 180, Marcus wrote his Meditations in Greek as a source for his own guidance and self-improvement"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "to_himself",
+      "kind": "fact",
+      "text": "The Greek title, Ta eis heauton, means roughly 'things to one's self'; the work records his private notes to himself.",
+      "url": "https://en.wikipedia.org/wiki/Meditations",
+      "evidence": [
+        "Ta eis heauton",
+        "which record his private notes to himself"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "quadi_line",
+      "kind": "fact",
+      "text": "The first book ends with the line 'Among the Quadi at the Granua'; the Granua is probably a river that flows into the Danube, and the book may have been written during the war with the Quadi.",
+      "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt",
+      "evidence": [
+        "Among the Quadi at the Granua.",
+        "Granua is probably the river Graan, which flows into the Danube",
+        "Antoninus may have written this first book during the war with the Quadi"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "pained",
+      "kind": "quote",
+      "speaker": "Marcus Aurelius",
+      "when": "Meditations 8.47 · translated by George Long, 1862",
+      "said_how": "his own private notes, written in Greek; English translation by George Long, 1862 (public domain)",
+      "text": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.",
+      "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt",
+      "evidence": [
+        "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "act_not_complain",
+      "kind": "quote",
+      "speaker": "Marcus Aurelius",
+      "when": "Meditations 8.47 · translated by George Long, 1862",
+      "said_how": "the same entry, a few lines later; translation by George Long, 1862 (public domain)",
+      "text": "Why dost thou not rather act than complain?",
+      "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt",
+      "evidence": [
+        "why dost thou not rather act than complain?"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "rusticus",
+      "kind": "fact",
+      "text": "Marcus credits his teacher Junius Rusticus with acquainting him with the discourses of Epictetus, lent from Rusticus' own collection.",
+      "url": "https://www.gutenberg.org/cache/epub/15877/pg15877.txt",
+      "evidence": [
+        "I am indebted to him for being acquainted with the discourses of Epictetus, which he communicated to me out of his own collection"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "epictetus_slave",
+      "kind": "fact",
+      "text": "Epictetus, the Stoic philosopher, was born a slave.",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "evidence": [
+        "born a slave"
+      ],
+      "checked": "found"
+    }
+  ]
+}

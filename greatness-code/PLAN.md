@@ -1,0 +1,182 @@
+# The Greatness Code – plan og anbefalinger
+
+Ejerens produktionsguide (PDF, 10 sider) og de 7 referencebilleder er læst og set igennem (7. dec. 2026). Billederne ligger
+i `assets/references/`. Denne plan siger, hvordan kanalen bygges i studiet, hvad der genbruges, hvilke teknikker der
+anbefales, og hvordan vi kommer fra pilot til daglig drift.
+
+**Løfte:** *Learn from history. Master yourself.* Sande menneskelige historier, filosofi og psykologi, fortalt med
+verificerede fakta, egen analyse og en praktisk lektie. Det hele er på engelsk.
+
+## 1. Vigtigt før alt andet: overlap med The History of Greatness
+
+The History of Greatness (`greatness-studio`) ligger meget tæt på:
+- samme løfte (sande historier og en lektie);
+- samme farver (sort og guld; deres guld #D3B775, vores #D3AA64) og serif-titler;
+- Shackleton er planlagt dér til 2. januar 2027;
+- en playliste dér hedder "Against All Odds", ligesom guidens serie.
+
+Navnene ligner også hinanden. Kører begge kanaler med samme emner, konkurrerer de om de samme seere, og YouTube ser to
+næsten ens kanaler.
+
+**Anbefalet arbejdsdeling:**
+
+| | The History of Greatness | The Greatness Code |
+|---|---|---|
+| Udgangspunkt | personen og bedriften (dokumentar) | *ideen*: én mental færdighed pr. video (selvkontrol, disciplin, beslutning under pres); personerne er beviset |
+| Kilder | arkiv og fakta | fakta + filosofi og psykologi (primærtekster i fri oversættelse, forskning med kilde) |
+| Billeder | kun ægte arkiv, sort-hvid | arkiv, kunst og museumsgenstande i farve + tydeligt mærkede AI-illustrationer + typografi |
+| Lektie | følger af historien | er selve emnet, med en konkret øvelse |
+
+Regel: samme person må ikke bruges på begge kanaler inden for 6 måneder, medmindre vinklen er helt forskellig. Derfor
+foreslås Shackleton-piloten med vinklen *"beslutninger når alt går galt"*, udgivet efter Greatness' Shackleton-afsnit
+eller byttet ud (fx Viktor Frankl eller Miyamoto Musashi). Tesla er ikke på Greatness' liste.
+
+Ejeren bør tjekke navnet "The Greatness Code" for varemærker og tilgængelighed (som guiden også siger), og om det er for
+tæt på "The History of Greatness".
+
+## 2. Hvad der genbruges fra studiet
+
+Kanalen er bygget som en selvstændig kopi af Greatness' pipeline (ingen andre kanaler er ændret):
+
+| Del | Fra | Status |
+|---|---|---|
+| Licensregister med Commons-licensskabeloner; blokerer ulicenserede billeder | greatness-studio `studio/archive.py` | genbrugt; CC0 via `{{self|cc-zero}}` rettet (fejlen findes også i Greatness) |
+| Faktaregister med kildepassager, som koden selv tjekker på siden | `studio/research.py` | genbrugt |
+| Kokoro-stemme, `speakable()`, `SAY_AS`, Whisper-ordtider, undertekster (SRT) | `studio/tts.py`, `align.py` | genbrugt + egen blandet stemme og tempo pr. scene |
+| Musikmiks med ducking under stemmen, lydnormalisering (-14 LUFS) | `studio/greatness.py` | genbrugt |
+| Remotion-render 16:9 og 9:16, Ken Burns, kort, tidslinje, citatkort | `video/src/greatness/` | genbrugt, nyt look |
+| Kvalitetsspærre (stillbilleder højst 5 s i Shorts, gentagelser, tavshed, loop) | `quality()` | genbrugt |
+| Originalitetsspærre, beskrivelse med kreditter, REVIEW.md, privat upload, publish-tjekliste | `originality.py`, `channel.py`, `youtube.py` | genbrugt (kanal-id mangler) |
+
+Nyt for kanalen:
+- **farver og skrift:** sort #101014, guld #D3AA64, bronze #8C6240 og elfenben #F5F0E8; titler i Marcellus (romerske
+  versaler), citater i Cormorant Garamond, undertekster i Inter (alle SIL OFL);
+- **varmt filmisk farvelook** (Greatness er sort-hvid);
+- **AI-illustrationer** registreres (`add_illustration`) og står altid med "AI · AI-generated illustration · not a
+  historical record" på skærmen;
+- **to nye korttyper:** `words` (animeret typografi) og `questions` (nummererede spørgsmål, der kommer frem på det sagte
+  ord);
+- **verdenskort** i stedet for USA-kort.
+
+## 3. Tekniske muligheder, rangeret
+
+Karakterer fra 1 (dårligst) til 5 (bedst):
+
+| Mulighed | Billedkvalitet | Rettigheder | YPP | Automatisering | Pris/md | Hastighed | Skalering | Originalitet | I alt |
+|---|---|---|---|---|---|---|---|---|---|
+| **A. Remotion + fri arkiv/kunst (PD/CC0) + mærkede AI-stills + typografi + Kokoro** (valgt) | 4 | 5 | 4 | 5 | 5 | 4 | 4 | 4 | **35** |
+| B. A + AI-stills genereret pr. scene (billed-API, betalt) | 5 | 4 | 3 | 5 | 3 | 4 | 4 | 3 | 31 |
+| C. A + gratis stock-video (Pexels/Pixabay) til moderne scener | 4 | 4 | 4 | 4 | 5 | 3 | 4 | 3 | 31 |
+| D. AI-videoklip pr. scene (Veo, Runway o.l.) | 5 | 3 | 2 | 4 | 1 | 2 | 2 | 3 | 22 |
+| E. Avatar/fortæller på skærmen (HeyGen o.l.) | 4 | 3 | 1 | 4 | 1 | 3 | 3 | 2 | 21 |
+| F. 3D-rekonstruktioner (Blender) | 4 | 5 | 4 | 2 | 4 | 1 | 2 | 4 | 26 |
+
+Anbefaling:
+- **A nu**, og **C** som tilføjelse til moderne "menneske"-scener, når der er en Pexels- eller Pixabay-nøgle. Pixabay-
+  nøglen findes allerede i Market Rewind; Pexels er gratis.
+- **B kun hvis du vil**: dine egne AI-billeder fra ChatGPT (dit abonnement) er gratis for os og virker allerede (`assets/references/`).
+- D og E er netop de dyre minutpriser, guiden vil undgå. Desuden rammer en avatar, der "giver livsråd", YouTubes regel om
+  AI-personaer.
+- Stemme: Kokoro (gratis, Apache 2.0). ElevenLabs blev testet og fravalgt af dig tidligere.
+
+## 4. Pilot 1: Marcus Aurelius – Master Your Mind (Short, 9:16)
+
+Filer: `episodes/marcus-aurelius/`:
+- `short1.json`: manus, scener og billeder;
+- `research.json`: 10 fakta, hver med kildepassage, som koden har fundet på siden;
+- `assets.py`: licensregistrering.
+
+Hvad der er tjekket og forbedret i forhold til guidens eksempeltekst:
+- **Hook i første sætning:** "The emperor of Rome kept a private notebook." Slutningen leder tilbage til starten (loop).
+- **Konkret historie i stedet for generelle råd:**
+  - regeringstid 161–180;
+  - pesten 165–180;
+  - krigen ved Donau;
+  - Meditations skrevet på græsk "for his own guidance" mellem 170 og 180, med titlen *Ta eis heauton* ("to himself");
+  - linjen "Among the Quadi at the Granua".
+- **To ægte citater, ordret fra George Longs oversættelse (1862, offentligt domæne):** Meditations 8.47 ("If thou art
+  pained by any external thing...") og fra samme afsnit "Why dost thou not rather act than complain?". Stoisk fortolkning
+  holdes adskilt fra citat, som guiden kræver.
+- **Hvor ideen kommer fra:** Epiktet, der blev født som slave. Marcus' lærer Rusticus lånte ham Epiktets taler (Meditations
+  1.7).
+- **Guidens tre spørgsmål** er bevaret som skærmgrafik, der dukker op på ordet.
+- **Billeder:** museumsbuste og mønt, rytterstatuen, malerier af Delacroix (1844) og Vien (1765), Marcus-søjlen i Rom,
+  Epiktet (1715), et kort over Donau-fronten og 2 af dine AI-billeder (statuen og løberen), begge mærket på skærmen.
+- **Musik:** "Hymn To The Dawn" af Scott Buckley (CC BY 4.0, kreditlinjen kommer i beskrivelsen).
+- **Stemme:** en blanding af Kokoro-stemmerne am_michael og am_onyx (50/50), dybere end Greatness' stemme. Langsommere ved
+  citaterne og afslutningen.
+
+Det mangler din godkendelse:
+- de to AI-billeder: `python -m studio archive approve ai_statue "..."` og `ai_runner`;
+- musikken: `music_hymn_dawn`.
+
+Indtil da renderes piloten som kladde (`--allow-review`), og REVIEW.md lister de tre som åbne.
+
+## 5. De næste piloter
+
+1. **Ernest Shackleton – Leadership When Everything Goes Wrong** (Short, 120–150 s).
+   - Frank Hurleys fotos (udgivet før 1931, licensen tjekkes pr. foto) og et kort over Endurance' drift.
+   - Vinkel: beslutningerne (at opgive skibet, båden til South Georgia).
+   - Koordineres med Greatness' Shackleton-afsnit (se afsnit 1).
+2. **Nikola Tesla – The Price of Thinking Differently** (Short).
+   - Fakta adskilt fra mytologien (fx historierne om Edison).
+   - Fotos fra før 1931 og patenttegninger (offentligt domæne).
+3. **En lang pilot (8–15 min) om Marcus Aurelius** efter guidens opbygning (dilemma, kontekst, beslutninger og
+   fortolkninger, moderne liv, afslutning) og en anden selvstændig Short med en ny vinkel ("Control your response").
+
+## 6. Fra pilot til daglig drift
+
+| Periode | Output | Beslutning |
+|---|---|---|
+| Uge 1–2 | 3 lange piloter, 6 Shorts | du godkender identitet, stemme, rettigheder og fakta |
+| Uge 3–4 | 2–3 lange om ugen, 2 Shorts om dagen | sammenlign Shorts på 90–120 s, 120–150 s og 150–175 s |
+| Måned 2 | behold det, der virker | fastholdelse, gentagne seere, abonnenter |
+| Måned 3+ | op til 1 lang + 3 Shorts om dagen | kun hvis kvalitet, rettigheder og omkostninger holder |
+
+**Hvad der begrænser tempoet:**
+- **Research:** fakta med kildepassager laves i Claude-sessioner, ikke i Actions (din regel).
+- **Licensgennemgang af billeder:** Commons begrænser antallet af opslag; billederne caches.
+- **Renderingstid:** målt for piloten i `docs/render-log.md`.
+
+Én lang video og tre Shorts om dagen er et mål, der kræver en robust kø med research flere dage frem.
+
+**YouTube-regler:**
+- hver video har én vinkel;
+- originalitetsspærren sammenligner med kanalens tidligere videoer;
+- ingen citatsamlinger eller genbrugte taler;
+- AI-billeder mærkes, og YouTubes markering for syntetisk indhold slås til;
+- fortælleren er fortæller og ikke en "coach" med personlige råd.
+
+## 7. Omkostninger pr. måned
+
+- **Stemme, musik, arkiv og software:** 0 kr. (Kokoro, Scott Buckley CC BY, Commons PD/CC0, Remotion gratis for en
+  enkeltperson).
+- **Claude:** dit Max-abonnement.
+- **AI-billeder:** dine egne fra ChatGPT (allerede betalt abonnement), 0 kr. ekstra.
+- **Rendering:** GitHub Actions-minutter. Tallet pr. Short står i `docs/render-log.md`, og det lange format måles i den
+  lange pilot.
+
+## 8. Mapper
+
+```
+greatness-code/
+  PLAN.md  CLAUDE.md
+  assets/registry.json          licensregister (billeder, AI-illustrationer, musik)
+  assets/references/            ejerens 7 AI-referencebilleder
+  assets/media/                 hentede filer (ikke i git)
+  config/channels/greatness-code.json   kanal, playlister, nøgleord
+  episodes/<slug>/              research.json, assets.py, script.json, short1.json ...
+  studio/                       Python-pipeline (research, archive, tts, align, greatness, channel, youtube)
+  video/src/greatness/          Remotion-komponenter (look, kort, typografi)
+  docs/render-log.md            målte render-tider
+```
+
+Koden ligger midlertidigt i `market-room`-repoet (`greatness-code/`), fordi der endnu ikke er et repo til kanalen.
+**Opret `Ckelds/greatness-code`** (privat), så flytter jeg den derover med historikken.
+
+## 9. Hvad jeg har brug for fra dig
+
+1. Arbejdsdelingen med The History of Greatness (afsnit 1), og om navnet bliver.
+2. Godkendelse af de to AI-billeder og musikken i piloten (eller udskiftning).
+3. Et eget repo `Ckelds/greatness-code`.
+4. Senere: YouTube-kanalen og en OAuth-klient (samme fremgangsmåde som de andre kanaler).

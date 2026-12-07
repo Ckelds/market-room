@@ -1,5 +1,9 @@
 # The Market Room – ny retning (udkast til ejeren, 7. dec. 2026)
 
+> **Ikke valgt.** Ejeren havde sin egen plan: kanalen "The Greatness Code" (produktionsguide delt i denne session 7. dec.
+> 2026), bygget i `greatness-code/` (se `greatness-code/PLAN.md`). Koncept A–C nedenfor er ikke valgt; status over
+> genbrug gælder stadig.
+
 Ejeren har besluttet, at kanalens emne og idé skal skiftes helt ud: AI-værter, der diskuterer markederne, fortsætter ikke.
 Her er (1) hvad der kan genbruges, og hvad der skal væk, og (2) tre koncepter at vælge imellem. Der bygges intet, før
 ejeren har valgt.
