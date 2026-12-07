@@ -97,6 +97,14 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - **Voice:** Kokoro (kokoro-onnx) through `speakable()` in `studio/tts.py`; word times from faster-whisper.
   Pronunciation fixes go in `SAY_AS` (word -> spelling the voice says right). A fix found in one channel goes into
   every channel's `SAY_AS`.
+- **Voice & Delivery** (owner, 2026-12-07, every channel with a voice; full guide with measurements `docs/voice-delivery.md`).
+  Natural, flowing speech instead of robotic and choppy. Every writer prompt carries the guide's "VOICE & DELIVERY" block
+  (contractions, one idea per sentence, varied length, no dashes or parentheses in narration, words as they are said:
+  versus, for example, the US, Louis the Fourteenth, World War Two). Every `speakable()` (spoken text only, captions
+  keep the script): joins the tested compound nouns (`high school` -> `highschool`, so the voice gives one stress, not
+  two), turns dashes between words into commas (Kokoro drops ` - ` and `--` and barely pauses at `—`), turns
+  parentheses into commas, and writes out vs./e.g./i.e./U.S. and Roman numerals after names. Caps add no emphasis in
+  Kokoro. Join a new compound only after checking its phonemes; it breaks some words (interest rate, price tag).
 - **Years are spoken like a native English speaker** (owner, 2026-12-07, every channel and format, voice-over and any
   text written for speech). Never read a 4-digit year as a plain number. Convert it in code in `speakable()` (or the
   channel's equivalent) before the voice, and keep captions and on-screen text as digits:
@@ -191,3 +199,4 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - 2026-12-07 Greatness: years spoken per the owner rule (`studio/tts.py year_words`/`_spoken_years` in `speakable()`, decades too; 4-digit numbers before a unit word or with $ stay numbers; captions keep digits; tested with a Kokoro clip). Goddard voice regenerated and re-rendered before upload. Done in greatness-studio.
 - 2026-12-07 Odd Footnotes: owner rule on spoken years applied (`tts.year_words`, `_spoken_years` in `speakable`): 4-digit years after a year word, month, day or at a sentence start, decades, BC/AD and 3-digit years like "in 896," are read the natural way ("nineteen oh-five", "nineteen hundred", "two thousand eight", "twenty twelve", "eight ninety-six"); counts and money stay numbers. Captions keep digits; Whisper alignment matches against digits (`speakable(years=False)`), since Whisper writes years as digits. Writer prompt: years and decades as digits after a year word.
 - 2026-12-07 Market Rewind: years read the owner's way (`tts.year_words`/`_spoken_years` in `speakable()`: 1995 "nineteen ninety-five", 1905 "nineteen oh-five", 1900 "nineteen hundred", 2008 "two thousand eight", 2012 "twenty twelve", decades "the 1990s" "nineteen nineties", ranges "1983-1997" "… to …"); money, percentages and counts stay numbers; captions keep digits; `align.py` compares with years as digits (Whisper writes them so); writer prompts get a YEARS rule (digits in text). Tested with a Kokoro clip (Whisper heard the years right, word timing 100%).
+- 2026-12-07 Voice & Delivery (owner rule, above under Voice; `docs/voice-delivery.md` with Kokoro measurements and the writer block). TODO shorts-studio, deep-dive-studio, odd-footnotes, greatness-studio, money-twins (each session: writer prompts + `speakable()` rules 1-6, test clip, change-log line).
