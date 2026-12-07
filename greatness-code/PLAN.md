@@ -18,7 +18,7 @@ The History of Greatness (`greatness-studio`) ligger meget tæt på:
 Navnene ligner også hinanden. Kører begge kanaler med samme emner, konkurrerer de om de samme seere, og YouTube ser to
 næsten ens kanaler.
 
-**Anbefalet arbejdsdeling:**
+**Arbejdsdeling (besluttet af ejeren 7. dec. 2026, bindende):**
 
 | | The History of Greatness | The Greatness Code |
 |---|---|---|
@@ -27,9 +27,17 @@ næsten ens kanaler.
 | Billeder | kun ægte arkiv, sort-hvid | arkiv, kunst og museumsgenstande i farve + tydeligt mærkede AI-illustrationer + typografi |
 | Lektie | følger af historien | er selve emnet, med en konkret øvelse |
 
-Regel: samme person må ikke bruges på begge kanaler inden for 6 måneder, medmindre vinklen er helt forskellig. Derfor
-foreslås Shackleton-piloten med vinklen *"beslutninger når alt går galt"*, udgivet efter Greatness' Shackleton-afsnit
-eller byttet ud (fx Viktor Frankl eller Miyamoto Musashi). Tesla er ikke på Greatness' liste.
+Regel (bindende): **ingen person optræder på begge kanaler inden for 6 måneder.** Før en ny person vælges, tjekkes
+greatness-studios `PLAN.md` (udgivelsesplan og afsnitsliste). Tjek 7. dec. 2026:
+- **Shackleton** er Greatness' afsnit 2. januar 2027, så han er spærret her til **juli 2027**. Shackleton-piloten
+  udskydes eller byttes ud; forslag: **Epiktet** (fra slave til lærer; George Longs oversættelse fra 1877 er offentligt
+  domæne) eller **Seneca** (breve i fri oversættelse; licensen tjekkes).
+- **Tesla** står ikke på Greatness' liste og er fri.
+- **Marcus Aurelius** står ikke på Greatness' liste og er fri.
+- Greatness' kommende personer (Goddard, Roebling, Carver, Ford, Tubman, Curie, Lindbergh, Apollo 13 m.fl.) bruges ikke
+  her, før 6 måneder efter deres afsnit.
+- Playlister: Greatness har "Against All Odds"; vores hedder "The Stoic Mind", "Hard Decisions" og "Minds That Changed
+  the World".
 
 Ejeren bør tjekke navnet "The Greatness Code" for varemærker og tilgængelighed (som guiden også siger), og om det er for
 tæt på "The History of Greatness".
@@ -114,10 +122,8 @@ Indtil da renderes piloten som kladde (`--allow-review`), og REVIEW.md lister de
 
 ## 5. De næste piloter
 
-1. **Ernest Shackleton – Leadership When Everything Goes Wrong** (Short, 120–150 s).
-   - Frank Hurleys fotos (udgivet før 1931, licensen tjekkes pr. foto) og et kort over Endurance' drift.
-   - Vinkel: beslutningerne (at opgive skibet, båden til South Georgia).
-   - Koordineres med Greatness' Shackleton-afsnit (se afsnit 1).
+1. **Ernest Shackleton – Leadership When Everything Goes Wrong** er **spærret til juli 2027** (Greatness' afsnit 2. januar
+   2027). I stedet foreslås Epiktet eller Seneca; ejeren vælger.
 2. **Nikola Tesla – The Price of Thinking Differently** (Short).
    - Fakta adskilt fra mytologien (fx historierne om Edison).
    - Fotos fra før 1931 og patenttegninger (offentligt domæne).
@@ -176,7 +182,8 @@ Koden ligger midlertidigt i `market-room`-repoet (`greatness-code/`), fordi der 
 
 ## 9. Hvad jeg har brug for fra dig
 
-1. Arbejdsdelingen med The History of Greatness (afsnit 1), og om navnet bliver.
+1. ~~Arbejdsdelingen med The History of Greatness~~ (besluttet 7. dec.). Om navnet bliver, og hvem der erstatter
+   Shackleton i piloterne.
 2. Godkendelse af de to AI-billeder og musikken i piloten (eller udskiftning).
 3. Et eget repo `Ckelds/greatness-code`.
 4. Senere: YouTube-kanalen og en OAuth-klient (samme fremgangsmåde som de andre kanaler).

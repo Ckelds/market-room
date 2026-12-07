@@ -27,8 +27,10 @@ everything in the videos are in English.
   practical question or exercise, never as personal, medical, legal or financial advice.
 - **One angle per video** (`angle` in the script); the originality gate compares with the channel's earlier videos.
 - Shorts resolve what they set up, end on the line that loops back to the first, no end card.
-- Overlap with The History of Greatness: idea-first here, person-first there; no person on both channels within
-  6 months unless the angle is clearly different (PLAN.md §1).
+- **Split with The History of Greatness (owner's decision, 7 Dec 2026, binding):** History of Greatness is person-first
+  archive documentary; The Greatness Code is idea-first, one mental skill per video, labelled AI illustrations allowed.
+  **No person appears on both channels within 6 months**: before choosing a person, check greatness-studio's PLAN.md
+  (release table and episode list). Shackleton is theirs on 2 Jan 2027, so not here before July 2027.
 - Uploads are private until the owner ticks the checklist. No paid services without the owner's yes.
 - Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`; no model names in repo files.
 
