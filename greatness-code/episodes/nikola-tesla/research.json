@@ -1,0 +1,164 @@
+{
+  "slug": "nikola-tesla",
+  "person": "Nikola Tesla",
+  "researched": "2026-12-07",
+  "researched_by": "Claude Code session with web access (owner's rule: research only in Claude sessions)",
+  "sources": {
+    "my_inventions": "Nikola Tesla, My Inventions (1919), his autobiography, on Wikisource (public domain)",
+    "wiki": "Wikipedia (only for well-cited, uncontroversial facts)"
+  },
+  "facts": [
+    {
+      "id": "arrived",
+      "kind": "fact",
+      "text": "In 1884 Tesla emigrated to the United States.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "1884, he migrated to the United States"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "edison_works",
+      "kind": "fact",
+      "text": "He worked at the Edison Machine Works in New York City before he struck out on his own.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "Edison Machine Works in New York City before he struck out on his own"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "joke",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written 35 years later",
+      "text": "The Manager had promised me fifty thousand dollars on the completion of this task but it turned out to be a practical joke.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "The Manager had promised me fifty thousand dollars on the completion of this task but it turned out to be a practical joke."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "later_versions",
+      "kind": "fact",
+      "text": "Later versions of the story have Thomas Edison himself offering and then reneging on the deal.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "Later versions of this story have Thomas Edison himself offering and then reneging on the deal"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "arc_lamp",
+      "kind": "quote",
+      "speaker": "Tesla's business partners, as he remembered them",
+      "when": "My Inventions, 1919",
+      "said_how": "quoted by Tesla in his autobiography",
+      "text": "No, we want the arc lamp. We don't care for this alternating current of yours.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "No, we want the arc lamp. We don't care for this alternating current of yours."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "penniless",
+      "kind": "fact",
+      "text": "His investors left him penniless; he worked electrical repair jobs and as a ditch digger for $2 per day.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "leaving the inventor penniless",
+        "as a ditch digger for $2 per day"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "patents_1888",
+      "kind": "fact",
+      "text": "His AC induction motor and related polyphase AC patents were licensed by Westinghouse Electric in 1888.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "polyphase AC patents, licensed by Westinghouse Electric in 1888"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "fair_1893",
+      "kind": "fact",
+      "text": "A Westinghouse display of the Tesla Polyphase System was shown at Chicago's 1893 Columbian Exposition.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "A Westinghouse display of the \"Tesla Polyphase System\" at Chicago's 1893 Columbian Exposition"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "method",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own description of how he worked",
+      "text": "My method is different. I do not rush into actual work. When I get an idea I start at once building it up in my imagination.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "My method is different. I do not rush into actual work. When I get an idea I start at once building it up in my imagination."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "morgan",
+      "kind": "fact",
+      "text": "In March 1901, J. P. Morgan agreed to give Tesla $150,000 to build a wireless station on Long Island.",
+      "url": "https://en.wikipedia.org/wiki/Wardenclyffe_Tower",
+      "evidence": [
+        "Morgan signed a contract with Tesla in March 1901, agreeing to give the inventor $150,000",
+        "to develop and build a wireless station"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "abandoned",
+      "kind": "fact",
+      "text": "Additional investment could not be found; the project was abandoned in 1906, and the tower was demolished for scrap in 1917 to satisfy Tesla's debts.",
+      "url": "https://en.wikipedia.org/wiki/Wardenclyffe_Tower",
+      "evidence": [
+        "Additional investment could not be found, and the project was abandoned in 1906, never to become operational",
+        "the tower was demolished for scrap in 1917"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "photo_myth",
+      "kind": "fact",
+      "text": "The famous Colorado Springs picture is a multiple exposure; the long arcs were produced for effect.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "A multiple exposure picture of Tesla sitting next to his",
+        "but only produced for effect by rapidly cycling the power switch"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "last_years",
+      "kind": "fact",
+      "text": "Having spent most of his money, Tesla lived in a series of New York hotels, leaving unpaid bills; he died in New York City in January 1943.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "Having spent most of his money, Tesla lived in a series of New York hotels, leaving behind unpaid bills. He died in New York City in January 1943."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "demo_1888",
+      "kind": "fact",
+      "text": "Tesla demonstrated his induction motor in 1888, and Westinghouse licensed the patent the same year.",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+      "evidence": [
+        "Tesla's demonstration of his induction motor and Westinghouse's subsequent licensing of the patent, both in 1888"
+      ]
+    }
+  ]
+}

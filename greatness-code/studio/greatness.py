@@ -727,9 +727,11 @@ def describe(script: dict, res: dict, props: dict, *, short: bool = False, long_
 
 CHECKLIST = [
     ("Concrete source page and rights status documented for every asset",
-     lambda c: all(a.get("source_page") and a.get("status") for a in c["assets"])),
+     lambda c: all((a.get("source_page") or a.get("file_url", "").startswith("repo:")) and a.get("status")
+                   for a in c["assets"])),
     ("Licence allows commercial use, editing and distribution (PD, CC0 or CC BY only; no SA/NC/ND)",
-     lambda c: all(a["license_code"] in ("pd", "cc0", "cc-by") and a["status"] in ("ok", "approved")
+     lambda c: all((a["license_code"] in ("pd", "cc0", "cc-by") and a["status"] in ("ok", "approved"))
+                   or (a["license_code"] == "owner-ai" and a["status"] == "approved")  # the owner's own AI images
                    for a in c["assets"])),
     ("Original sound, music, third-party rights and personality rights checked", None),
     ("Original script, verified facts, own narrative angle and relevant archive material",
