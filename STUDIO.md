@@ -97,6 +97,21 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - **Voice:** Kokoro (kokoro-onnx) through `speakable()` in `studio/tts.py`; word times from faster-whisper.
   Pronunciation fixes go in `SAY_AS` (word -> spelling the voice says right). A fix found in one channel goes into
   every channel's `SAY_AS`.
+- **Foreign currency always with its US-dollar equivalent** (owner, 2026-12-07, all channels; `docs/quality-rules-2026-12-07.md` §1).
+  Any non-USD amount in narration, on screen, title or description gets the USD figure in the same sentence ("500 million
+  yen, about 3.4 million dollars at the time"). The USD figure comes from code (FRED exchange rate for the date; CPI for
+  "in today's money") or a cited source, never from the model; without one, use a comparison from the research instead.
+- **Names said right** (owner, 2026-12-07, all channels; §2). Games, franchises, characters and foreign names are said the
+  way English-speaking fans say them: shared `SAY_AS` starter list (Luffy "Loofy", Monkey D. Luffy "Monkey Dee Loofy",
+  Usopp "Oosop", Pikachu "Peekachoo", Shueisha "Shooaysha"), a per-script `pronounce` list from the writer, respellings
+  without hyphens, and a Whisper check that lists unheard names in REVIEW.md.
+- **Script and visual storytelling at the Greatness standard** (owner, 2026-12-07, all channels except Greatness, which
+  sets the standard; §3): one question, a story shape with causal links, concrete beats, every scene changes what the
+  viewer sees and shows what the voice names, a quality gate (holds, repeats, hook, dead air) and three independent
+  reviews (story, visuals, sound/metadata) before the owner sees the video.
+- **No screen shake** (owner, 2026-12-07, all channels; §4): nothing shakes the whole frame or camera. Impacts get a small
+  scale punch (<= 3 %), a flash or ring and the sound; character trembles <= 1.5 px or none; "shake" is removed from
+  writer effect lists.
 - **Voice & Delivery** (owner, 2026-12-07, every channel with a voice; full guide with measurements `docs/voice-delivery.md`).
   Natural, flowing speech instead of robotic and choppy. Every writer prompt carries the guide's "VOICE & DELIVERY" block
   (contractions, one idea per sentence, varied length, no dashes or parentheses in narration, words as they are said:
@@ -202,3 +217,4 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - 2026-12-07 Deep Dive: years and decades are spoken by the owner's rule (`tts.year_words`, `_spoken_years` in speakable(): 1905 "nineteen oh-five", 1900 "nineteen hundred", 2008 "two thousand eight", 2012 "twenty twelve", 1990s "nineteen nineties"); amounts stay numbers; captions keep digits (Whisper timing checked on a Kokoro clip); the writer prompt keeps years as digits.
 - 2026-12-07 Deep Dive (owner): every episode run makes its first two Shorts (whole story + chapter 1) right after the upload, private and unscheduled; the daily Short job schedules one a day once the episode is public or scheduled.
 - 2026-12-07 Voice & Delivery (owner rule, above under Voice; `docs/voice-delivery.md` with Kokoro measurements and the writer block). TODO shorts-studio, deep-dive-studio, odd-footnotes, greatness-studio, money-twins (each session: writer prompts + `speakable()` rules 1-6, test clip, change-log line).
+- 2026-12-07 Four owner rules (above; `docs/quality-rules-2026-12-07.md`): USD equivalent for foreign currency, names said right (shared SAY_AS starter list), Greatness-standard storytelling, no screen shake. TODO shorts-studio, deep-dive-studio, odd-footnotes, greatness-studio (currency, names, shake check), money-twins.
