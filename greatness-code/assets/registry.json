@@ -150,7 +150,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "Colorado Springs",
-      "depicts": "Multiple-exposure photograph of Tesla in his laboratory"
+      "depicts": "Multiple-exposure photograph of Tesla in his laboratory",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg/3840px-Nikola_Tesla%2C_with_his_equipment_EDIT.jpg",
+      "sha256": "598a0efee4472a15954d310e49cc9dac1af26eb6b970245c0d3383ef49968b2b",
+      "px": [
+        3200,
+        2416
+      ]
     },
     "column": {
       "kind": "photo",
@@ -284,7 +290,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "Goerck Street, New York",
-      "depicts": "The Edison Machine Works"
+      "depicts": "The Edison Machine Works",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Edison_machine_works_goerck_street_new_york_1881.jpg/960px-Edison_machine_works_goerck_street_new_york_1881.jpg",
+      "sha256": "826265703e541b838de299ec15a04185ff65ea03f02c80a6316d20f312638c94",
+      "px": [
+        960,
+        844
+      ]
     },
     "epictetus": {
       "kind": "photo",
@@ -383,7 +395,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "World's Columbian Exposition, Chicago",
-      "depicts": "Westinghouse exhibit of the Tesla polyphase system"
+      "depicts": "Westinghouse exhibit of the Tesla polyphase system",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tesla_polyphase_exhibit_at_1893_worlds_fair.png/500px-Tesla_polyphase_exhibit_at_1893_worlds_fair.png",
+      "sha256": "a96e8aef6e4d3c933de923e36b285b21e27690c408ade7c4a54afd18b9fcd291",
+      "px": [
+        500,
+        394
+      ]
     },
     "music_hymn_dawn": {
       "kind": "music",
@@ -426,7 +444,10 @@
       "origin": "",
       "status": "review",
       "status_reason": "added by hand: check the source page",
-      "checked": "2026-12-07"
+      "checked": "2026-12-07",
+      "downloaded_from": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/06/sb_titan.mp3",
+      "sha256": "fb921a09cc6181228b14945c7a6b90b50a83f4f38a37644a383bf7c70ea83729",
+      "seconds": 175.8
     },
     "patent_1900": {
       "kind": "photo",
@@ -454,7 +475,13 @@
       "status_reason": "public domain in the US: PD-old-auto-expired",
       "checked": "2026-12-07",
       "origin": "",
-      "depicts": "Tesla's patent drawing: system of transmission of electrical energy"
+      "depicts": "Tesla's patent drawing: system of transmission of electrical energy",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png/1280px-US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png",
+      "sha256": "9bf172b20acb67815bf3a0240cf6b3c31d97408f3b2cd825fc6a53be893c4ee1",
+      "px": [
+        1280,
+        1728
+      ]
     },
     "tesla_1895": {
       "kind": "photo",
@@ -483,7 +510,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "New York",
-      "depicts": "Nikola Tesla, photographed by Napoleon Sarony"
+      "depicts": "Nikola Tesla, photographed by Napoleon Sarony",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Nikola_Tesla_by_Sarony_-_Seifer_archives.jpeg/1920px-Nikola_Tesla_by_Sarony_-_Seifer_archives.jpeg",
+      "sha256": "c46224d03b7787c196c66a43f7e14d80f66ee4014455b672a8f058c3cd6e2def",
+      "px": [
+        1920,
+        2658
+      ]
     },
     "tesla_sarony": {
       "kind": "photo",
@@ -512,7 +545,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "New York",
-      "depicts": "Nikola Tesla, photographed by Napoleon Sarony"
+      "depicts": "Nikola Tesla holding a wirelessly lit lamp, photographed by Napoleon Sarony",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nikola_Tesla_by_Sarony_c1898.jpg/960px-Nikola_Tesla_by_Sarony_c1898.jpg",
+      "sha256": "481eaafe707792271c30d69c8ad720aba1a351e11c633c25f25b4f2f332203b0",
+      "px": [
+        960,
+        1228
+      ]
     },
     "tesla_young": {
       "kind": "photo",
@@ -540,7 +579,13 @@
       "status_reason": "public domain in the US: PD-old-100-expired",
       "checked": "2026-12-07",
       "origin": "",
-      "depicts": "Nikola Tesla"
+      "depicts": "Nikola Tesla",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nikola_Tesla_%281890%29.jpg/500px-Nikola_Tesla_%281890%29.jpg",
+      "sha256": "572c50a5862267a0d47e6c318b3e39a9fcbe67ec48de52ed9665703652d4b817",
+      "px": [
+        500,
+        670
+      ]
     },
     "vien": {
       "kind": "photo",
@@ -603,7 +648,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "Shoreham, Long Island",
-      "depicts": "Wardenclyffe Tower"
+      "depicts": "Wardenclyffe Tower",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wardenclyffe_Tower_-_1904.jpg/500px-Wardenclyffe_Tower_-_1904.jpg",
+      "sha256": "f1588d0d2cfbdbac300ea685fba77b2a4f72630d941e87011c728022b26aa4a3",
+      "px": [
+        500,
+        334
+      ]
     },
     "wardenclyffe_full": {
       "kind": "photo",
@@ -632,7 +683,13 @@
       "checked": "2026-12-07",
       "origin": "",
       "place": "Shoreham, Long Island",
-      "depicts": "Wardenclyffe Tower"
+      "depicts": "Wardenclyffe Tower",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/3/36/Wardenclyffe_Tower_full_view.jpg",
+      "sha256": "dd005a4574f93103af283c64e62ec626dc45e0ed54735d6f39317ebec2522ab0",
+      "px": [
+        345,
+        600
+      ]
     }
   }
 }

@@ -158,7 +158,8 @@
       "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
       "evidence": [
         "Tesla's demonstration of his induction motor and Westinghouse's subsequent licensing of the patent, both in 1888"
-      ]
+      ],
+      "checked": "found"
     }
   ]
 }

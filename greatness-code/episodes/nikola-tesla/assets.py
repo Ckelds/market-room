@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from studio import archive as a  # noqa: E402
 
 C = [
-    ("tesla_sarony", "Nikola Tesla by Sarony c1898.jpg", "c. 1898", "New York", "Nikola Tesla, photographed by Napoleon Sarony"),
+    ("tesla_sarony", "Nikola Tesla by Sarony c1898.jpg", "c. 1898", "New York", "Nikola Tesla holding a wirelessly lit lamp, photographed by Napoleon Sarony"),
     ("tesla_young", "Nikola Tesla (1890).jpg", "c. 1890", "", "Nikola Tesla"),
     ("tesla_1895", "Nikola Tesla by Sarony - Seifer archives.jpeg", "c. 1895", "New York", "Nikola Tesla, photographed by Napoleon Sarony"),
     ("colorado", "Nikola Tesla, with his equipment EDIT.jpg", "1899", "Colorado Springs",
