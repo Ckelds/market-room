@@ -692,7 +692,7 @@ def describe(script: dict, res: dict, props: dict, *, short: bool = False, long_
         n = source_name(u)
         lines.append(f"• {n + ': ' if n else ''}{u}")
     visual = [reg[aid] for aid in used if reg[aid]["kind"] in ("photo", "film")]
-    lines += ["", "Archive photos and film (cropped, graded and slowly zoomed)"]
+    lines += ["", "Images (cropped, graded and slowly zoomed)"]
     groups: dict[str, list[str]] = {}
     for a in visual:
         if a["license_code"] in ("pd", "cc0"):  # no attribution required by law; credited anyway, grouped by archive
@@ -755,7 +755,7 @@ def review_md(slug: str, script: dict, problems: list[str], warnings: list[str],
               "- [ ] No photo or film is presented as a different event, place or date than its label says",
               "- [ ] The lessons follow from the story and do not overclaim",
               "- [ ] Music: after upload, release any Content ID claim (the credit is in the description)",
-              "- [ ] Upload as private; add the AI disclosure (altered/synthetic: voice only) in Studio", ""]
+              "- [ ] Upload as private; add the AI disclosure (altered/synthetic: AI voice and labelled AI illustrations) in Studio", ""]
     if problems or warnings:
         lines += ["## Open points", ""] + [f"- **blocking:** {p}" for p in problems] + [f"- {w}" for w in warnings] + [""]
     lines += ["## Assets and licences", "", "| id | licence | status | source |", "|---|---|---|---|"]
@@ -809,7 +809,8 @@ def make(slug: str, *, script_name: str = "script.json", vertical: bool = False,
         video = render(job, props, job_id, comp, used_assets(script))
         video.replace(final_name)
     problems += qc(final_name, job, size)
-    long_title = load(slug)[0]["title"] if vertical else ""
+    # a Short points to its long video when there is one (a standalone pilot Short has none yet)
+    long_title = load(slug)[0]["title"] if vertical and (episode_dir(slug) / "script.json").exists() else ""
     desc = describe(script, res, props, short=vertical, long_title=long_title)
     (job / "description.txt").write_text(desc, encoding="utf-8")
     reg = archive.registry()["assets"]
