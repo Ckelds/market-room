@@ -125,8 +125,9 @@ Hvad der er tjekket og forbedret i forhold til guidens eksempeltekst:
 - **Billeder:** museumsbuste og mønt, rytterstatuen, malerier af Delacroix (1844) og Vien (1765), Marcus-søjlen i Rom,
   Epiktet (1715), et kort over Donau-fronten og 2 af dine AI-billeder (statuen og løberen), begge mærket på skærmen.
 - **Musik:** "Hymn To The Dawn" af Scott Buckley (CC BY 4.0, kreditlinjen kommer i beskrivelsen).
-- **Stemme:** en blanding af Kokoro-stemmerne am_michael og am_onyx (50/50), dybere end Greatness' stemme. Langsommere ved
-  citaterne og afslutningen.
+- **Stemme:** kanalens egen blanding af Kokoro-stemmerne am_fenrir og am_onyx (50/50), som ingen anden kanal bruger
+  (af_heart, af_bella, bm_fable, am_michael, am_adam, am_eric og bm_george er optaget). Langsommere ved citaterne og
+  afslutningen.
 
 Det mangler din godkendelse:
 - de to AI-billeder: `python -m studio archive approve ai_statue "..."` og `ai_runner`;
@@ -145,6 +146,11 @@ Indtil da renderes piloten som kladde (`--allow-review`), og REVIEW.md lister de
    fortolkninger, moderne liv, afslutning) og en anden selvstændig Short med en ny vinkel ("Control your response").
 
 ## 6. Fra pilot til daglig drift
+
+**Ejerens 3-måneders plan (STUDIO.md, gælder til 7. marts 2027):** når ejeren har godkendt piloten, højst **1 Short om
+dagen og 1 lang video om ugen**. Guidens 3 Shorts + 1 lang om dagen er først aktuelt efter testperioden og kun med
+ejerens ja. Tabellen nedenfor er derfor den langsigtede plan.
+
 
 | Periode | Output | Beslutning |
 |---|---|---|

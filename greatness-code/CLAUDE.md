@@ -45,7 +45,7 @@ everything in the videos are in English.
 Black #101014, gold #D3AA64, bronze #8C6240, ivory #F5F0E8; Marcellus (titles), Cormorant Garamond (quotes), Inter
 (captions), all SIL OFL in `video/public/fonts`. Pictures keep colour under a warm cinematic grade. Visual types: photo
 (Ken Burns), quote, words (animated typography), questions, map (world), timeline, stat, lesson, title. Voice: Kokoro
-blend `am_michael:0.5+am_onyx:0.5` at 0.9 (scenes may set `speed`). Music: CC BY tracks (Scott Buckley) with the exact
+blend `am_fenrir:0.5+am_onyx:0.5` at 0.9 (own voice: no other channel uses either) (scenes may set `speed`). Music: CC BY tracks (Scott Buckley) with the exact
 credit line in the description.
 
 ## Commands

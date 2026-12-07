@@ -31,7 +31,7 @@ from .config import ROOT, VIDEO_DIR, read_json, write_json
 EPISODES = ROOT / "episodes"
 OUT = ROOT / "out"
 FPS = 30
-VOICE = {"voice": "am_michael:0.5+am_onyx:0.5", "speed": 0.9}  # the channel's own blended narrator (F0 ~104 Hz)
+VOICE = {"voice": "am_fenrir:0.5+am_onyx:0.5", "speed": 0.9}  # the channel's own blended narrator (F0 ~106 Hz); no other channel uses either voice
 CHAPTER_WORDS = "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN".split()
 SCENE_GAP = 0.32      # pause between scenes inside a chapter
 CHAPTER_GAP = 0.9     # pause before a new chapter
