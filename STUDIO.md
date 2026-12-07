@@ -97,6 +97,18 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - **Voice:** Kokoro (kokoro-onnx) through `speakable()` in `studio/tts.py`; word times from faster-whisper.
   Pronunciation fixes go in `SAY_AS` (word -> spelling the voice says right). A fix found in one channel goes into
   every channel's `SAY_AS`.
+- **Years are spoken like a native English speaker** (owner, 2026-12-07, every channel and format, voice-over and any
+  text written for speech). Never read a 4-digit year as a plain number. Convert it in code in `speakable()` (or the
+  channel's equivalent) before the voice, and keep captions and on-screen text as digits:
+  - default: split into two pairs: 1995 = "nineteen ninety-five", 1776 = "seventeen seventy-six";
+  - a zero in the tens place is "oh", never "zero": 1905 = "nineteen oh-five", 1809 = "eighteen oh-nine";
+  - years ending in 00 use "hundred": 1900 = "nineteen hundred", 1800 = "eighteen hundred";
+  - 2000-2009 as a whole number (US style, our channels' default): 2000 = "two thousand", 2008 = "two thousand eight";
+  - 2010 and later: two pairs: 2012 = "twenty twelve", 2026 = "twenty twenty-six";
+  - never "hundred and" in a normal year (not "nineteen hundred and ninety").
+  Only 4-digit numbers that are years (1000-2099 in a date or year context: "in 1995", "since 2008", "1990s" ->
+  "nineteen nineties", "the 2000s" -> "the two thousands"); amounts ("$1,995", "2,026 shares") stay numbers. Test with a
+  short Kokoro clip before pushing.
 - **Music and sound:** code-made music bed (`studio/music.py`), whooshes on cuts; Odd Footnotes also has cued pops and
   booms (`_sfx_events`), the model for the others.
 - **Video:** Remotion 4.0.548; in cloud sessions render with
@@ -175,3 +187,4 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - 2026-12-07 Market Rewind volume cut (owner approved the overmappe's plan): about 3 videos a day instead of 6. One race a day at 14:10 UTC, bars on even and lines on odd days of the year (`race-shorts.yml`, `date -u +%j`); World Race Mon/Wed/Fri 12:20 UTC (`world-race.yml`). Planlægger switched in step (17:40 line-race task disabled). Other formats unchanged.
 - 2026-12-07 Odd Footnotes: daily Shorts go out at a fixed 18:41 UTC (the first one at least 20 h after the run, on a day with no Short yet; `studio/clip.py _publish_at`), so a late backup cron run no longer schedules a Short in the night (as Deep Dive did with 17:00 UTC). Long format: the title and description are repaired on their own when they use numbers the facts lack (a run failed all 6 attempts on it). The 07:17 Planlægger slot could not dispatch odd-footnotes (repo access needs the owner); the session dispatched it by hand.
 - 2026-12-06 Deep Dive: YPP plan implemented (`studio/originality.py`; angle, structure and hook style in the outline; Shorts with angle, shape and their own titles; critic notes in REVIEW.md; stricter advice and first-person checks). History in `history/deep-dive/originality.jsonl` (Actions cache) plus committed scripts.
+- 2026-12-07 Years spoken like a native English speaker (owner rule, above under Voice): pairs, "oh" for a zero tens digit, "hundred" for 00, "two thousand (eight)" for 2000-2009, pairs from 2010; captions keep digits. TODO shorts-studio, deep-dive-studio, odd-footnotes, greatness-studio, money-twins (each session implements it in its `speakable()` and tests).
