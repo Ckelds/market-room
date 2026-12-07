@@ -31,6 +31,12 @@ everything in the videos are in English.
   archive documentary; The Greatness Code is idea-first, one mental skill per video, labelled AI illustrations allowed.
   **No person appears on both channels within 6 months**: before choosing a person, check greatness-studio's PLAN.md
   (release table and episode list). Shackleton is theirs on 2 Jan 2027, so not here before July 2027.
+- **Split with The Human Experiment (owner's decision, 7 Dec 2026, binding):** The Human Experiment is evidence-led
+  behavioural science (studies, experiments, research ledger). Here: philosophy and historical example only, **no
+  study-claims**. Cite a philosopher's own words or a historical event, never "studies show" (`check` blocks such
+  phrases). "Quiet Confidence" and "Why Your Brain Chooses Comfort" are theirs. **No topic runs on both channels within
+  6 months**: check the shared topic register (shorts-studio `docs/topic-register.md`) and send new planned/published
+  topics to "Studio (overmappe)" to merge.
 - Uploads are private until the owner ticks the checklist. No paid services without the owner's yes.
 - Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`; no model names in repo files.
 

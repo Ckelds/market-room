@@ -42,6 +42,20 @@ greatness-studios `PLAN.md` (udgivelsesplan og afsnitsliste). Tjek 7. dec. 2026:
 Ejeren bør tjekke navnet "The Greatness Code" for varemærker og tilgængelighed (som guiden også siger), og om det er for
 tæt på "The History of Greatness".
 
+### Arbejdsdeling med The Human Experiment (besluttet af ejeren 7. dec. 2026, bindende)
+
+- **The Human Experiment** er evidensbaseret adfærdsvidenskab: studier, eksperimenter og et forskningsregister.
+- **The Greatness Code** er filosofi og historiske eksempler **uden påstande om studier**. Vi citerer en filosofs egne ord
+  eller en historisk begivenhed, aldrig "studies show". `check` blokerer den slags formuleringer.
+- "Quiet Confidence" og "Why Your Brain Chooses Comfort" hører til The Human Experiment.
+- **Intet emne kører på begge kanaler inden for 6 måneder.** Fælles emneregister: shorts-studio `docs/topic-register.md`.
+  Nye planlagte og udgivne emner sendes til overmappen, som fletter dem ind.
+- Guidens serie "Stoic philosophy + psychology" bliver derfor ren filosofi: psykologien kommer fra filosofferne selv, ikke
+  fra moderne forskning.
+
+Tjek af vores emner 7. dec.: Marcus Aurelius "Master Your Mind" (stoisk selvkontrol; ingen studier i manus), Tesla "The
+Price of Thinking Differently", Epiktet eller Seneca og den lange Marcus-pilot rører ikke The Human Experiments emner.
+
 ## 2. Hvad der genbruges fra studiet
 
 Kanalen er bygget som en selvstændig kopi af Greatness' pipeline (ingen andre kanaler er ændret):

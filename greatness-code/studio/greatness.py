@@ -39,6 +39,9 @@ LEAD = 0.12           # a cut lands this long before the first word of its scene
 MUSIC_LEVEL = 0.21    # music gain under the voice (before ducking), and between lines
 MUSIC_SOLO = 0.55     # music gain in scenes without narration (brand sting, film, end card)
 MUSIC_RMS_DB = -18.0  # every music part is levelled to this before the gains above
+STUDY_CLAIM = re.compile(r"\b(stud(y|ies) (show|shows|found|suggests?)|research(ers)? (show|shows|found|suggests?)|"
+                         r"scientists? (found|discovered|say)|according to (a|one|new) (study|survey|experiment)|"
+                         r"psychologists? (found|discovered)|experiments? (show|shows|found))\b", re.I)
 QUOTE_HOLD = 1.8      # extra seconds a quote card stays up after its last word, so it can be read in full
 # STUDIO.md: say the video was made "with AI assistance" and reviewed by a human; never a model or vendor name
 AI_DISCLOSURE = ("Made with AI assistance: the narration is an AI voice. Some images are AI-generated illustrations; "
@@ -188,6 +191,12 @@ def check(slug: str, *, refresh: bool = False, allow_review: bool = False,
                 if n not in cited:
                     msg = f"{where}: the number {n} in {plain(sc['narration'])[:70]!r} is not in its cited facts"
                     (warnings if n < 100 and not sc.get("facts") else problems).append(msg)
+    # owner's split with The Human Experiment (7 Dec 2026): no study-claims here; philosophy and history only
+    for i, sc in enumerate(scenes(script)):
+        m = STUDY_CLAIM.search(plain(sc.get("narration", "")))
+        if m:
+            problems.append(f"chapter {sc['chapter']} scene {i}: study-claim {m.group(0)!r}: The Greatness Code cites a "
+                            "philosopher's own words or a historical event, not research (that is The Human Experiment)")
     # owner rule (Dec 2026): a non-USD amount needs the dollar figure in the same sentence, or a comparison
     from . import money
     texts = [("title", script.get("title", ""), None), ("youtube_title", script.get("youtube_title", ""), None),
