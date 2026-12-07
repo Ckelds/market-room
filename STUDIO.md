@@ -94,6 +94,51 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`, with the session's attribution
   lines; no model names in repo files.
 
+## 3-month plan: focus on the channels that work (owner, 7 Dec 2026 to 7 Mar 2027)
+
+Goal: by **7 March 2027** keep and grow the channels viewers choose, stop the rest, and apply for the YouTube Partner
+Program (YPP) only with channels that look like original work, not mass uploads. YouTube reviews the applying
+channel's main theme, most-viewed videos, newest videos and watch-time share, so quality in these three months is
+the application.
+
+**Pace during the test (lower than before; each channel session sets its workflows and tells Planlægger):**
+
+| Channel | Long videos | Shorts |
+|---|---|---|
+| Market Rewind | none | at most 2 a day (the formats with the best viewed-vs-swiped; World Race counts as one) |
+| Deep Dive | 2 a week after the first month (until then every other day, as now) | 1 a day |
+| Odd Footnotes | Mon, Wed, Fri | 1 a day |
+| Money Twins | Mon, Wed, Fri once the owner approves the first long video | none until then |
+| The History of Greatness | 1 every 2 weeks | 2-3 per person |
+| The Greatness Code | 1 a week after the owner approves the pilot | 1 a day after the pilot |
+| The Human Experiment | 1 a week after the owner approves the pilot | 1 a day after the pilot |
+| Ember & Moss | paused | paused |
+
+No channel raises its pace during the test without the owner. A video that fails the quality gate or the combined
+review is skipped, never pushed out to keep a slot.
+
+**Distinct channels.** Each channel keeps its own voice, look, music and title style; no two channels share a Kokoro
+voice (Greatness Code and Human Experiment choose ones not used elsewhere) or a recognisable template.
+
+**What we measure** (YouTube Analytics per channel; each session needs its token with `yt-analytics.readonly`;
+the Studio session reports it in the daily review and in a monthly summary on 7 Jan, 7 Feb and 7 Mar):
+- Shorts: viewed-vs-swiped share, average percentage viewed, subscribers per 1,000 views.
+- Long videos: average percentage viewed and average view duration, click-through rate, returning viewers,
+  subscribers per 1,000 views.
+- Trend: month on month growth of views, watch hours and subscribers.
+- Pace toward YPP: 1,000 subscribers plus 4,000 public watch hours in 12 months, or 1,000 subscribers plus
+  10 million Shorts views in 90 days.
+
+**Decision on 7 March 2027** (the owner decides; Studio prepares a ranked table):
+- **Keep and focus:** clear upward trend and retention at or above the channel's own first-month level; apply for
+  YPP as soon as the thresholds are met and the newest and most-viewed videos pass the quality gate.
+- **Pause:** flat or falling with weak retention. Stop uploads and hide the channel (reversible in YouTube settings).
+  Do not delete.
+- **Delete** only a channel whose content could itself count against the owner (template volume, reused content).
+- Phone verification (custom thumbnails, videos over 15 min): a new number goes to the two channels with the best
+  results after the first month, not to the next channels in line.
+- The freed time goes to the channels that are kept (better research, more original visuals), not to new channels.
+
 ## Shared building blocks (keep them in step)
 
 - **Voice:** Kokoro (kokoro-onnx) through `speakable()` in `studio/tts.py`; word times from faster-whisper.
@@ -241,3 +286,4 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - 2026-12-07 Deep Dive: the four owner rules of 7 Dec. (1) USD equivalents computed in code from FRED FX for the fact's month (`_add_usd`, fact field `usd`), checked per sentence. (2) SAY_AS starter list (Loofy, Monkey Dee Loofy, Gol Dee Roger, Oosop, Peekachoo, Shooaysha) + outline `pronounce` list + Whisper name check in REVIEW.md. (3) STORY block in the writer prompts and a "same picture twice in a row" check; the full quality gate and three post-render reviews are proposed to the owner. (4) No screen shake: stage "shake" → 3% punch + flash and removed from the writer's effects, trembles ≤1.5 px, the 1.5 px scene jitter removed.
 - 2026-12-07 Market Rewind (owner: "go with your recommendations"): (1) each "$X into a stock" format asks its own question in its writer (`quality.FORMAT_QUESTION`: invest-history WHEN the money was made, versus WHICH ONE a holder would have regretted, monthly-plan WHAT IT FELT LIKE to keep paying in, crash-files HOW LONG the way back took); not merged. (2) YouTube category Education (27) for the evergreen formats and races; market-wrap, market-news and weekly-wrap stay News & Politics (25). (3) `python -m studio stats` and the `stats` workflow (dispatch only): per-video views, average view, % viewed, likes, subscribers. Needs the owner to run `python -m studio auth youtube` once more (adds yt-analytics.readonly) and update the YOUTUBE_TOKEN_JSON secret; uploads keep working with the old token. (4) Sourced "why" research in the app for the chart formats: not now (risk of invented causes; revisit after YPP).
 - 2026-12-07 Deep Dive (owner chose one combined review instead of three): `combined_review` after each render (story, visuals, sound, metadata) at the top of REVIEW.md, high findings first; USD figures of every converted amount are allowed in the number check.
+- 2026-12-07 Owner approved the **3-month plan** (section above): lower pace on every channel during the test (Market Rewind at most 2 Shorts a day, new channels 1 Short a day and 1 long a week after their pilots), distinct voices and looks, YouTube Analytics measures, monthly summaries on 7 Jan, 7 Feb and 7 Mar, decision on 7 Mar 2027: keep and apply for YPP, pause (hide, not delete) or delete only harmful channels. TODO each channel session: set its workflows to the pace table and tell Planlægger.
