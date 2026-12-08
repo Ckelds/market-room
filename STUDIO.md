@@ -82,6 +82,7 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
 - Never invent numbers, quotes, causes or sources; every figure traces to a cited fact or downloaded data. Finance
   content describes what happened: no advice, predictions or hype.
 - No clips, faces or cloned voices of real people, no news footage, no copyrighted music. Cartoon people are generic
+  roles. Genre inspiration only: never copy another creator's characters, names, scripts, voice, art or titles.
 - **Company material** (owner's decision, 8 Dec 2026, all channels about companies, products or brands): a video may show real images of the companies and products it discusses. This covers product and packaging photos, official card, game and character art (also as decoration, e.g. One Piece or Pokémon characters), logos and official key visuals. Conditions:
   - Use the official source or the marketplace listing of the product.
   - Fit it into the channel's own design: frame, layout and our own text and numbers. Never a full-screen copy and never a whole page, video or article.
@@ -89,7 +90,6 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
   - Still not allowed: clips or faces of real people, news footage, film or TV clips, and copyrighted music.
   - Accepted risk (the owner was told): rights holders can file claims or strikes, and in Danish law the quotation right covers less than US fair use. If a claim comes, stop using that rights holder's images and tell the owner.
   - All other media keep the licence rule (PD/CC0/CC BY verified; no SA/NC/ND).
-  roles. Genre inspiration only: never copy another creator's characters, names, scripts, voice, art or titles.
 - A human approves every video: automated uploads are private, or scheduled with a review window where the repo says
   so (daily Shorts: about 24 hours). Never publish instantly.
 - Disclose AI: `containsSyntheticMedia` plus a description line that says the video was made "with AI assistance"
