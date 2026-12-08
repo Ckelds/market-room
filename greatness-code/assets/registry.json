@@ -333,6 +333,74 @@
         3396
       ]
     },
+    "epictetus_1653": {
+      "kind": "photo",
+      "title": "Epictetus portrait from Les Morales de Plutarque, Sénèque, Socrate et Epictète, 1653, Indian ink.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Epictetus_portrait_from_Les_Morales_de_Plutarque,_S%C3%A9n%C3%A8que,_Socrate_et_Epict%C3%A8te,_1653,_Indian_ink.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png/1280px-Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 1620,
+      "height": 2300,
+      "duration": null,
+      "commons_sha1": "3c158d9df0f325492aea2cb1bb87dab0ca6abd33",
+      "license": "Public domain",
+      "license_code": "pd",
+      "license_url": "",
+      "license_tags": [
+        "PD-old-100-1923"
+      ],
+      "author": "\"Abric.\"",
+      "credit": "http://www.museemedard.fr/les-morales-depictete-de-socrate-de-plutarque-et-de-seneque-0",
+      "description": "Imaginary drawing in Indian ink of the philosopher Epictetus. From the 1653 book Les Morales d'Epictète, de Socrate, de Plutarque, et de Sénèque , by Jean Desmarets de Saint-Sorlin. The book contains five portraits drawn in Indian ink (l'encre de Chine) by an artist called \"Abric.\" (This is apparently a luxury edition of the book - another version had engravings.)",
+      "date_raw": "1653",
+      "date": "1653",
+      "status": "ok",
+      "status_reason": "public domain in the US: PD-old-100-1923",
+      "checked": "2026-12-08",
+      "origin": "",
+      "depicts": "Epictetus as imagined in a 1653 book of moral philosophers",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png/1280px-Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png",
+      "sha256": "69cc39aa0cfefea9e3646b2e04a70cf19564d2b3210a0c46ef14ef526cb198db",
+      "px": [
+        1280,
+        1818
+      ]
+    },
+    "epictetus_bonnart": {
+      "kind": "photo",
+      "title": "Epictetus - Henri Bonnart engraving c. 1700.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Epictetus_-_Henri_Bonnart_engraving_c._1700.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png/960px-Epictetus_-_Henri_Bonnart_engraving_c._1700.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 1196,
+      "height": 1562,
+      "duration": null,
+      "commons_sha1": "d0f261d3d645076ea7eff73a4e293a8e837b0fe7",
+      "license": "Public domain",
+      "license_code": "pd",
+      "license_url": "",
+      "license_tags": [
+        "PD-old-100-1923"
+      ],
+      "author": "Henri Bonnart",
+      "credit": "http://depot.lias.be/delivery/DeliveryManagerServlet?dps_pid=IE4881274",
+      "description": "Engraving of the Greek philosopher Epictetus by Henri Bonnart. Caption reads: \"Epictete estoit un philosophe de la Secte des Stoiciens qui fut beaucoup estime il u escut du temps de l'Empereur Marc Antonine. Chez I Bonnart au Coq.\"",
+      "date_raw": "circa 1700 date QS:P,+1700-00-00T00:00:00Z/9,P1480,Q5727902",
+      "date": "c. 1700",
+      "status": "ok",
+      "status_reason": "public domain in the US: PD-old-100-1923",
+      "checked": "2026-12-08",
+      "origin": "",
+      "depicts": "Epictetus as imagined in an engraving by Henri Bonnart",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png/960px-Epictetus_-_Henri_Bonnart_engraving_c._1700.png",
+      "sha256": "3b9615ee5b5d16d10888feaeb790560686e0089bb502bbd0a35cf3d64b77ea5b",
+      "px": [
+        960,
+        1254
+      ]
+    },
     "equestrian": {
       "kind": "photo",
       "title": "Ancient statue of emperor Marcus Aurelius.jpg",
@@ -390,8 +458,8 @@
       "description": "Tesla's Polyphase Alternating Current exhibit nearby the Westinghouse display in the Electricity building of the 1893 World Columbian Exposition in Chicago. Interior Electricity Building from north gallery, Sept.; -From Brooklyn Museum Archives, Goodyear Archival Collection (S03_06_01_016 image 2178)-",
       "date_raw": "1893-09",
       "date": "1893",
-      "status": "review",
-      "status_reason": "public domain in the US: PD-US; warnings to check: RetouchedPicture",
+      "status": "approved",
+      "status_reason": "Approved by the owner in the session, 8 Dec 2026 ('godkendt'), after reviewing the Tesla pilot (by a human, 2026-12-08)",
       "checked": "2026-12-07",
       "origin": "",
       "place": "World's Columbian Exposition, Chicago",
@@ -401,6 +469,111 @@
       "px": [
         500,
         394
+      ]
+    },
+    "iron_lamp": {
+      "kind": "photo",
+      "title": "Roman lamp, reconstructed view (Treasure case 2015 T909). Copyright North Herts Museum Service (FindID 621821).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Roman_lamp,_reconstructed_view_(Treasure_case_2015_T909)._Copyright_North_Herts_Museum_Service_(FindID_621821).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Roman_lamp%2C_reconstructed_view_%28Treasure_case_2015_T909%29._Copyright_North_Herts_Museum_Service_%28FindID_621821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Roman_lamp%2C_reconstructed_view_%28Treasure_case_2015_T909%29._Copyright_North_Herts_Museum_Service_%28FindID_621821%29.jpg/1920px-Roman_lamp%2C_reconstructed_view_%28Treasure_case_2015_T909%29._Copyright_North_Herts_Museum_Service_%28FindID_621821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 2688,
+      "height": 3986,
+      "duration": null,
+      "commons_sha1": "5497395b214a7b531b45e4fd498f48a1a79ffe2f",
+      "license": "CC BY 2.0",
+      "license_code": "cc-by",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "license_tags": [
+        "cc-by-2.0"
+      ],
+      "author": "All rights reserved, Julian Watters, 2016-03-16 16:50:50",
+      "credit": "https://finds.org.uk/database/ajax/download/id/558787 Catalog: https://finds.org.uk/database/images/image/id/558787/recordtype/artefacts archive copy at the Wayback Machine Artefact: https://finds.org.uk/database/artefacts/record/id/621821",
+      "description": "Description: The contents of a Roman period grave, including cremated human bone and associated grave goods, mainly of glass and metal. The initial discovery was that of a copper-alloy jug, found in January 2014, 10 metres to the south of the spot where the grave was later uncovered. This item had been dragged from the grave, probably by ploughing. The grave itself was discovered in October of the same year, when parts of two further copper-alloy jugs, a patera and various other pieces of metalwork were found by the metal-detectorist. Excavation of the grave site occurred in late October/early",
+      "date_raw": "between 205 and 215",
+      "date": "",
+      "status": "review",
+      "status_reason": "Commons says CC BY 2.0, but the author field reads \"All rights reserved\": the owner checks the Portable Antiquities Scheme terms before use (by a human, 2026-12-08)",
+      "checked": "2026-12-08",
+      "origin": "",
+      "place": "North Hertfordshire Museum",
+      "depicts": "Reconstruction drawing of a Roman iron lamp",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Roman_lamp%2C_reconstructed_view_%28Treasure_case_2015_T909%29._Copyright_North_Herts_Museum_Service_%28FindID_621821%29.jpg/1920px-Roman_lamp%2C_reconstructed_view_%28Treasure_case_2015_T909%29._Copyright_North_Herts_Museum_Service_%28FindID_621821%29.jpg",
+      "sha256": "bd3c4f79ed28ba91b56732138191cde6a2c0814a0d868b4ef5bfd823f60edd07",
+      "px": [
+        1920,
+        2848
+      ]
+    },
+    "lamp_2c": {
+      "kind": "photo",
+      "title": "Terracotta oil lamp MET DP233.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terracotta_oil_lamp_MET_DP233.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Terracotta_oil_lamp_MET_DP233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Terracotta_oil_lamp_MET_DP233.jpg/1920px-Terracotta_oil_lamp_MET_DP233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "duration": null,
+      "commons_sha1": "b0fafd5668491928784238a2af0be4dc48873eea",
+      "license": "CC0",
+      "license_code": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license_tags": [
+        "Cc-zero"
+      ],
+      "author": "",
+      "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "description": "Roman; Terracottas; Lamp",
+      "date_raw": "2nd century A.D.",
+      "date": "2nd century AD",
+      "status": "ok",
+      "status_reason": "public domain in the US: Cc-zero",
+      "checked": "2026-12-08",
+      "origin": "",
+      "place": "Metropolitan Museum of Art",
+      "depicts": "Roman terracotta oil lamp of his era",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Terracotta_oil_lamp_MET_DP233.jpg/1920px-Terracotta_oil_lamp_MET_DP233.jpg",
+      "sha256": "270fe6da36a9768ac9b316292c9028cac5a497981a6ddba7d763dcf2be205758",
+      "px": [
+        1920,
+        1920
+      ]
+    },
+    "lamp_2c_b": {
+      "kind": "photo",
+      "title": "Terracotta oil lamp MET DP232.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terracotta_oil_lamp_MET_DP232.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Terracotta_oil_lamp_MET_DP232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Terracotta_oil_lamp_MET_DP232.jpg/1920px-Terracotta_oil_lamp_MET_DP232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "duration": null,
+      "commons_sha1": "8e8b886e5f9430ea0eb8b45b0738fbd79007215c",
+      "license": "CC0",
+      "license_code": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license_tags": [
+        "Cc-zero"
+      ],
+      "author": "",
+      "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Data Resources Open Access Policy",
+      "description": "Roman; Terracottas; Lamp",
+      "date_raw": "2nd century A.D.",
+      "date": "2nd century AD",
+      "status": "ok",
+      "status_reason": "public domain in the US: Cc-zero",
+      "checked": "2026-12-08",
+      "origin": "",
+      "place": "Metropolitan Museum of Art",
+      "depicts": "Roman terracotta oil lamp of his era",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Terracotta_oil_lamp_MET_DP232.jpg/1920px-Terracotta_oil_lamp_MET_DP232.jpg",
+      "sha256": "bc7ce119f10afc6f9387aca7098b128a8835d8d4b5ff87e9b1ac430967b0e7ed",
+      "px": [
+        1920,
+        1920
       ]
     },
     "music_hymn_dawn": {
@@ -442,12 +615,48 @@
       "depicts": "",
       "notes": "Licence and attribution read on the track page (7 Dec 2026); credit line verbatim in the description.",
       "origin": "",
-      "status": "review",
-      "status_reason": "added by hand: check the source page",
+      "status": "approved",
+      "status_reason": "Approved by the owner in the session, 8 Dec 2026 ('godkendt'), after reviewing the Tesla pilot (by a human, 2026-12-08)",
       "checked": "2026-12-07",
       "downloaded_from": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/06/sb_titan.mp3",
       "sha256": "fb921a09cc6181228b14945c7a6b90b50a83f4f38a37644a383bf7c70ea83729",
       "seconds": 175.8
+    },
+    "nicopolis": {
+      "kind": "photo",
+      "title": "IAN F2030 Nicopolis Main Roman Baths.tiff",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IAN_F2030_Nicopolis_Main_Roman_Baths.tiff",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/IAN_F2030_Nicopolis_Main_Roman_Baths.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/IAN_F2030_Nicopolis_Main_Roman_Baths.tiff/lossy-page1-3840px-IAN_F2030_Nicopolis_Main_Roman_Baths.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/tiff",
+      "width": 5684,
+      "height": 4201,
+      "duration": null,
+      "commons_sha1": "29481fb81767da2e424695a0c4836bdf6862c177",
+      "license": "Public domain",
+      "license_code": "pd",
+      "license_url": "",
+      "license_tags": [
+        "PD-old",
+        "PD-US"
+      ],
+      "author": "Rhomaides-Zeitz.",
+      "credit": "The Liberation of Epirus. 1st Balkan War (1912-1913) , published in 2002 by Actia Nicopolis Foundation, Preveza, Greece. Page 50b.",
+      "description": "Ancient Nicopolis. The ruins of the central baths. In the background the Byzantine walls of the city. On the right edge the great theatre.",
+      "date_raw": "January 1913 date QS:P571,+1913-01-00T00:00:00Z/10",
+      "date": "1913",
+      "status": "ok",
+      "status_reason": "public domain in the US: PD-old, PD-US",
+      "checked": "2026-12-08",
+      "origin": "",
+      "place": "Nicopolis, Epirus",
+      "depicts": "Ruins of the Roman baths at Nicopolis, where Epictetus taught",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/IAN_F2030_Nicopolis_Main_Roman_Baths.tiff/lossy-page1-3840px-IAN_F2030_Nicopolis_Main_Roman_Baths.tiff.jpg",
+      "sha256": "35c68cf2bc2d1e7cb26961d0ca65542498817d605c8fee2421bc85430a048608",
+      "px": [
+        3200,
+        2366
+      ]
     },
     "patent_1900": {
       "kind": "photo",

@@ -238,6 +238,8 @@ const PLACES: Record<string, [number, number]> = {
   Rome: [12.4964, 41.9028],
   "Danube frontier": [16.86, 48.11], // Carnuntum, the legionary base where Book 2 was written
   Granua: [18.72, 47.8], // the Hron (Granua) where it meets the Danube
+  Hierapolis: [29.1256, 37.9256],
+  Nicopolis: [20.7333, 39.0167],
 };
 
 // The eastern US frames the pilot's Dayton-Kitty Hawk route; other routes get a box around both places.

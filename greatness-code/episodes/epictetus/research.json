@@ -1,0 +1,158 @@
+{
+  "slug": "epictetus",
+  "person": "Epictetus",
+  "researched": "2026-12-08",
+  "researched_by": "Claude Code session with web access (owner's rule: research only in Claude sessions)",
+  "sources": {
+    "long": "A Selection from the Discourses of Epictetus with the Encheiridion, translated by George Long (1877), Project Gutenberg #10661 (public domain)",
+    "wiki": "Wikipedia (only for well-cited, uncontroversial facts)"
+  },
+  "facts": [
+    {
+      "id": "origin",
+      "kind": "fact",
+      "text": "Epictetus is said to have been a native of Hierapolis in Phrygia.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "It is said that he was a native of Hierapolis in Phrygia"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "slave",
+      "kind": "fact",
+      "text": "The only recorded fact of his early life is that he was a slave in Rome; his master was Epaphroditus, a freedman of the Emperor Nero.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "The only recorded fact of his early life is that he was a slave in Rome, and his master was Epaphroditus, a profligate freedman of the Emperor Nero."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "leg_story",
+      "kind": "fact",
+      "text": "A story says his master broke his leg by torture; his translator George Long preferred the commentator Simplicius, who says he was weak in body and lame from an early age.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "There is a story that the master broke his slave",
+        "who says that Epictetus was weak in body and lame from an early age"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "musonius",
+      "kind": "fact",
+      "text": "He studied Stoic philosophy under Musonius Rufus and, after he was freed, began to teach philosophy.",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "evidence": [
+        "Epictetus studied Stoic philosophy under Musonius Rufus",
+        "his formal emancipation from slavery, he began to teach philosophy"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "banished",
+      "kind": "fact",
+      "text": "When Emperor Domitian banished the philosophers from Rome, Epictetus founded a school of philosophy in Nicopolis. Nicopolis is in northwestern Greece.",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "evidence": [
+        "When philosophers were banished from Rome by Emperor Domitian toward the end of the first century, Epictetus founded a school of philosophy in Nicopolis",
+        "spent the rest of his life in Nicopolis in northwestern Greece"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "wrote_nothing",
+      "kind": "fact",
+      "text": "Epictetus wrote nothing; his pupil Arrian wrote down and published his teachings in the Discourses and the Enchiridion.",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "evidence": [
+        "His teachings were written down and published by his pupil Arrian in his Discourses and Enchiridion"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "wrote_nothing_long",
+      "kind": "fact",
+      "text": "Epictetus wrote nothing.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "Epictetus wrote nothing"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "influence",
+      "kind": "fact",
+      "text": "His teachings influenced many later thinkers, including Marcus Aurelius.",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "evidence": [
+        "They influenced many later thinkers, including Marcus Aurelius"
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "lamp_stolen",
+      "kind": "quote",
+      "speaker": "Epictetus",
+      "when": "Discourses · translated by George Long, 1877",
+      "said_how": "his lecture as written down by his pupil Arrian",
+      "text": "I also lately had an iron lamp placed by the side of my household gods; hearing a noise at the door, I ran down, and found that the lamp had been carried off.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "I also lately had an iron lamp placed by the side of my household gods; hearing a noise at the door, I ran down, and found that the lamp had been carried off."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "earthen_lamp",
+      "kind": "quote",
+      "speaker": "Epictetus",
+      "when": "Discourses · translated by George Long, 1877",
+      "said_how": "his lecture as written down by his pupil Arrian",
+      "text": "To-morrow, I said, you will find an earthen lamp; for a man only loses that which he has.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "To-morrow, I said, you will find an earthen lamp; for a man only loses that which he has."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "tyrant",
+      "kind": "quote",
+      "speaker": "Epictetus",
+      "when": "Discourses · translated by George Long, 1877",
+      "said_how": "his lecture as written down by his pupil Arrian",
+      "text": "But the tyrant will chain—what? The leg. He will take away—what? The neck. What then will he not chain and not take away? The will.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "But the tyrant will chain",
+        "What then will he not chain and not take away? The will."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "in_power",
+      "kind": "quote",
+      "speaker": "Epictetus",
+      "when": "Enchiridion 1 · translated by George Long, 1877",
+      "said_how": "the opening line of the Enchiridion (Manual), compiled by Arrian",
+      "text": "Of things some are in our power, and others are not.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "Of things some are in our power, and others are not."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "lamp_sold",
+      "kind": "fact",
+      "text": "After his death, according to Lucian, his oil lamp was bought by an admirer for 3,000 drachmae.",
+      "url": "https://en.wikipedia.org/wiki/Epictetus",
+      "evidence": [
+        "his oil lamp was purchased by an admirer for 3,000 drachmae"
+      ],
+      "checked": "found"
+    }
+  ]
+}
