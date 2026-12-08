@@ -31,7 +31,7 @@ from .config import ROOT, VIDEO_DIR, read_json, write_json
 EPISODES = ROOT / "episodes"
 OUT = ROOT / "out"
 FPS = 30
-VOICE = {"voice": "am_fenrir:0.5+am_onyx:0.5", "speed": 0.9}  # the channel's own blended narrator (F0 ~106 Hz); no other channel uses either voice
+VOICE = {"voice": "am_fenrir:0.5+am_onyx:0.5", "speed": 0.96}  # the channel's own blended narrator (F0 ~106 Hz); no other channel uses either voice
 CHAPTER_WORDS = "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN".split()
 SCENE_GAP = 0.32      # pause between scenes inside a chapter
 CHAPTER_GAP = 0.9     # pause before a new chapter
@@ -39,14 +39,30 @@ LEAD = 0.12           # a cut lands this long before the first word of its scene
 MUSIC_LEVEL = 0.21    # music gain under the voice (before ducking), and between lines
 MUSIC_SOLO = 0.55     # music gain in scenes without narration (brand sting, film, end card)
 MUSIC_RMS_DB = -18.0  # every music part is levelled to this before the gains above
+# STUDIO.md rule 3 (owner, 8 Dec 2026): template lines of the niche and the usual AI tells block the script
+CLICHE = re.compile(r"\b(this is the story of|and so can you|master your|master the|did not live to see what came next|"
+                    r"let'?s dive in|buckle up|here'?s the thing|game[- ]changer|the answer (might|will) surprise you|"
+                    r"unlock (your|the)|level up|mindset shift|secret to success|change your life|"
+                    r"you won'?t believe|most powerful (man|person) (in|on) (the world|earth)|"
+                    r"never give up|be unstoppable|alpha|grindset)\b", re.I)
 STUDY_CLAIM = re.compile(r"\b(stud(y|ies) (show|shows|found|suggests?)|research(ers)? (show|shows|found|suggests?)|"
                          r"scientists? (found|discovered|say)|according to (a|one|new) (study|survey|experiment)|"
                          r"psychologists? (found|discovered)|experiments? (show|shows|found))\b", re.I)
 QUOTE_HOLD = 1.8      # extra seconds a quote card stays up after its last word, so it can be read in full
 # STUDIO.md: say the video was made "with AI assistance" and reviewed by a human; never a model or vendor name
-AI_DISCLOSURE = ("Made with AI assistance: the narration is an AI voice. Some images are AI-generated illustrations; "
-                 "each one is labelled on screen and none is presented as a historical record. Every fact and quote "
-                 "was checked against its source, and the video was reviewed by a human before publishing.")
+def disclosure(script: dict) -> str:
+    """STUDIO.md rule 7: built from what this video actually used. No model or vendor names; "reviewed by a human" is
+    added only at publish time, once a person has ticked the checklist."""
+    reg = archive.registry()["assets"]
+    ai = [aid for aid in used_assets(script) if reg.get(aid, {}).get("ai")]
+    parts = ["Made with AI assistance: the narration is an AI voice."]
+    if ai:
+        parts.append("Some images are AI-generated illustrations, labelled on screen; none is presented as a "
+                     "historical record.")
+    else:
+        parts.append("Every picture is a real photograph, artwork, object or document; none is AI-generated.")
+    parts.append("Every fact and quote was checked against its source.")
+    return " ".join(parts)
 
 
 # ------------------------------------------------------------------ loading
@@ -191,6 +207,15 @@ def check(slug: str, *, refresh: bool = False, allow_review: bool = False,
                 if n not in cited:
                     msg = f"{where}: the number {n} in {plain(sc['narration'])[:70]!r} is not in its cited facts"
                     (warnings if n < 100 and not sc.get("facts") else problems).append(msg)
+    texts_all = [("title", script.get("title", "")), ("youtube_title", script.get("youtube_title", ""))]
+    for i, sc in enumerate(scenes(script)):
+        texts_all.append((f"chapter {sc['chapter']} scene {i}", plain(sc.get("narration", ""))))
+        texts_all += [(f"chapter {sc['chapter']} scene {i} card", str(v.get("text", "")) + " " + str(v.get("kicker", "")))
+                      for v in shots(sc)]
+    for where, text in texts_all:
+        m = CLICHE.search(text)
+        if m:
+            problems.append(f"{where}: cliché {m.group(0)!r} (STUDIO.md rule 3): say it in this story's own words")
     # owner's split with The Human Experiment (7 Dec 2026): no study-claims here; philosophy and history only
     for i, sc in enumerate(scenes(script)):
         m = STUDY_CLAIM.search(plain(sc.get("narration", "")))
@@ -269,9 +294,13 @@ def voice(slug: str, job: Path, script: dict) -> dict:
     return timings
 
 
+NUMBER_WORDS = {"One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"}
+
+
 def name_check(segs: list[dict], timings: dict) -> list[str]:
-    """Names with a respelling (SAY_AS, the script's `pronounce`) that Whisper heard neither as written nor as the
-    respelling: a human listens to them (owner rule Dec 2026, REVIEW.md "check pronunciation")."""
+    """Every proper noun (capitalised word not opening a sentence, plus SAY_AS / the script's `pronounce` entries) that
+    Whisper heard neither as written nor as its respelling goes to REVIEW.md as "check pronunciation" (owner rule,
+    Dec 2026). Archaic words in quotes (thou, thee, dost) are checked the same way."""
     from . import tts
     from .align import _norm
     names = {**tts.SAY_AS, **tts.PRONOUNCE}
@@ -280,9 +309,12 @@ def name_check(segs: list[dict], timings: dict) -> list[str]:
         timing = timings["segments"][k]
         text = plain(seg["narration"])
         heard = _norm(timing.get("heard", ""))
-        for name in names:
-            if re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", text, re.I) \
-                    and _norm(name) not in heard and _norm(names[name]) not in heard:
+        found = set(re.findall(r"(?<![.!?]\s)(?<!^)\b([A-Z][a-z]{2,})\b", text))
+        found |= {w for w in re.findall(r"\b(thou|thee|thy|dost|hath|art)\b", text, re.I)}
+        found |= {n for n in names if re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text, re.I)}
+        for name in sorted(found - NUMBER_WORDS):
+            said = names.get(name, name)
+            if _norm(name) not in heard and _norm(said) not in heard:
                 m, s_ = divmod(int(timing["start"]), 60)
                 out.append(f"check pronunciation: {name!r} at {m}:{s_:02d} (Whisper heard {timing.get('heard', '')[:80]!r})")
     return out
@@ -336,7 +368,12 @@ def mix(job: Path, script: dict, tl: list[dict], duration: float) -> Path:
     for k, cue in enumerate(cues):
         start = chap_start.get(cue["from_chapter"], 0.0)
         end = chap_start.get(cues[k + 1]["from_chapter"], duration) if k + 1 < len(cues) else duration
-        src = archive.local_path(cue["asset"], reg[cue["asset"]])
+        if cue.get("generated"):  # a bed made in code (studio/ambient.py): seeded per video, no licence, no Content ID
+            from . import ambient
+            src = ambient.make(job / f"bed_{k}.wav", end - start + 4.0,
+                               seed=f"{script.get('slug')}:{script.get('title')}:{k}", mood=cue["generated"])
+        else:
+            src = archive.local_path(cue["asset"], reg[cue["asset"]])
         tmp = job / f"music_{k}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ac", "1", "-ar", str(sr),
                         str(tmp)], check=True)
@@ -419,6 +456,8 @@ def frames_photo(m: dict, shot: dict, vertical: bool) -> bool:
     """The one rule for 'whole photo in a box on a blurred copy' (Visuals.tsx Photo uses the same numbers)."""
     if not m.get("w") or not m.get("h"):
         return False
+    if min(m["w"], m["h"]) < 1080:  # STUDIO.md rule 5: a small scan is shown whole, never blown up full-screen
+        return True
     ar, target = m["w"] / m["h"], (9 / 16 if vertical else 16 / 9)
     if vertical:
         return m["w"] > m["h"] or shot.get("fit") == "frame"
@@ -644,6 +683,13 @@ def quality(script: dict, props: dict, *, vertical: bool) -> list[str]:
         elif g1 - g0 > 6.0 and not any(beat(i) for i, _, a, b in placed if a < g1 and b > g0) \
                 and not any(ty in ("film", "end") for _, ty, a, b in placed if a < g1 and b > g0):
             out.append(("silence", f"{g1 - g0:.1f} s without narration at {_ts(g0)}"))
+    # STUDIO.md rule 6: no slogan card as the ending, and the Short ends on picture/voice, not a lesson card
+    if vertical and shots and shots[-1][0] in ("words", "lesson"):
+        out.append(("ending", "the Short ends on a text card; end on the story's own picture"))
+    # AI images never open or close a video (owner, 8 Dec 2026)
+    media_ai = {aid for aid, m in media.items() if m.get("ai")}
+    if shots and (shots[0][1] in media_ai or shots[-1][1] in media_ai):
+        out.append(("ai-frame", "an AI illustration is the first or last picture; open and close on real material"))
     if vertical:
         # owner, Dec 2026 (all channels): Shorts resolve what they set up, about 60-90 s, up to YouTube's 3 min
         if total > 180:
@@ -712,11 +758,13 @@ def describe(script: dict, res: dict, props: dict, *, short: bool = False, long_
             lines.append("• " + archive.credit_line(a))
     for head, items in groups.items():
         lines.append(f"• {head}: " + "; ".join(items))
-    music = [reg[aid] for aid in used if reg[aid]["kind"] == "music"]
+    music = [reg[aid] for aid in used if aid in reg and reg[aid]["kind"] == "music"]
     if music:
         lines += ["", "Music"]
         lines += ["• " + archive.credit_line(a) for a in music]
-    lines += ["", " ".join(x for x in (AI_DISCLOSURE, script.get("film_note", "")) if x)]
+    if any(c.get("generated") for c in script.get("music", [])):
+        lines += ["", "Music", "• Original music made in code for this channel"]
+    lines += ["", " ".join(x for x in (disclosure(script), script.get("film_note", "")) if x)]
     if script.get("hashtags"):
         lines += ["", " ".join(script["hashtags"])]
     text = "\n".join(lines).strip() + "\n"

@@ -49,7 +49,9 @@ export const Photo: React.FC<VisualProps> = ({ shot, media, t, dur }) => {
   const flicker = useFlicker();
   if (!m) return null;
   const ar = m.w / m.h;
-  const frame = width < height ? (m.w > m.h || shot.fit === "frame") : (shot.fit === "frame" || ar < 0.5 || ar > (width / height) * 1.6);
+  // STUDIO.md rule 5: a picture under 1080 px on its short side is never blown up full-screen; it is shown whole
+  const small = Math.min(m.w, m.h) < 1080;
+  const frame = small || (width < height ? (m.w > m.h || shot.fit === "frame") : (shot.fit === "frame" || ar < 0.5 || ar > (width / height) * 1.6));
   const grade = gradeFor(m);
   let kb: React.CSSProperties = kenBurns(shot, t, dur);
   if (!frame && width > height && ar < 1.3 && (shot.autoMove || !shot.move)) {
@@ -67,7 +69,7 @@ export const Photo: React.FC<VisualProps> = ({ shot, media, t, dur }) => {
       </AbsoluteFill>
     );
   }
-  if (width < height && m.w > m.h && shot.fit !== "frame") {
+  if (width < height && m.w > m.h && shot.fit !== "frame" && !small) {
     const w = width * 0.94;
     const h = Math.min(w / 0.8, height * 0.62);
     const [fx, fy] = shot.focus ?? [0.5, 0.5];

@@ -1,29 +1,33 @@
 {
-  "angle": "The most powerful man in the Roman world spent his war years writing private reminders to control his own reactions, and the method still works.",
+  "angle": "The emperor's private notebook shows him losing and re-fighting a daily argument with himself about getting out of bed, which is where the Stoic idea of judgment was actually tested.",
   "slug": "marcus-aurelius",
   "series": "The Stoic Mind",
   "person": "Marcus Aurelius",
-  "title": "Master Your Mind | Marcus Aurelius #shorts",
-  "youtube_title": "The Emperor's Private Notebook: Master Your Mind #shorts",
+  "title": "The Emperor Who Didn't Want to Get Up #shorts",
+  "youtube_title": "An Emperor's Notes on Not Wanting to Get Up #shorts",
   "tags": [
     "Marcus Aurelius",
-    "Stoicism",
     "Meditations",
-    "mindset",
-    "self-discipline",
+    "Stoicism",
+    "Epictetus",
     "philosophy",
-    "history"
+    "history",
+    "ancient Rome"
   ],
-  "description_intro": "Marcus Aurelius ruled Rome through plague and war. In a notebook written only for himself, he kept coming back to one idea: you can't choose what happens, but you can choose the judgment you add to it.",
-  "film_note": "The quotes are from George Long's 1862 translation of the Meditations (public domain).",
+  "description_intro": "Book Five of the Meditations opens with Marcus Aurelius arguing himself out of bed. The emperor of Rome wrote these notes in Greek, on campaign, for no one but himself, and they show a man who had to keep reminding himself, not one who had it figured out.",
+  "film_note": "The quotes are from George Long's translations of the Meditations (1862) and of Epictetus' Encheiridion (public domain).",
   "hashtags": [
     "#shorts",
     "#MarcusAurelius",
     "#Stoicism"
   ],
+  "pronounce": {
+    "Epictetus": "Epicteetus",
+    "dost": "dust"
+  },
   "music": [
     {
-      "asset": "music_hymn_dawn",
+      "generated": "stone",
       "from_chapter": 0,
       "offset": 0
     }
@@ -33,36 +37,35 @@
       "title": "",
       "scenes": [
         {
-          "narration": "The emperor of Rome kept a *private notebook*.",
-          "speed": 0.92,
+          "narration": "In the morning when thou risest unwillingly, let this thought be present — I am rising to the work of a human being.",
+          "speed": 0.9,
+          "facts": [
+            "bed_rise"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "gataker_1697",
+              "zoom": [
+                1.0,
+                1.08
+              ],
+              "focus": [
+                0.5,
+                0.4
+              ]
+            },
+            {
+              "type": "quote",
+              "fact": "bed_rise",
+              "at": "let"
+            }
+          ]
+        },
+        {
+          "narration": "That's the emperor of Rome. Talking to himself. About getting out of bed.",
           "facts": [
             "to_himself"
-          ],
-          "visual": {
-            "type": "photo",
-            "asset": "ai_statue",
-            "zoom": [
-              1.0,
-              1.12
-            ],
-            "focus": [
-              0.6,
-              0.4
-            ]
-          }
-        },
-        {
-          "narration": "And again and again, he told himself the same thing.",
-          "visual": {
-            "type": "words",
-            "kicker": "THE STOIC MIND",
-            "text": "Master your mind"
-          }
-        },
-        {
-          "narration": "His name was *Marcus Aurelius*, and he ruled Rome from 161 to 180.",
-          "facts": [
-            "reign"
           ],
           "shots": [
             {
@@ -79,89 +82,62 @@
             },
             {
               "type": "photo",
-              "asset": "aureus",
+              "asset": "bust_munich",
               "zoom": [
-                1.0,
-                1.08
+                1.2,
+                1.3
               ],
-              "at": "ruled"
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "at": "About"
             }
           ]
         },
         {
-          "narration": "His reign brought almost *no peace*.",
+          "narration": "*Marcus Aurelius* ruled from 161 to 180, through a plague and a long war on the *Danube frontier*.",
           "facts": [
+            "reign",
             "plague",
             "danube_war"
-          ],
-          "visual": {
-            "type": "photo",
-            "asset": "equestrian",
-            "zoom": [
-              1.0,
-              1.1
-            ],
-            "focus": [
-              0.5,
-              0.35
-            ]
-          }
-        },
-        {
-          "narration": "A plague swept through the empire, from 165 to 180.",
-          "facts": [
-            "plague"
           ],
           "shots": [
             {
               "type": "photo",
-              "asset": "vien",
+              "asset": "equestrian",
               "zoom": [
                 1.0,
                 1.1
+              ],
+              "focus": [
+                0.5,
+                0.35
               ]
             },
             {
-              "type": "timeline",
-              "from": 165,
-              "to": 180,
-              "labels": [
-                "the plague begins",
-                "still raging"
-              ],
-              "at": "from"
+              "type": "map",
+              "from": "Rome",
+              "to": "Danube frontier",
+              "at": "through"
             }
           ]
         },
         {
-          "narration": "War broke out on the *Danube frontier*, and the emperor went north with his army.",
+          "narration": "On campaign he kept notes in Greek, for his own guidance. One book ends with a single line.",
           "facts": [
-            "danube_war",
-            "meditations_written"
+            "meditations_written",
+            "quadi_line"
           ],
           "shots": [
-            {
-              "type": "map",
-              "from": "Rome",
-              "to": "Danube frontier"
-            },
             {
               "type": "photo",
               "asset": "column_detail",
               "zoom": [
                 1.0,
                 1.12
-              ],
-              "at": "emperor"
-            }
-          ]
-        },
-        {
-          "narration": "There, on campaign, he wrote in Greek, for his own guidance. Not for us.",
-          "facts": [
-            "meditations_written"
-          ],
-          "shots": [
+              ]
+            },
             {
               "type": "photo",
               "asset": "column",
@@ -172,29 +148,13 @@
               "focus": [
                 0.5,
                 0.3
-              ]
-            },
-            {
-              "type": "words",
-              "kicker": "WRITTEN 170–180",
-              "text": "For his own guidance",
-              "at": "Not"
+              ],
+              "at": "One"
             }
           ]
         },
         {
-          "narration": "Its Greek title means, roughly, *to himself*.",
-          "facts": [
-            "to_himself"
-          ],
-          "visual": {
-            "type": "words",
-            "kicker": "TA EIS HEAUTON",
-            "text": "“To himself”"
-          }
-        },
-        {
-          "narration": "One part ends with a single line. *Among the Quadi, at the Granua.* Most likely a river on the war front.",
+          "narration": "*Among the Quadi, at the Granua.* Probably a river on the war front.",
           "facts": [
             "quadi_line"
           ],
@@ -208,51 +168,113 @@
               "type": "map",
               "from": "Rome",
               "to": "Granua",
-              "at": "Most"
+              "at": "Probably"
             }
           ]
         },
         {
-          "narration": "So what did a man with that much power write about?",
-          "visual": {
-            "type": "photo",
-            "asset": "bust_munich",
-            "zoom": [
-              1.15,
-              1.3
-            ],
-            "focus": [
-              0.5,
-              0.3
-            ],
-            "move": "in"
-          }
+          "narration": "And in Book Five you can hear him argue with himself.",
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "delacroix",
+              "zoom": [
+                1.0,
+                1.1
+              ]
+            }
+          ],
+          "facts": [
+            "bed_rise"
+          ]
         },
         {
-          "narration": "Mostly, how to handle his *own reactions*.",
-          "visual": {
-            "type": "photo",
-            "asset": "delacroix",
-            "zoom": [
-              1.0,
-              1.1
-            ]
-          }
+          "narration": "Or have I been made for this, to lie in the bed-clothes and keep myself warm? — But this is more pleasant.",
+          "speed": 0.88,
+          "facts": [
+            "bed_warm"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "bed_warm"
+            }
+          ]
+        },
+        {
+          "narration": "Dost thou exist then to take thy pleasure, and not at all for action or exertion?",
+          "speed": 0.88,
+          "facts": [
+            "bed_exist"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "bed_exist"
+            }
+          ]
+        },
+        {
+          "narration": "Then he answers his own excuse, and points to the *ants*, the spiders and the bees, all at work while he lies there.",
+          "facts": [
+            "bed_bees"
+          ],
+          "shots": [
+            {
+              "type": "words",
+              "kicker": "MEDITATIONS 5.1",
+              "text": "the ants, the spiders, the bees"
+            }
+          ]
+        },
+        {
+          "narration": "These are not the notes of a man who had conquered himself. They're the notes of a man who had to keep reminding himself.",
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "bust_munich",
+              "zoom": [
+                1.1,
+                1.0
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "move": "out"
+            },
+            {
+              "type": "photo",
+              "asset": "column_detail",
+              "zoom": [
+                1.15,
+                1.25
+              ],
+              "focus": [
+                0.5,
+                0.6
+              ],
+              "at": "They're"
+            }
+          ]
         },
         {
           "narration": "If thou art pained by any external thing, it is not this thing that disturbs thee, but thy own judgment about it. And it is in thy power to wipe out this judgment now.",
-          "speed": 0.84,
+          "speed": 0.86,
           "facts": [
             "pained"
           ],
-          "visual": {
-            "type": "quote",
-            "fact": "pained"
-          }
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "pained"
+            }
+          ]
         },
         {
-          "narration": "He took that idea from *Epictetus*, a philosopher who was born a slave.",
+          "narration": "He didn't invent that. His teacher, *Rusticus*, had lent him the discourses of *Epictetus*, a philosopher who was born a slave.",
           "facts": [
+            "rusticus",
             "epictetus_slave"
           ],
           "shots": [
@@ -279,148 +301,40 @@
                 0.5,
                 0.22
               ],
-              "at": "philosopher"
-            }
-          ]
-        },
-        {
-          "narration": "His teacher, Rusticus, had lent him the discourses of Epictetus, from his own collection.",
-          "facts": [
-            "rusticus"
-          ],
-          "visual": {
-            "type": "words",
-            "kicker": "MEDITATIONS, BOOK ONE",
-            "text": "A borrowed book changed an emperor"
-          }
-        },
-        {
-          "narration": "The idea is simple. You don't control what happens. You control the *judgment* you add to it.",
-          "shots": [
-            {
-              "type": "words",
-              "kicker": "THE STOIC IDEA",
-              "text": "What happens is not yours to choose"
+              "at": "discourses"
             },
-            {
-              "type": "words",
-              "kicker": "THE STOIC IDEA",
-              "text": "Your judgment is",
-              "at": "You"
-            }
-          ]
-        },
-        {
-          "narration": "That's not pretending pain isn't real. It's choosing where your *attention* goes.",
-          "shots": [
             {
               "type": "photo",
-              "asset": "delacroix",
-              "zoom": [
-                1.12,
-                1.24
-              ],
-              "focus": [
-                0.45,
-                0.45
-              ],
-              "move": "left"
-            },
-            {
-              "type": "words",
-              "kicker": "THE STOIC IDEA",
-              "text": "Choose where your attention goes",
-              "at": "choosing"
-            }
-          ]
-        },
-        {
-          "narration": "So the next time a plan collapses, or someone tears your work apart, pause before you react. Ask three questions.",
-          "visual": {
-            "type": "questions",
-            "items": [
-              "What has actually happened?",
-              "What can I influence right now?",
-              "What would I respect myself for doing tomorrow?"
-            ],
-            "n": 0
-          }
-        },
-        {
-          "narration": "What has actually happened? What can I influence right now? What would I respect myself for doing tomorrow?",
-          "speed": 0.86,
-          "shots": [
-            {
-              "type": "questions",
-              "items": [
-                "What has actually happened?",
-                "What can I influence right now?",
-                "What would I respect myself for doing tomorrow?"
-              ],
-              "n": 1
-            },
-            {
-              "type": "questions",
-              "items": [
-                "What has actually happened?",
-                "What can I influence right now?",
-                "What would I respect myself for doing tomorrow?"
-              ],
-              "n": 2,
-              "at": "What"
-            },
-            {
-              "type": "questions",
-              "items": [
-                "What has actually happened?",
-                "What can I influence right now?",
-                "What would I respect myself for doing tomorrow?"
-              ],
-              "n": 3,
-              "at": "What"
-            }
-          ]
-        },
-        {
-          "narration": "Why dost thou not rather act than complain?",
-          "speed": 0.84,
-          "facts": [
-            "act_not_complain"
-          ],
-          "visual": {
-            "type": "quote",
-            "fact": "act_not_complain"
-          }
-        },
-        {
-          "narration": "He couldn't stop the plague. He couldn't end the war. But he could choose his next judgment.",
-          "facts": [
-            "plague",
-            "danube_war"
-          ],
-          "shots": [
-            {
-              "type": "photo",
-              "asset": "vien",
+              "asset": "epictetus",
               "zoom": [
                 1.1,
-                1.2
-              ],
-              "move": "right"
-            },
-            {
-              "type": "photo",
-              "asset": "column_detail",
-              "zoom": [
-                1.15,
-                1.25
+                1.0
               ],
               "focus": [
                 0.5,
-                0.6
+                0.5
               ],
-              "at": "couldn't"
-            },
+              "at": "philosopher",
+              "move": "out"
+            }
+          ]
+        },
+        {
+          "narration": "Men are disturbed not by the things which happen, but by the opinions about the things.",
+          "speed": 0.88,
+          "facts": [
+            "ench5"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "ench5"
+            }
+          ]
+        },
+        {
+          "narration": "Marcus turned it on his own failures too.",
+          "shots": [
             {
               "type": "photo",
               "asset": "equestrian",
@@ -432,63 +346,74 @@
                 0.5,
                 0.3
               ],
-              "at": "But"
+              "move": "right"
             }
           ]
         },
         {
-          "narration": "And so can you.",
-          "visual": {
-            "type": "photo",
-            "asset": "ai_runner",
-            "zoom": [
-              1.0,
-              1.1
-            ],
-            "focus": [
-              0.35,
-              0.4
-            ]
-          }
+          "narration": "And even if thou art pained because thou art not doing some particular thing which seems to thee to be right, why dost thou not rather act than complain?",
+          "speed": 0.86,
+          "facts": [
+            "act_not_complain"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "act_not_complain"
+            }
+          ]
         },
         {
-          "narration": "Start with your *next decision*. It's what the emperor of Rome was practising, in a notebook he wrote only for himself.",
-          "speed": 0.88,
+          "narration": "He couldn't stop the plague. He couldn't end the war. What he could do, most mornings, was argue himself out of bed.",
+          "facts": [
+            "plague",
+            "danube_war",
+            "bed_rise"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "vien",
+              "zoom": [
+                1.0,
+                1.1
+              ]
+            },
+            {
+              "type": "photo",
+              "asset": "delacroix",
+              "zoom": [
+                1.12,
+                1.24
+              ],
+              "focus": [
+                0.45,
+                0.45
+              ],
+              "at": "What",
+              "move": "left"
+            }
+          ]
+        },
+        {
+          "narration": "He wrote it for himself. And it still begins the same way.",
+          "speed": 0.92,
           "facts": [
             "to_himself"
           ],
           "shots": [
             {
-              "type": "words",
-              "kicker": "THE GREATNESS CODE",
-              "text": "Master your next decision"
-            },
-            {
               "type": "photo",
-              "asset": "column",
+              "asset": "gataker_1697",
               "zoom": [
-                1.0,
-                1.12
-              ],
-              "focus": [
-                0.5,
-                0.25
-              ],
-              "at": "emperor"
-            },
-            {
-              "type": "photo",
-              "asset": "ai_statue",
-              "zoom": [
-                1.12,
+                1.1,
                 1.0
               ],
               "focus": [
-                0.6,
+                0.5,
                 0.4
               ],
-              "move": "out",
-              "at": "notebook"
+              "move": "out"
             }
           ]
         }

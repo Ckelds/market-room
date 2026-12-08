@@ -153,6 +153,32 @@
         "his oil lamp was purchased by an admirer for 3,000 drachmae"
       ],
       "checked": "found"
+    },
+    {
+      "id": "lost_lamp",
+      "kind": "quote",
+      "speaker": "Epictetus",
+      "when": "Discourses · translated by George Long, 1877",
+      "said_how": "his lecture as written down by his pupil Arrian",
+      "text": "This is the reason why I also lost my lamp, because in wakefulness the thief was superior to me.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "This is the reason why I also lost my lamp, because in wakefulness the thief was superior to me."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "thief_price",
+      "kind": "quote",
+      "speaker": "Epictetus",
+      "when": "Discourses · translated by George Long, 1877",
+      "said_how": "his lecture as written down by his pupil Arrian",
+      "text": "But the man bought the lamp at this price: for a lamp he became a thief, a faithless fellow, and like a wild beast.",
+      "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+      "evidence": [
+        "But the man bought the lamp at this price: for a lamp he became a thief, a faithless fellow, and like a wild beast."
+      ],
+      "checked": "found"
     }
   ]
 }

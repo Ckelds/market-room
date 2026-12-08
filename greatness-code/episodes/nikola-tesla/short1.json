@@ -1,10 +1,10 @@
 {
-  "angle": "Tesla really could design machines in his head, but the myths hide the real price of thinking differently: you still have to prove it, and he could prove the motor but never the tower.",
+  "angle": "In 1919 Tesla wrote that his imagined machines had worked without a single exception in twenty years, in the same essay that mentions his tower, destroyed two years before: imagination tested against his own biggest failure.",
   "slug": "nikola-tesla",
   "series": "Minds That Changed the World",
   "person": "Nikola Tesla",
-  "title": "The Price of Thinking Differently | Nikola Tesla #shorts",
-  "youtube_title": "Tesla Built Machines in His Head. Then He Paid the Price #shorts",
+  "title": "No Exception in Twenty Years | Nikola Tesla #shorts",
+  "youtube_title": "Tesla Said His Inventions Never Failed. Then Came the Tower #shorts",
   "tags": [
     "Nikola Tesla",
     "inventors",
@@ -14,8 +14,8 @@
     "Wardenclyffe",
     "mindset"
   ],
-  "description_intro": "Nikola Tesla said he could build and test a machine entirely in his imagination. His own autobiography tells a different story from the myths: what thinking differently cost him, and why the motor won while the tower failed.",
-  "film_note": "Tesla's words are from his autobiography My Inventions (1919, public domain). Every picture is a real photograph or patent drawing; none is AI-generated.",
+  "description_intro": "In 1919, at 63, Nikola Tesla wrote that his inventions always worked exactly as he had imagined them, with not a single exception in twenty years. The same essay mentions the tower on Long Island that never ran. This Short sets his method against his own biggest failure, in his own words.",
+  "film_note": "Quotes are from Tesla's own account, My Inventions, first published in the Electrical Experimenter in 1919 (public domain).",
   "hashtags": [
     "#shorts",
     "#NikolaTesla",
@@ -23,7 +23,7 @@
   ],
   "music": [
     {
-      "asset": "music_titan",
+      "generated": "current",
       "from_chapter": 0,
       "offset": 0
     }
@@ -33,53 +33,40 @@
       "title": "",
       "scenes": [
         {
-          "narration": "Nikola Tesla said he could build a machine *in his head*. And test it there.",
-          "speed": 0.92,
+          "narration": "Invariably my device works as I conceived that it should, and the experiment comes out exactly as I planned it. In twenty years there has not been a single exception.",
+          "speed": 0.9,
           "facts": [
-            "method"
-          ],
-          "visual": {
-            "type": "photo",
-            "asset": "tesla_sarony",
-            "zoom": [
-              1.0,
-              1.12
-            ],
-            "focus": [
-              0.5,
-              0.3
-            ]
-          }
-        },
-        {
-          "narration": "My method is different. I do not rush into actual work. When I get an idea I start at once building it up in my imagination.",
-          "speed": 0.86,
-          "facts": [
-            "method"
-          ],
-          "visual": {
-            "type": "quote",
-            "fact": "method"
-          }
-        },
-        {
-          "narration": "Thinking differently made him famous. It also cost him *almost everything*.",
-          "visual": {
-            "type": "words",
-            "kicker": "MINDS THAT CHANGED THE WORLD",
-            "text": "The price of thinking differently"
-          }
-        },
-        {
-          "narration": "In 1884, he arrived in America and went to work at the Edison Machine Works in New York.",
-          "facts": [
-            "arrived",
-            "edison_works"
+            "invariably"
           ],
           "shots": [
             {
               "type": "photo",
-              "asset": "tesla_young",
+              "asset": "ee_1919",
+              "zoom": [
+                1.0,
+                1.08
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ]
+            },
+            {
+              "type": "quote",
+              "fact": "invariably",
+              "at": "and"
+            }
+          ]
+        },
+        {
+          "narration": "*Nikola Tesla* wrote that in 1919, in a magazine series about his own life.",
+          "facts": [
+            "published_1919"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "tesla_sarony",
               "zoom": [
                 1.0,
                 1.1
@@ -89,170 +76,183 @@
                 0.3
               ]
             },
+            {
+              "type": "photo",
+              "asset": "tesla_sarony",
+              "zoom": [
+                1.2,
+                1.3
+              ],
+              "focus": [
+                0.5,
+                0.25
+              ],
+              "at": "magazine"
+            }
+          ]
+        },
+        {
+          "narration": "His method was to build the machine in his imagination first, and run it there.",
+          "facts": [
+            "method"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "tesla_1895",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ]
+            },
+            {
+              "type": "photo",
+              "asset": "tesla_1895",
+              "zoom": [
+                1.25,
+                1.35
+              ],
+              "focus": [
+                0.5,
+                0.22
+              ],
+              "at": "imagination"
+            }
+          ]
+        },
+        {
+          "narration": "It is absolutely immaterial to me whether I run my turbine in thought or test it in my shop.",
+          "speed": 0.9,
+          "facts": [
+            "immaterial"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "immaterial"
+            }
+          ]
+        },
+        {
+          "narration": "For one machine, the record backs him up.",
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "tesla_young",
+              "zoom": [
+                1.0,
+                1.08
+              ],
+              "focus": [
+                0.5,
+                0.35
+              ]
+            }
+          ]
+        },
+        {
+          "narration": "His first investors wanted *arc lamps*, not his alternating current. He came away with a share certificate, and in his words,",
+          "facts": [
+            "arc_lamp",
+            "certificate"
+          ],
+          "shots": [
             {
               "type": "photo",
               "asset": "edison_works",
               "zoom": [
                 1.0,
                 1.1
-              ],
-              "at": "Edison"
-            }
-          ]
-        },
-        {
-          "narration": "You've probably heard that Edison promised him fifty thousand dollars, then laughed it off.",
-          "facts": [
-            "later_versions",
-            "joke"
-          ],
-          "visual": {
-            "type": "words",
-            "kicker": "THE MYTH",
-            "text": "Edison cheated him"
-          }
-        },
-        {
-          "narration": "Tesla's own account blames someone else.",
-          "visual": {
-            "type": "photo",
-            "asset": "tesla_1895",
-            "zoom": [
-              1.0,
-              1.1
-            ],
-            "focus": [
-              0.5,
-              0.3
-            ]
-          }
-        },
-        {
-          "narration": "The Manager had promised me fifty thousand dollars on the completion of this task but it turned out to be a practical joke.",
-          "speed": 0.88,
-          "facts": [
-            "joke"
-          ],
-          "visual": {
-            "type": "quote",
-            "fact": "joke"
-          }
-        },
-        {
-          "narration": "The version with Edison as the villain came *later*.",
-          "facts": [
-            "later_versions"
-          ],
-          "visual": {
-            "type": "words",
-            "kicker": "THE FACT",
-            "text": "He blamed the manager"
-          }
-        },
-        {
-          "narration": "So Tesla found investors for a company of his own. They had one condition.",
-          "shots": [
-            {
-              "type": "photo",
-              "asset": "tesla_young",
-              "zoom": [
-                1.0,
-                1.08
-              ],
-              "focus": [
-                0.5,
-                0.3
               ]
             },
             {
-              "type": "photo",
-              "asset": "tesla_young",
-              "zoom": [
-                1.3,
-                1.4
-              ],
-              "focus": [
-                0.55,
-                0.25
-              ],
-              "at": "They"
+              "type": "words",
+              "kicker": "NEW YORK, 1886",
+              "text": "“We want the arc lamp.”",
+              "at": "He"
             }
           ]
         },
         {
-          "narration": "No, we want the arc lamp. We don't care for this alternating current of yours.",
-          "speed": 0.88,
+          "narration": "I was free, but with no other possession than a beautifully engraved certificate of stock of hypothetical value.",
+          "speed": 0.9,
           "facts": [
-            "arc_lamp"
+            "certificate"
           ],
-          "visual": {
-            "type": "quote",
-            "fact": "arc_lamp"
-          }
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "certificate"
+            }
+          ]
         },
         {
-          "narration": "They left him *penniless*. He dug ditches for $2 a day.",
+          "narration": "When he finally got a laboratory, he wrote,",
           "facts": [
-            "penniless"
+            "motors"
           ],
-          "visual": {
-            "type": "stat",
-            "value": "$2",
-            "unit": "A DAY",
-            "sub": "digging ditches in New York, after his investors left him penniless"
-          }
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "tesla_1895",
+              "zoom": [
+                1.15,
+                1.25
+              ],
+              "focus": [
+                0.5,
+                0.25
+              ],
+              "move": "left"
+            }
+          ]
         },
         {
-          "narration": "But he kept the idea. In 1888, he demonstrated his alternating current motor, and Westinghouse licensed the patents.",
+          "narration": "The motors I built there were exactly as I had imagined them.",
+          "speed": 0.9,
           "facts": [
-            "demo_1888",
-            "patents_1888"
+            "motors"
           ],
-          "visual": {
-            "type": "timeline",
-            "from": 1886,
-            "to": 1888,
-            "labels": [
-              "digging ditches",
-              "motor licensed"
-            ]
-          }
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "motors"
+            }
+          ]
         },
         {
-          "narration": "Soon the Tesla Polyphase System was on show at the World's Fair in Chicago.",
+          "narration": "In 1888, *Westinghouse* licensed his motor patents. By 1893, the system was on show in Chicago.",
           "facts": [
+            "patents_1888",
             "fair_1893"
           ],
           "shots": [
             {
-              "type": "photo",
-              "asset": "fair_exhibit",
-              "zoom": [
-                1.0,
-                1.08
-              ],
-              "focus": [
-                0.5,
-                0.5
+              "type": "timeline",
+              "from": 1888,
+              "to": 1893,
+              "labels": [
+                "Westinghouse licence",
+                "World's Fair, Chicago"
               ]
             },
             {
               "type": "photo",
               "asset": "fair_exhibit",
               "zoom": [
-                1.6,
-                1.75
+                1.0,
+                1.1
               ],
-              "focus": [
-                0.27,
-                0.3
-              ],
-              "at": "World's"
+              "at": "system"
             }
           ]
         },
         {
-          "narration": "Then he bet bigger. In 1901, J. P. Morgan gave him $150,000 for a *wireless tower* on Long Island.",
+          "narration": "Then he imagined something much bigger. Power and messages, sent without wires.",
           "facts": [
             "morgan"
           ],
@@ -271,32 +271,24 @@
             },
             {
               "type": "photo",
-              "asset": "wardenclyffe_full",
+              "asset": "patent_1900",
               "zoom": [
-                1.0,
-                1.1
-              ],
-              "at": "Morgan"
-            },
-            {
-              "type": "photo",
-              "asset": "wardenclyffe_full",
-              "zoom": [
-                1.35,
-                1.5
+                1.3,
+                1.4
               ],
               "focus": [
-                0.5,
-                0.2
+                0.35,
+                0.45
               ],
-              "at": "wireless"
+              "at": "Power"
             }
           ]
         },
         {
-          "narration": "No more money came. The work stopped in 1906, and the tower was torn down for scrap in 1917.",
+          "narration": "A plant was built on Long Island with a tower 187 feet high, having a spherical terminal about 68 feet in diameter.",
+          "speed": 0.9,
           "facts": [
-            "abandoned"
+            "tower_size"
           ],
           "shots": [
             {
@@ -304,44 +296,115 @@
               "asset": "wardenclyffe",
               "zoom": [
                 1.0,
-                1.12
+                1.08
               ]
             },
             {
-              "type": "timeline",
-              "from": 1901,
-              "to": 1917,
-              "labels": [
-                "Morgan's money",
-                "torn down for scrap"
-              ],
+              "type": "quote",
+              "fact": "tower_size",
               "at": "tower"
             }
           ]
         },
         {
-          "narration": "And that famous photo of Tesla calmly reading under giant sparks? It's a *multiple exposure*. The sparks were produced for effect.",
+          "narration": "*J. P. Morgan* put up $150,000. No more money came, and in 1906 the work stopped. The tower never ran.",
           "facts": [
-            "photo_myth"
+            "morgan",
+            "abandoned"
           ],
           "shots": [
             {
               "type": "photo",
-              "asset": "colorado",
+              "asset": "wardenclyffe_full",
               "zoom": [
                 1.0,
                 1.1
-              ],
-              "focus": [
-                0.4,
-                0.6
               ]
             },
             {
-              "type": "words",
-              "kicker": "THE FACT",
-              "text": "A multiple exposure",
-              "at": "multiple"
+              "type": "timeline",
+              "from": 1901,
+              "to": 1906,
+              "labels": [
+                "Morgan's money",
+                "the work stops"
+              ],
+              "at": "No"
+            }
+          ]
+        },
+        {
+          "narration": "And in the same essay that says there has never been an exception, he mentions it.",
+          "facts": [
+            "invariably",
+            "tower_destroyed"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "ee_1919",
+              "zoom": [
+                1.12,
+                1.22
+              ],
+              "focus": [
+                0.5,
+                0.6
+              ],
+              "move": "right"
+            }
+          ]
+        },
+        {
+          "narration": "The tower was destroyed two years ago but my projects are being developed and another one, improved in some features, will be constructed.",
+          "speed": 0.9,
+          "facts": [
+            "tower_destroyed"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "tower_destroyed"
+            }
+          ]
+        },
+        {
+          "narration": "A motor could be proven on a bench. A tower needed years of money and people willing to keep paying. Imagination could not supply that.",
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "fair_exhibit",
+              "zoom": [
+                1.12,
+                1.22
+              ],
+              "focus": [
+                0.4,
+                0.5
+              ],
+              "move": "right"
+            },
+            {
+              "type": "photo",
+              "asset": "wardenclyffe",
+              "zoom": [
+                1.1,
+                1.2
+              ],
+              "at": "tower"
+            },
+            {
+              "type": "photo",
+              "asset": "patent_1900",
+              "zoom": [
+                1.2,
+                1.3
+              ],
+              "focus": [
+                0.5,
+                0.6
+              ],
+              "at": "Imagination"
             }
           ]
         },
@@ -353,124 +416,56 @@
           "shots": [
             {
               "type": "photo",
-              "asset": "tesla_1895",
+              "asset": "tesla_young",
               "zoom": [
                 1.0,
-                1.08
+                1.1
               ],
               "focus": [
                 0.5,
-                0.35
+                0.3
               ]
             },
             {
               "type": "photo",
-              "asset": "tesla_1895",
+              "asset": "tesla_young",
               "zoom": [
-                1.25,
-                1.35
+                1.2,
+                1.3
               ],
               "focus": [
                 0.5,
                 0.25
               ],
-              "at": "having"
+              "at": "having",
+              "move": "in"
             }
           ]
         },
         {
-          "narration": "So what is the price of thinking differently? Not genius. Proof, money, and people who believe you long enough.",
-          "shots": [
-            {
-              "type": "words",
-              "kicker": "THE PRICE",
-              "text": "Not genius"
-            },
-            {
-              "type": "words",
-              "kicker": "THE PRICE",
-              "text": "Proof, money and patience",
-              "at": "Proof"
-            }
-          ]
-        },
-        {
-          "narration": "His motor won because he could *show it working*. His tower never ran at all.",
+          "narration": "And still, in 1919, with the tower gone, he could write this.",
+          "speed": 0.92,
           "facts": [
-            "demo_1888",
-            "abandoned"
+            "published_1919"
           ],
           "shots": [
-            {
-              "type": "photo",
-              "asset": "fair_exhibit",
-              "zoom": [
-                1.12,
-                1.24
-              ],
-              "focus": [
-                0.5,
-                0.5
-              ],
-              "move": "right"
-            },
-            {
-              "type": "photo",
-              "asset": "wardenclyffe_full",
-              "zoom": [
-                1.1,
-                1.2
-              ],
-              "at": "tower"
-            }
-          ]
-        },
-        {
-          "narration": "So build it in your head first, the way he did. Then do the slow part. Show it working, before you ask anyone to believe.",
-          "speed": 0.88,
-          "visual": {
-            "type": "words",
-            "kicker": "THE GREATNESS CODE",
-            "text": "Think differently. Then prove it."
-          }
-        },
-        {
-          "narration": "That was the method of a man who said he could build a machine in his head.",
-          "speed": 0.9,
-          "facts": [
-            "method"
-          ],
-          "shots": [
-            {
-              "type": "photo",
-              "asset": "colorado",
-              "zoom": [
-                1.15,
-                1.25
-              ],
-              "focus": [
-                0.35,
-                0.65
-              ],
-              "move": "left"
-            },
             {
               "type": "photo",
               "asset": "tesla_sarony",
               "zoom": [
-                1.12,
+                1.1,
                 1.0
               ],
               "focus": [
                 0.5,
-                0.3
+                0.4
               ],
-              "move": "out",
-              "at": "said"
+              "move": "out"
             }
           ]
         }
       ]
     }
-  ]
+  ],
+  "pronounce": {}
 }

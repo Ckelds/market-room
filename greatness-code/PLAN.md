@@ -207,3 +207,19 @@ Koden ligger midlertidigt i `market-room`-repoet (`greatness-code/`), fordi der 
 2. Godkendelse af de to AI-billeder og musikken i piloten (eller udskiftning).
 3. Et eget repo `Ckelds/greatness-code`.
 4. Senere: YouTube-kanalen og en OAuth-klient (samme fremgangsmåde som de andre kanaler).
+
+## Revision 8. dec. 2026: de tre piloter skrevet om efter anti-slop-reglerne
+
+Ejerens syv studieregler (STUDIO.md, 8. dec.) er bygget ind i koden og alle tre piloter er skrevet om:
+
+- **Marcus Aurelius: "The Emperor Who Didn't Want to Get Up"** (ca. 123 s). Åbner og lukker på titelbladet til
+  Gatakers udgave af Meditationerne (1697, Rijksmuseum, CC0). Bog 5.1 (han diskuterer med sig selv om at blive i
+  sengen), 8.47 i sin fulde sammenhæng (act than complain handler om ikke at gøre det, man selv mener er rigtigt), og
+  idéens oprindelse citeret fra Encheiridion 5. Ingen AI-billeder, ingen råd i 2. person, ingen spørgsmålskort.
+- **Nikola Tesla: "No Exception in Twenty Years"** (ca. 131 s). Bygger på hans egen tekst My Inventions (1919): "In
+  twenty years there has not been a single exception", sat op mod tårnet, som samme essay nævner som revet ned. Åbner
+  på forsiden af Electrical Experimenter, feb. 1919. Færre Wikipedia-fakta; `colorado` skiftet til den urestaurerede
+  Wellcome-original (restaureringen havde et CC BY-SA-tag).
+- **Epiktet: "The Thief Who Overpaid"** (ca. 120 s). Lampetyveriet i tre trin fra Diskurserne: han indrømmer at tyven
+  var mere vågen, regner ud hvad tyven betalte, og hvad der aldrig var hans. `iron_lamp` (review) er ikke brugt.
+- **Musik:** egne, sparsomme baggrunde lavet i kode pr. serie (`studio/ambient.py`), ingen Scott Buckley-numre.

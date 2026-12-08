@@ -160,6 +160,94 @@
         "Tesla's demonstration of his induction motor and Westinghouse's subsequent licensing of the patent, both in 1888"
       ],
       "checked": "found"
+    },
+    {
+      "id": "invariably",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written at 63 for the Electrical Experimenter (public domain)",
+      "text": "Invariably my device works as I conceived that it should, and the experiment comes out exactly as I planned it. In twenty years there has not been a single exception.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "Invariably my device works as I conceived that it should, and the experiment comes out exactly as I planned it. In twenty years there has not been a single exception."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "immaterial",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written at 63 for the Electrical Experimenter (public domain)",
+      "text": "It is absolutely immaterial to me whether I run my turbine in thought or test it in my shop.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "It is absolutely immaterial to me whether I run my turbine in thought or test it in my shop."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "motors",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written at 63 for the Electrical Experimenter (public domain)",
+      "text": "The motors I built there were exactly as I had imagined them.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "The motors I built there were exactly as I had imagined them."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "certificate",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written at 63 for the Electrical Experimenter (public domain)",
+      "text": "I was free, but with no other possession than a beautifully engraved certificate of stock of hypothetical value.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "I was free, but with no other possession than a beautifully engraved certificate of stock of hypothetical value."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "tower_size",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written at 63 for the Electrical Experimenter (public domain)",
+      "text": "A plant was built on Long Island with a tower 187 feet high, having a spherical terminal about 68 feet in diameter.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "A plant was built on Long Island with a tower 187 feet high, having a spherical terminal about 68 feet in diameter."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "tower_destroyed",
+      "kind": "quote",
+      "speaker": "Nikola Tesla",
+      "when": "My Inventions, 1919",
+      "said_how": "his own account, written at 63 for the Electrical Experimenter (public domain)",
+      "text": "The tower was destroyed two years ago but my projects are being developed and another one, improved in some features, will be constructed.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "The tower was destroyed two years ago but my projects are being developed and another one, improved in some features, will be constructed."
+      ],
+      "checked": "found"
+    },
+    {
+      "id": "published_1919",
+      "kind": "fact",
+      "text": "Tesla's autobiography My Inventions was first published in 1919 in the Electrical Experimenter magazine.",
+      "url": "https://en.wikisource.org/wiki/My_Inventions",
+      "evidence": [
+        "First published in 1919 in the Electrical Experimenter magazine"
+      ],
+      "checked": "found"
     }
   ]
 }

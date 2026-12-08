@@ -57,7 +57,7 @@
       "title": "Marcus Aurelius, aureus, AD 174, RIC III 295.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius,_aureus,_AD_174,_RIC_III_295.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg/500px-Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 736,
       "height": 343,
@@ -80,11 +80,11 @@
       "checked": "2026-12-07",
       "origin": "",
       "depicts": "Gold coin (aureus) of Marcus Aurelius",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg/500px-Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg",
-      "sha256": "b772ca0af1f79563dce4e888bfd158b83f5e08ea0441f59977f165953ee93b0f",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/1/14/Marcus_Aurelius%2C_aureus%2C_AD_174%2C_RIC_III_295.jpg",
+      "sha256": "5fee71813522feddbf5364d0b1def934716bda54af31a1b943c042738a3e86a2",
       "px": [
-        500,
-        234
+        736,
+        344
       ]
     },
     "bust_munich": {
@@ -92,7 +92,7 @@
       "title": "Marcus Aurelius Glyptothek Munich.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_Munich.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marcus_Aurelius_Glyptothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Marcus_Aurelius_Glyptothek_Munich.jpg/1280px-Marcus_Aurelius_Glyptothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marcus_Aurelius_Glyptothek_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 1909,
       "height": 2987,
@@ -115,44 +115,43 @@
       "origin": "",
       "place": "Glyptothek, Munich",
       "depicts": "Marble bust of Marcus Aurelius",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Marcus_Aurelius_Glyptothek_Munich.jpg/1280px-Marcus_Aurelius_Glyptothek_Munich.jpg",
-      "sha256": "1f335c3bfac6140a4b82ee04b4e8bae2078bcc5cc506724606ffdcdda415e814",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Marcus_Aurelius_Glyptothek_Munich.jpg",
+      "sha256": "e4200ce626369df8c90867760f01e13418c45f9c9ae6e2eee5ebf57701410ca1",
       "px": [
-        1280,
-        2004
+        1909,
+        2988
       ]
     },
     "colorado": {
       "kind": "photo",
-      "title": "Nikola Tesla, with his equipment EDIT.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_EDIT.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg/3840px-Nikola_Tesla%2C_with_his_equipment_EDIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Nikola Tesla, with his equipment Wellcome M0014782.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_Wellcome_M0014782.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782.jpg/3840px-Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "mime": "image/jpeg",
       "width": 7441,
       "height": 5619,
       "duration": null,
-      "commons_sha1": "6e783dea264845e591ad18df6d17de2584defcb2",
+      "commons_sha1": "593c41141450baba8f7af34bd918c650815eb7c7",
       "license": "Public domain",
       "license_code": "pd",
       "license_url": "",
       "license_tags": [
-        "cc-by-sa-4.0",
-        "PD-US-expired"
+        "PD-1923"
       ],
-      "author": "Photographer: Dickenson V. Alley Restored by Lošmi",
-      "credit": "",
-      "description": "Famous photograph of Serbian-American inventor Nikola Tesla in his laboratory in Colorado Springs December 1899, supposedly sitting reading next to his giant \" magnifying transmitter \" high voltage generator while the machine produced huge bolts of electricity. The photo was a promotional stunt by photographer Dickenson V. Alley; a double exposure. First the machine's huge sparks were photographed in the darkened room, then the photographic plate was exposed again with the machine off and Tesla sitting in the chair. In his Colorado Springs Notes Tesla admitted that the photo is false: \" Of cou",
-      "date_raw": "December 1899 date QS:P571,+1899-12-00T00:00:00Z/10",
+      "author": "",
+      "credit": "https://wellcomeimages.org/indexplus/obf_images/4c/6e/da5709a57832dbbb048ba4a17fe6.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0014782.html Photographer: Dickenson V. Alley Wellcome Collection gallery (2018-03-31): https://wellcomecollection.org/works/zncts6ch",
+      "description": "Famous photograph of Serbian-American inventor Nikola Tesla in his laboratory in Colorado Springs around 1899, supposedly sitting reading next to his giant \" magnifying transmitter \" high voltage generator while the machine produced huge bolts of electricity. The photo was a promotional stunt by photographer Dickenson V. Alley; a double exposure. First the machine's huge sparks were photographed in the darkened room, then the photographic plate was exposed again with the machine off and Tesla sitting in the chair. In his Colorado Springs Notes Tesla admitted that the photo is false: \" Of cours",
+      "date_raw": "circa 1899 date QS:P571,+1899-00-00T00:00:00Z/9,P1480,Q5727902",
       "date": "1899",
       "status": "ok",
-      "status_reason": "public domain in the US: PD-US-expired",
-      "checked": "2026-12-07",
+      "status_reason": "public domain in the US: PD-1923",
+      "checked": "2026-12-08",
       "origin": "",
       "place": "Colorado Springs",
       "depicts": "Multiple-exposure photograph of Tesla in his laboratory",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nikola_Tesla%2C_with_his_equipment_EDIT.jpg/3840px-Nikola_Tesla%2C_with_his_equipment_EDIT.jpg",
-      "sha256": "598a0efee4472a15954d310e49cc9dac1af26eb6b970245c0d3383ef49968b2b",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782.jpg/3840px-Nikola_Tesla%2C_with_his_equipment_Wellcome_M0014782.jpg",
+      "sha256": "67ad09ef33da9cc5ba3afc9836991ddedd3c4686520e6dbc1aaaae77bc4f0af7",
       "px": [
         3200,
         2416
@@ -233,7 +232,7 @@
       "title": "Delacroix-Marc Aurèle-MBA-Lyon.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg/1280px-Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 1500,
       "height": 1173,
@@ -256,11 +255,11 @@
       "origin": "",
       "place": "Musée des Beaux-Arts de Lyon",
       "depicts": "Last Words of the Emperor Marcus Aurelius, painting by Eugène Delacroix",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg/1280px-Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg",
-      "sha256": "ab009778aa82cbeb3718312d927b508f5c97fc56cb54f76c3a485dfa2be0900e",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Delacroix-Marc_Aur%C3%A8le-MBA-Lyon.jpg",
+      "sha256": "a9d7901fd3e29a0d69a8300b0a2af645937820c82234994e15153a4fa6dd786f",
       "px": [
-        1280,
-        1002
+        1500,
+        1174
       ]
     },
     "edison_works": {
@@ -268,7 +267,7 @@
       "title": "Edison machine works goerck street new york 1881.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Edison_machine_works_goerck_street_new_york_1881.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Edison_machine_works_goerck_street_new_york_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Edison_machine_works_goerck_street_new_york_1881.jpg/960px-Edison_machine_works_goerck_street_new_york_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Edison_machine_works_goerck_street_new_york_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 1229,
       "height": 1079,
@@ -291,11 +290,45 @@
       "origin": "",
       "place": "Goerck Street, New York",
       "depicts": "The Edison Machine Works",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Edison_machine_works_goerck_street_new_york_1881.jpg/960px-Edison_machine_works_goerck_street_new_york_1881.jpg",
-      "sha256": "826265703e541b838de299ec15a04185ff65ea03f02c80a6316d20f312638c94",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Edison_machine_works_goerck_street_new_york_1881.jpg",
+      "sha256": "ff189225696d32308cbdc64361b78a03dbc39b668b00a7032c00d8c6ab82613b",
       "px": [
-        960,
-        844
+        1229,
+        1080
+      ]
+    },
+    "ee_1919": {
+      "kind": "photo",
+      "title": "Electrical Experimenter - 1919.02 - Cover.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Electrical_Experimenter_-_1919.02_-_Cover.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Electrical_Experimenter_-_1919.02_-_Cover.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Electrical_Experimenter_-_1919.02_-_Cover.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/png",
+      "width": 1743,
+      "height": 2374,
+      "duration": null,
+      "commons_sha1": "447041a56b4f93b1b792f5596fa6b98b2e402a02",
+      "license": "Public domain",
+      "license_code": "pd",
+      "license_url": "",
+      "license_tags": [
+        "PD-US-expired"
+      ],
+      "author": "Electrical Experimenter",
+      "credit": "https://archive.org/details/Electrical_Experimenter_1919_02",
+      "description": "Illustration from 'Electrical Experimenter', February 1919.",
+      "date_raw": "1919",
+      "date": "February 1919",
+      "status": "ok",
+      "status_reason": "public domain in the US: PD-US-expired",
+      "checked": "2026-12-08",
+      "origin": "",
+      "depicts": "The Electrical Experimenter magazine, February 1919",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Electrical_Experimenter_-_1919.02_-_Cover.png/1280px-Electrical_Experimenter_-_1919.02_-_Cover.png",
+      "sha256": "84ec0287587b4917897d22d24e65137bdff4b7f1107af44275e1a6820c61bdea",
+      "px": [
+        1280,
+        1744
       ]
     },
     "epictetus": {
@@ -338,7 +371,7 @@
       "title": "Epictetus portrait from Les Morales de Plutarque, Sénèque, Socrate et Epictète, 1653, Indian ink.png",
       "source_page": "https://commons.wikimedia.org/wiki/File:Epictetus_portrait_from_Les_Morales_de_Plutarque,_S%C3%A9n%C3%A8que,_Socrate_et_Epict%C3%A8te,_1653,_Indian_ink.png",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png/1280px-Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Epictetus_portrait_from_Les_Morales_de_Plutarque%2C_S%C3%A9n%C3%A8que%2C_Socrate_et_Epict%C3%A8te%2C_1653%2C_Indian_ink.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/png",
       "width": 1620,
       "height": 2300,
@@ -372,7 +405,7 @@
       "title": "Epictetus - Henri Bonnart engraving c. 1700.png",
       "source_page": "https://commons.wikimedia.org/wiki/File:Epictetus_-_Henri_Bonnart_engraving_c._1700.png",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png/960px-Epictetus_-_Henri_Bonnart_engraving_c._1700.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/png",
       "width": 1196,
       "height": 1562,
@@ -394,11 +427,11 @@
       "checked": "2026-12-08",
       "origin": "",
       "depicts": "Epictetus as imagined in an engraving by Henri Bonnart",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png/960px-Epictetus_-_Henri_Bonnart_engraving_c._1700.png",
-      "sha256": "3b9615ee5b5d16d10888feaeb790560686e0089bb502bbd0a35cf3d64b77ea5b",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/2/22/Epictetus_-_Henri_Bonnart_engraving_c._1700.png",
+      "sha256": "1eb04b92b6c4d7fd9862e950eb267224e843a8dd0e37839e0f42cbb04ad1020f",
       "px": [
-        960,
-        1254
+        1196,
+        1562
       ]
     },
     "equestrian": {
@@ -441,7 +474,7 @@
       "title": "Tesla polyphase exhibit at 1893 worlds fair.png",
       "source_page": "https://commons.wikimedia.org/wiki/File:Tesla_polyphase_exhibit_at_1893_worlds_fair.png",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tesla_polyphase_exhibit_at_1893_worlds_fair.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tesla_polyphase_exhibit_at_1893_worlds_fair.png/500px-Tesla_polyphase_exhibit_at_1893_worlds_fair.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tesla_polyphase_exhibit_at_1893_worlds_fair.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/png",
       "width": 872,
       "height": 687,
@@ -464,11 +497,46 @@
       "origin": "",
       "place": "World's Columbian Exposition, Chicago",
       "depicts": "Westinghouse exhibit of the Tesla polyphase system",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tesla_polyphase_exhibit_at_1893_worlds_fair.png/500px-Tesla_polyphase_exhibit_at_1893_worlds_fair.png",
-      "sha256": "a96e8aef6e4d3c933de923e36b285b21e27690c408ade7c4a54afd18b9fcd291",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tesla_polyphase_exhibit_at_1893_worlds_fair.png",
+      "sha256": "be55c8b17e515173391e06684da6e4ae39bcccbcc43b88756e3dc4060201b50e",
       "px": [
-        500,
-        394
+        872,
+        688
+      ]
+    },
+    "gataker_1697": {
+      "kind": "photo",
+      "title": "Minerva en Ceres met afbeelding van mensen werkend op het land Titelpagina voor Thomas Gataker, Marci Antonini imperatoris de rebus suis, sive de eis qae ad se pertinere censebat, 1697, RP-P-1982-1171.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Minerva_en_Ceres_met_afbeelding_van_mensen_werkend_op_het_land_Titelpagina_voor_Thomas_Gataker,_Marci_Antonini_imperatoris_de_rebus_suis,_sive_de_eis_qae_ad_se_pertinere_censebat,_1697,_RP-P-1982-1171.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Minerva_en_Ceres_met_afbeelding_van_mensen_werkend_op_het_land_Titelpagina_voor_Thomas_Gataker%2C_Marci_Antonini_imperatoris_de_rebus_suis%2C_sive_de_eis_qae_ad_se_pertinere_censebat%2C_1697%2C_RP-P-1982-1171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Minerva_en_Ceres_met_afbeelding_van_mensen_werkend_op_het_land_Titelpagina_voor_Thomas_Gataker%2C_Marci_Antonini_imperatoris_de_rebus_suis%2C_sive_de_eis_qae_ad_se_pertinere_censebat%2C_1697%2C_RP-P-1982-1171.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 4328,
+      "height": 6626,
+      "duration": null,
+      "commons_sha1": "1399c8abb043e0a24ad621e930e72fc0f6240c59",
+      "license": "CC0",
+      "license_code": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "license_tags": [
+        "CC-zero"
+      ],
+      "author": "Rijksmuseum",
+      "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.419909",
+      "description": "Identificatie Titel(s): Minerva en Ceres met afbeelding van mensen werkend op het land. Titelpagina voor: Thomas Gataker, Marci Antonini imperatoris de rebus suis, sive de eis qae ad se pertinere censebat, 1697 Objecttype: prent titelpagina Objectnummer: RP-P-1982-1171 Opschriften / Merken: verzamelaarsmerk, verso, gestempeld: Lugt 2228, verzamelaarsmerk, verso, gestempeld: Lugt 2760 Omschrijving: Drukkersmerk: Ceres toont een afbeelding van mensen werkend op het land aan de zittende Minerva met lans, schild en uil. Links en rechts putti. Vervaardiging Vervaardiger: prentmaker: anoniem, uitgev",
+      "date_raw": "1697",
+      "date": "1697",
+      "status": "ok",
+      "status_reason": "public domain in the US: CC-zero",
+      "checked": "2026-12-08",
+      "origin": "",
+      "place": "Rijksmuseum, Amsterdam",
+      "depicts": "Title page of Thomas Gataker's edition of the Meditations",
+      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Minerva_en_Ceres_met_afbeelding_van_mensen_werkend_op_het_land_Titelpagina_voor_Thomas_Gataker%2C_Marci_Antonini_imperatoris_de_rebus_suis%2C_sive_de_eis_qae_ad_se_pertinere_censebat%2C_1697%2C_RP-P-1982-1171.jpg/3840px-thumbnail.jpg",
+      "sha256": "d63ca88bfaf245fd89e410e0fc56f4d66b1bfbda9fb06f95361b6e0c9e24f1c0",
+      "px": [
+        3200,
+        4900
       ]
     },
     "iron_lamp": {
@@ -663,7 +731,7 @@
       "title": "US Patent 645576 Nikola Tesla 1897 System of transmission of electrical energy.png",
       "source_page": "https://commons.wikimedia.org/wiki/File:US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png/1280px-US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/US_Patent_645576_Nikola_Tesla_1897_System_of_transmission_of_electrical_energy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/png",
       "width": 1740,
       "height": 2347,
@@ -732,7 +800,7 @@
       "title": "Nikola Tesla by Sarony c1898.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_by_Sarony_c1898.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nikola_Tesla_by_Sarony_c1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nikola_Tesla_by_Sarony_c1898.jpg/960px-Nikola_Tesla_by_Sarony_c1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nikola_Tesla_by_Sarony_c1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 1209,
       "height": 1547,
@@ -755,11 +823,11 @@
       "origin": "",
       "place": "New York",
       "depicts": "Nikola Tesla holding a wirelessly lit lamp, photographed by Napoleon Sarony",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Nikola_Tesla_by_Sarony_c1898.jpg/960px-Nikola_Tesla_by_Sarony_c1898.jpg",
-      "sha256": "481eaafe707792271c30d69c8ad720aba1a351e11c633c25f25b4f2f332203b0",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nikola_Tesla_by_Sarony_c1898.jpg",
+      "sha256": "b7bab7b14084eda9097862964698e637cf6ceabe2a0fc54bb3730206b4f844d1",
       "px": [
-        960,
-        1228
+        1209,
+        1548
       ]
     },
     "tesla_young": {
@@ -767,7 +835,7 @@
       "title": "Nikola Tesla (1890).jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_(1890).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nikola_Tesla_%281890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nikola_Tesla_%281890%29.jpg/500px-Nikola_Tesla_%281890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nikola_Tesla_%281890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 752,
       "height": 1008,
@@ -789,11 +857,11 @@
       "checked": "2026-12-07",
       "origin": "",
       "depicts": "Nikola Tesla",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nikola_Tesla_%281890%29.jpg/500px-Nikola_Tesla_%281890%29.jpg",
-      "sha256": "572c50a5862267a0d47e6c318b3e39a9fcbe67ec48de52ed9665703652d4b817",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nikola_Tesla_%281890%29.jpg",
+      "sha256": "608e2a83aaf689559bea1b4b43475e455032de33a4123e6237c40670e3fa8e1f",
       "px": [
-        500,
-        670
+        752,
+        1008
       ]
     },
     "vien": {
@@ -801,7 +869,7 @@
       "title": "Marcus Aurelius Distributing Bread to the People 1765 Joseph-Marie Vien.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg/500px-Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 906,
       "height": 908,
@@ -823,11 +891,11 @@
       "checked": "2026-12-07",
       "origin": "",
       "depicts": "Marcus Aurelius distributing bread to the people, painting by Joseph-Marie Vien",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg/500px-Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg",
-      "sha256": "db0dbe446f2654bf2cffd05a0bdd633ca8bb75efb07837b61a468db011487abe",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Marcus_Aurelius_Distributing_Bread_to_the_People_1765_Joseph-Marie_Vien.jpg",
+      "sha256": "f1d4263270c94382b3200566aacf0f7d60341b6e6ef6d06d02bf6205ab323621",
       "px": [
-        500,
-        502
+        906,
+        908
       ]
     },
     "wardenclyffe": {
@@ -835,7 +903,7 @@
       "title": "Wardenclyffe Tower - 1904.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Wardenclyffe_Tower_-_1904.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wardenclyffe_Tower_-_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wardenclyffe_Tower_-_1904.jpg/500px-Wardenclyffe_Tower_-_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wardenclyffe_Tower_-_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "image/jpeg",
       "width": 948,
       "height": 631,
@@ -858,11 +926,11 @@
       "origin": "",
       "place": "Shoreham, Long Island",
       "depicts": "Wardenclyffe Tower",
-      "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wardenclyffe_Tower_-_1904.jpg/500px-Wardenclyffe_Tower_-_1904.jpg",
-      "sha256": "f1588d0d2cfbdbac300ea685fba77b2a4f72630d941e87011c728022b26aa4a3",
+      "downloaded_from": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wardenclyffe_Tower_-_1904.jpg",
+      "sha256": "7d36711f47646d77bcbaac9e72b35049fdcc8a167d7ed1ecdcd9b6466bfd3f2f",
       "px": [
-        500,
-        334
+        948,
+        632
       ]
     },
     "wardenclyffe_full": {

@@ -163,6 +163,8 @@ THUMB_STEPS = (3840, 1920, 1280, 960, 500)
 
 
 def thumb_url(title: str, width: int) -> str | None:
+    if width <= 1920:  # small originals: the original itself (a 500 px thumbnail would be upscaled on screen)
+        return None
     step = next((w for w in THUMB_STEPS if w < width), None)  # equal width returns the original (rate-limited)
     if not step:
         return None
@@ -467,7 +469,18 @@ def fetch(asset_id: str) -> Path:
     # Wikimedia asks for a descriptive User-Agent; some music sites only answer a browser one
     headers = HEADERS if re.search(r"wikimedia\.org|archive\.org|loc\.gov", a["download_url"]) else BROWSER
     # a photo smaller than the 1920 step: the original is better than a smaller thumbnail, if Wikimedia lets us have it
-    urls = [a["download_url"]]  # Commons originals are refused (429) to scripts: only standard thumbnails
+    urls = [a["download_url"]]  # Commons originals are often refused (429) to scripts: fall back to a thumbnail
+    if "upload.wikimedia.org" in a["download_url"] and "/thumb/" not in a["download_url"] and a.get("width"):
+        for step in (1920, 1280, 1024, 960, 800):
+            if step < a["width"]:
+                try:
+                    r0 = _api(action="query", titles="File:" + a["title"], prop="imageinfo", iiprop="url", iiurlwidth=step)
+                    t = next(iter(r0["query"]["pages"].values()))["imageinfo"][0].get("thumburl")
+                    if t:
+                        urls.append(t)
+                except Exception:
+                    pass
+                break
     r = None
     for url in (re.sub(r"\?utm_.*$", "", u) for u in urls):
         for attempt in range(4):  # upload.wikimedia.org answers 429 to full-size files: back off, then fall back
@@ -479,6 +492,7 @@ def fetch(asset_id: str) -> Path:
         if r.status_code == 200:
             a["downloaded_from"] = url
             break
+        r.close()
     with r:
         r.raise_for_status()
         with raw.open("wb") as f:

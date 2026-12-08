@@ -45,8 +45,21 @@ everything in the videos are in English.
 Black #101014, gold #D3AA64, bronze #8C6240, ivory #F5F0E8; Marcellus (titles), Cormorant Garamond (quotes), Inter
 (captions), all SIL OFL in `video/public/fonts`. Pictures keep colour under a warm cinematic grade. Visual types: photo
 (Ken Burns), quote, words (animated typography), questions, map (world), timeline, stat, lesson, title. Voice: Kokoro
-blend `am_fenrir:0.5+am_onyx:0.5` at 0.9 (own voice: no other channel uses either) (scenes may set `speed`). Music: CC BY tracks (Scott Buckley) with the exact
-credit line in the description.
+blend `am_fenrir:0.5+am_onyx:0.5` at 0.96 (own voice: no other channel uses either; scenes may set `speed`); every
+proper noun goes through the Whisper name check, respellings in the script's `pronounce`. Music: sparse beds made in
+code per series (`studio/ambient.py`: stone = The Stoic Mind, current = Minds That Changed the World, ice = Hard
+Decisions), seeded per video; no epic stock tracks.
+
+## Against AI slop (STUDIO.md rules, owner-approved 8 Dec 2026)
+
+- Open and close on real material (a primary source, an artwork, a document). AI illustrations only for abstract ideas,
+  never the first or last picture (`quality` blocks it).
+- No formula: test the idea against the person's own failure or limit, no second-person advice block, no question
+  stacks, no slogan card at the end. `check` blocks the niche's stock lines ("Master your…", "And so can you", …).
+- Quotes in their context, with the passage cited; interpretation said as interpretation.
+- No full-bleed picture under 1080 px on the short side (it is framed instead); fetch originals, not thumbnails.
+- The disclosure is generated from the assets actually used. The originality gate compares beats, cold open, ending
+  image, music and title shape with `history/originality.jsonl`.
 
 ## Commands
 

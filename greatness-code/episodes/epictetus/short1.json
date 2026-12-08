@@ -1,10 +1,10 @@
 {
-  "angle": "When a thief took Epictetus' iron lamp, the lame former slave answered with the idea at the heart of Stoicism: you only lose what you have, and your will is the one thing nobody can take.",
+  "angle": "Epictetus tells the theft of his own iron lamp in three steps: he admits the thief out-watched him, he counts what the thief paid, and he counts what was never his to lose, from a lame former slave for whom the leg was not an abstract example.",
   "slug": "epictetus",
   "series": "The Stoic Mind",
   "person": "Epictetus",
-  "title": "The Stolen Lamp | Epictetus #shorts",
-  "youtube_title": "A Thief Stole His Lamp. His Answer Is Still Read Today #shorts",
+  "title": "The Thief Who Overpaid | Epictetus #shorts",
+  "youtube_title": "A Thief Stole a Philosopher's Lamp. He Counted the Cost #shorts",
   "tags": [
     "Epictetus",
     "Stoicism",
@@ -14,8 +14,8 @@
     "resilience",
     "history"
   ],
-  "description_intro": "A thief stole Epictetus' iron lamp. The former slave, lame since youth, told his students what he said to himself the next morning, and why a man only loses what he has.",
-  "film_note": "Epictetus' words are from George Long's 1877 translation of the Discourses and the Enchiridion (public domain). No portrait of Epictetus from life exists: the engravings were made more than 1,500 years later, and the lamps shown are lamps of his era, not his own.",
+  "description_intro": "A thief stole Epictetus' iron lamp. In a lecture his student Arrian wrote down, the former slave admits the thief was more awake than he was, then works out what the thief really paid for it, and what was never his to lose.",
+  "film_note": "Quotes are from George Long's translation of the Discourses of Epictetus (public domain). The lamps shown are Roman lamps of his era, not his own.",
   "hashtags": [
     "#shorts",
     "#Epictetus",
@@ -23,9 +23,9 @@
   ],
   "music": [
     {
-      "asset": "music_hymn_dawn",
+      "generated": "stone",
       "from_chapter": 0,
-      "offset": 40
+      "offset": 0
     }
   ],
   "chapters": [
@@ -33,23 +33,21 @@
       "title": "",
       "scenes": [
         {
-          "narration": "Someone stole an old philosopher's *iron lamp*. What he said about it is still read today.",
-          "speed": 0.92,
+          "narration": "A thief once broke into a philosopher's house and took exactly one thing.",
           "facts": [
-            "lamp_stolen",
-            "wrote_nothing"
+            "lamp_stolen"
           ],
           "shots": [
             {
               "type": "photo",
-              "asset": "iron_lamp",
+              "asset": "nicopolis",
               "zoom": [
                 1.0,
-                1.12
+                1.08
               ],
               "focus": [
                 0.5,
-                0.4
+                0.5
               ]
             },
             {
@@ -59,23 +57,32 @@
                 1.0,
                 1.1
               ],
-              "at": "What"
+              "focus": [
+                0.5,
+                0.5
+              ],
+              "at": "took"
             }
           ]
         },
         {
           "narration": "I also lately had an iron lamp placed by the side of my household gods; hearing a noise at the door, I ran down, and found that the lamp had been carried off.",
-          "speed": 0.86,
+          "speed": 0.9,
           "facts": [
             "lamp_stolen"
           ],
-          "visual": {
-            "type": "quote",
-            "fact": "lamp_stolen"
-          }
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "lamp_stolen"
+            }
+          ]
         },
         {
-          "narration": "His name was *Epictetus*. And he knew more about loss than most.",
+          "narration": "That's *Epictetus*, a teacher of philosophy, describing a burglary at his own house.",
+          "facts": [
+            "lamp_stolen"
+          ],
           "shots": [
             {
               "type": "photo",
@@ -93,110 +100,66 @@
               "type": "photo",
               "asset": "epictetus_bonnart",
               "zoom": [
-                1.3,
-                1.4
+                1.2,
+                1.3
               ],
               "focus": [
                 0.5,
                 0.25
               ],
-              "at": "knew"
+              "at": "describing"
             }
           ]
         },
         {
-          "narration": "He is said to have come from Hierapolis. The only recorded fact of his early life is that he was a *slave* in Rome.",
+          "narration": "He had been a *slave* in Rome. His master was Epaphroditus, a freedman of the emperor Nero.",
           "facts": [
-            "origin",
             "slave"
           ],
           "shots": [
             {
-              "type": "map",
-              "from": "Hierapolis",
-              "to": "Rome"
+              "type": "words",
+              "kicker": "HIS EARLY LIFE",
+              "text": "A slave in Rome"
             },
             {
-              "type": "words",
-              "kicker": "THE ONLY RECORDED FACT",
-              "text": "A slave in Rome",
-              "at": "only"
+              "type": "photo",
+              "asset": "epictetus_1653",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "at": "His"
             }
           ]
         },
         {
-          "narration": "His master was Epaphroditus, a freedman of the emperor Nero.",
-          "facts": [
-            "slave"
-          ],
-          "visual": {
-            "type": "photo",
-            "asset": "epictetus_1653",
-            "zoom": [
-              1.0,
-              1.1
-            ],
-            "focus": [
-              0.5,
-              0.3
-            ]
-          }
-        },
-        {
-          "narration": "There's a story that his master broke his leg. An ancient commentator tells it differently: he was simply *lame* from an early age.",
+          "narration": "He was *lame*. One ancient writer says from an early age. A later story says his master broke his leg.",
           "facts": [
             "leg_story"
           ],
           "shots": [
             {
               "type": "words",
-              "kicker": "THE STORY",
-              "text": "His master broke his leg"
+              "kicker": "ONE ACCOUNT",
+              "text": "Lame from an early age"
             },
             {
               "type": "words",
-              "kicker": "THE EVIDENCE",
-              "text": "Lame from an early age",
-              "at": "An"
+              "kicker": "A LATER STORY",
+              "text": "His master broke his leg",
+              "at": "A"
             }
           ]
         },
         {
-          "narration": "He studied philosophy under Musonius Rufus. Once he was free, he taught it.",
+          "narration": "Once free, he taught philosophy. When the emperor Domitian banished philosophers from Rome, he started a school in *Nicopolis*, in Greece.",
           "facts": [
-            "musonius"
-          ],
-          "shots": [
-            {
-              "type": "photo",
-              "asset": "epictetus",
-              "zoom": [
-                1.0,
-                1.08
-              ],
-              "focus": [
-                0.5,
-                0.3
-              ]
-            },
-            {
-              "type": "photo",
-              "asset": "epictetus",
-              "zoom": [
-                1.3,
-                1.4
-              ],
-              "focus": [
-                0.5,
-                0.22
-              ],
-              "at": "Once"
-            }
-          ]
-        },
-        {
-          "narration": "When the emperor Domitian banished the philosophers from Rome, he started a school in Nicopolis, in northwestern Greece.",
-          "facts": [
+            "musonius",
             "banished"
           ],
           "shots": [
@@ -210,174 +173,202 @@
               "asset": "nicopolis",
               "zoom": [
                 1.0,
-                1.12
+                1.1
               ],
-              "at": "school"
+              "at": "Nicopolis"
             }
           ]
         },
         {
-          "narration": "He wrote *nothing*. A student, Arrian, wrote his lectures down.",
+          "narration": "He wrote nothing. His student Arrian took the lectures down, and the lamp is in them.",
           "facts": [
             "wrote_nothing",
-            "wrote_nothing_long"
+            "wrote_nothing_long",
+            "lamp_stolen"
           ],
-          "visual": {
-            "type": "words",
-            "kicker": "THE DISCOURSES",
-            "text": "Written down by a student"
-          }
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "epictetus",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.3
+              ]
+            },
+            {
+              "type": "photo",
+              "asset": "epictetus",
+              "zoom": [
+                1.25,
+                1.35
+              ],
+              "focus": [
+                0.5,
+                0.22
+              ],
+              "at": "lamp"
+            }
+          ]
         },
         {
-          "narration": "One lecture tells the story of the lamp, and what he told himself afterwards.",
+          "narration": "First, he admits he simply lost.",
           "shots": [
             {
               "type": "photo",
               "asset": "lamp_2c_b",
               "zoom": [
                 1.0,
-                1.08
+                1.1
               ],
               "focus": [
                 0.5,
                 0.5
               ]
-            },
+            }
+          ]
+        },
+        {
+          "narration": "This is the reason why I also lost my lamp, because in wakefulness the thief was superior to me.",
+          "speed": 0.9,
+          "facts": [
+            "lost_lamp"
+          ],
+          "shots": [
             {
-              "type": "photo",
-              "asset": "lamp_2c_b",
-              "zoom": [
-                1.35,
-                1.45
-              ],
-              "focus": [
-                0.45,
-                0.45
-              ],
-              "at": "what"
+              "type": "quote",
+              "fact": "lost_lamp"
+            }
+          ]
+        },
+        {
+          "narration": "Then he works out what the thief paid.",
+          "shots": [
+            {
+              "type": "words",
+              "kicker": "DISCOURSES OF EPICTETUS",
+              "text": "The price of a lamp"
+            }
+          ]
+        },
+        {
+          "narration": "But the man bought the lamp at this price: for a lamp he became a thief, a faithless fellow, and like a wild beast.",
+          "speed": 0.9,
+          "facts": [
+            "thief_price"
+          ],
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "thief_price"
+            }
+          ]
+        },
+        {
+          "narration": "And then, what he told himself.",
+          "shots": [
+            {
+              "type": "words",
+              "kicker": "THE NEXT MORNING",
+              "text": "An earthen lamp"
             }
           ]
         },
         {
           "narration": "To-morrow, I said, you will find an earthen lamp; for a man only loses that which he has.",
-          "speed": 0.84,
+          "speed": 0.9,
           "facts": [
             "earthen_lamp"
           ],
-          "visual": {
-            "type": "quote",
-            "fact": "earthen_lamp"
-          }
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "earthen_lamp"
+            }
+          ]
         },
         {
-          "narration": "A man only loses what he has. So what do you really *have*?",
-          "visual": {
-            "type": "words",
-            "kicker": "THE STOIC QUESTION",
-            "text": "What do you really have?"
-          }
-        },
-        {
-          "narration": "But the tyrant will chain—what? The leg. He will take away—what? The neck. What then will he not chain and not take away? The will.",
-          "speed": 0.84,
-          "facts": [
-            "tyrant"
-          ],
-          "visual": {
-            "type": "quote",
-            "fact": "tyrant"
-          }
-        },
-        {
-          "narration": "A leg can be broken. A lamp can be stolen. His *choices* still belonged to him.",
+          "narration": "It isn't a claim that losing doesn't hurt. It's a count of what was never his to keep, and what was.",
           "shots": [
             {
               "type": "photo",
               "asset": "epictetus_1653",
               "zoom": [
-                1.2,
-                1.3
+                1.0,
+                1.1
               ],
               "focus": [
                 0.5,
-                0.3
-              ],
-              "move": "in"
-            },
-            {
-              "type": "photo",
-              "asset": "lamp_2c",
-              "zoom": [
-                1.2,
-                1.3
-              ],
-              "move": "right",
-              "at": "lamp"
+                0.6
+              ]
             },
             {
               "type": "words",
-              "kicker": "THE STOIC MIND",
-              "text": "Your choices are yours",
-              "at": "His"
+              "kicker": "WHAT A MAN HAS",
+              "text": "What was never his, and what was",
+              "at": "what"
             }
           ]
         },
         {
-          "narration": "Of things some are in our power, and others are not.",
-          "speed": 0.84,
+          "narration": "But the tyrant will chain—what? The leg. He will take away—what? The neck. What then will he not chain and not take away? The will.",
+          "speed": 0.88,
           "facts": [
-            "in_power"
+            "tyrant"
           ],
-          "visual": {
-            "type": "quote",
-            "fact": "in_power"
-          }
+          "shots": [
+            {
+              "type": "quote",
+              "fact": "tyrant"
+            }
+          ]
         },
         {
-          "narration": "His lessons reached an emperor. Marcus Aurelius learned from them.",
+          "narration": "From a man who walked with a limp, *the leg* was not an abstract example.",
+          "facts": [
+            "leg_story"
+          ],
+          "shots": [
+            {
+              "type": "photo",
+              "asset": "epictetus_bonnart",
+              "zoom": [
+                1.1,
+                1.0
+              ],
+              "focus": [
+                0.5,
+                0.5
+              ],
+              "move": "out"
+            }
+          ]
+        },
+        {
+          "narration": "His lessons reached an emperor. *Marcus Aurelius* learned from them.",
           "facts": [
             "influence"
           ],
-          "visual": {
-            "type": "photo",
-            "asset": "bust_munich",
-            "zoom": [
-              1.0,
-              1.1
-            ],
-            "focus": [
-              0.5,
-              0.3
-            ]
-          }
-        },
-        {
-          "narration": "So the next time something is taken from you, a job, a plan, someone's good opinion, ask his question.",
-          "visual": {
-            "type": "words",
-            "kicker": "WHEN YOU LOSE SOMETHING",
-            "text": "Ask his question"
-          }
-        },
-        {
-          "narration": "Was this ever really mine? And what can *nobody* take?",
-          "speed": 0.86,
           "shots": [
             {
-              "type": "words",
-              "kicker": "ONE",
-              "text": "Was this ever really mine?"
-            },
-            {
-              "type": "words",
-              "kicker": "TWO",
-              "text": "What can nobody take?",
-              "at": "And"
+              "type": "photo",
+              "asset": "bust_munich",
+              "zoom": [
+                1.0,
+                1.1
+              ],
+              "focus": [
+                0.5,
+                0.35
+              ]
             }
           ]
         },
         {
-          "narration": "After he died, an admirer paid a high price for his old oil lamp. As if the lamp had been the secret.",
+          "narration": "And after Epictetus died, an admirer paid a high price for his old oil lamp.",
           "facts": [
             "lamp_sold"
           ],
@@ -386,63 +377,76 @@
               "type": "photo",
               "asset": "lamp_2c_b",
               "zoom": [
-                1.15,
-                1.25
-              ],
-              "move": "left"
-            },
-            {
-              "type": "photo",
-              "asset": "epictetus",
-              "zoom": [
-                1.2,
-                1.32
+                1.0,
+                1.1
               ],
               "focus": [
                 0.5,
-                0.25
-              ],
-              "at": "As"
+                0.5
+              ]
+            },
+            {
+              "type": "words",
+              "kicker": "ACCORDING TO LUCIAN",
+              "text": "Sold to an admirer",
+              "at": "paid"
             }
           ]
         },
         {
-          "narration": "The secret was what he said the morning after someone stole his iron lamp.",
-          "speed": 0.9,
+          "narration": "As if the lamp had been the point. The point was what he wrote after his iron lamp was stolen.",
+          "speed": 0.92,
           "facts": [
-            "earthen_lamp"
+            "lamp_stolen",
+            "lamp_sold"
           ],
           "shots": [
             {
               "type": "photo",
-              "asset": "iron_lamp",
+              "asset": "epictetus",
               "zoom": [
-                1.3,
-                1.2
-              ],
-              "focus": [
-                0.5,
-                0.35
-              ],
-              "move": "out"
-            },
-            {
-              "type": "photo",
-              "asset": "iron_lamp",
-              "zoom": [
-                1.12,
+                1.1,
                 1.0
               ],
               "focus": [
                 0.5,
                 0.4
               ],
-              "move": "out",
-              "at": "someone"
+              "move": "out"
+            },
+            {
+              "type": "photo",
+              "asset": "lamp_2c",
+              "zoom": [
+                1.2,
+                1.3
+              ],
+              "focus": [
+                0.5,
+                0.45
+              ],
+              "at": "what"
+            },
+            {
+              "type": "photo",
+              "asset": "lamp_2c",
+              "zoom": [
+                1.1,
+                1.0
+              ],
+              "focus": [
+                0.5,
+                0.5
+              ],
+              "at": "iron",
+              "move": "out"
             }
           ]
         }
       ]
     }
-  ]
+  ],
+  "pronounce": {
+    "Epictetus": "Epicteetus"
+  }
 }

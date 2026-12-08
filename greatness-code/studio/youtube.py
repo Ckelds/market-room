@@ -127,6 +127,10 @@ def set_visibility(video_id: str, privacy: str = "public", publish_at: str | Non
     yt = _service()
     current = yt.videos().list(part="status", id=video_id).execute()["items"][0]["status"]
     current["privacyStatus"] = "private" if publish_at else privacy
+    # videos.list never returns containsSyntheticMedia: writing the status back without it silently removes the AI
+    # disclosure (found by The History of Greatness, Dec 2026). Always send it from the channel config.
+    from .channel import cfg
+    current["containsSyntheticMedia"] = cfg().get("youtube", {}).get("contains_synthetic_media", True)
     if publish_at:
         current["publishAt"] = publish_at
     yt.videos().update(part="status", body={"id": video_id, "status": current}).execute()

@@ -14,7 +14,7 @@ C = [
     ("tesla_sarony", "Nikola Tesla by Sarony c1898.jpg", "c. 1898", "New York", "Nikola Tesla holding a wirelessly lit lamp, photographed by Napoleon Sarony"),
     ("tesla_young", "Nikola Tesla (1890).jpg", "c. 1890", "", "Nikola Tesla"),
     ("tesla_1895", "Nikola Tesla by Sarony - Seifer archives.jpeg", "c. 1895", "New York", "Nikola Tesla, photographed by Napoleon Sarony"),
-    ("colorado", "Nikola Tesla, with his equipment EDIT.jpg", "1899", "Colorado Springs",
+    ("colorado", "Nikola Tesla, with his equipment Wellcome M0014782.jpg", "1899", "Colorado Springs",
      "Multiple-exposure photograph of Tesla in his laboratory"),
     ("edison_works", "Edison machine works goerck street new york 1881.jpg", "1881", "Goerck Street, New York",
      "The Edison Machine Works"),
@@ -24,6 +24,8 @@ C = [
     ("wardenclyffe_full", "Wardenclyffe Tower full view.jpg", "1904", "Shoreham, Long Island", "Wardenclyffe Tower"),
     ("patent_1900", "US Patent 645576 Nikola Tesla 1897 System of transmission of electrical energy.png", "filed 1897",
      "", "Tesla's patent drawing: system of transmission of electrical energy"),
+    ("ee_1919", "Electrical Experimenter - 1919.02 - Cover.png", "February 1919", "",
+     "The Electrical Experimenter, February 1919, the issue that began Tesla's \"My Inventions\""),
 ]
 
 if __name__ == "__main__":

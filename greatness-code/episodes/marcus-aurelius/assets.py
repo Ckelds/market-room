@@ -27,6 +27,9 @@ C = [
      "Epictetus, frontispiece of an edition of his Enchiridion"),
     ("aureus", "Marcus Aurelius, aureus, AD 174, RIC III 295.jpg", "AD 174", "",
      "Gold coin (aureus) of Marcus Aurelius"),
+    ("gataker_1697", "Minerva en Ceres met afbeelding van mensen werkend op het land Titelpagina voor Thomas Gataker, "
+     "Marci Antonini imperatoris de rebus suis, sive de eis qae ad se pertinere censebat, 1697, RP-P-1982-1171.jpg",
+     "1697", "Rijksmuseum, Amsterdam", "Title page of Thomas Gataker's edition of the Meditations"),
 ]
 
 if __name__ == "__main__":
