@@ -51,7 +51,7 @@ add the change log line here. Never ask another session to upload, publish, push
 | The Human Experiment | The-Human-Experiment (PUBLIC for now) | **new channel (owner's production guide, 7 Dec 2026):** evidence-led psychology and behavioral science; Shorts 120-150 s (90-175), documentaries 8-15 min (under 15:00: channel cannot be phone-verified); navy/teal/violet; claim-level research ledger, fail-closed rights registry, licensed stock + labelled synthetic reconstructions + original diagrams. Guide, prompt and moodboards in shorts-studio `docs/human-experiment/`. Split with The Greatness Code decided by the owner (7 Dec): studies and experiments here, philosophy and historical example there; shared topic register `docs/topic-register.md` (shorts-studio). Same quality rules as every channel from day one. | phase 0 audit and plan, then pilot "Why Humans Follow the Crowd" (Short + documentary); nothing uploaded | Kokoro (to choose) | private, owner approves each |
 | Ember & Moss | red-pandas (local only, no GitHub repo) | AI 3D Shorts (Veo) | paused by the owner | none (no dialogue) | scheduled with a review window |
 
-**Voice register (3-month plan: no two channels share a voice).** Market Rewind and Greatness configs: af_bella, af_heart, am_adam, am_eric, am_michael, bm_george; Money Twins: bm_fable; The Greatness Code: blend am_fenrir 0.5 + am_onyx 0.5; The Human Experiment: blend af_sarah 0.6 + bf_emma 0.4 at speed 0.95. A channel that takes a voice adds it here via the Studio session.
+**Voice register (3-month plan: one voice per channel, no channel uses another's; corrected 8 Dec after the AI-slop audit).** Deep Dive: af_heart. Odd Footnotes: af_bella. The History of Greatness: am_michael (speed 0.92). The Greatness Code: blend am_fenrir 0.5 + am_onyx 0.5. The Human Experiment: blend af_sarah 0.6 + bf_emma 0.4 (speed 0.95). Market Rewind: TO FIX: today six voices across its formats (af_bella, af_heart, am_adam, am_eric, am_michael, bm_george); it moves to one channel voice not used above (e.g. am_adam, am_eric or bm_george). Money Twins: TO FIX: its config uses am_michael (Greatness'); it moves to a narrator not used above (e.g. bm_fable) and, for the twins' quoted lines, two more unused voices. A channel that takes a voice adds it here via the Studio session.
 
 Owner's voice decision (Dec 2026): stay with Kokoro `af_heart`-quality voices; ElevenLabs was tested (same passage,
 George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secret on the cloud environment
@@ -95,6 +95,36 @@ George, v2 and v3) and not taken. The ElevenLabs key sits only as a network secr
   that a site refuses.
 - Commits: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`, with the session's attribution
   lines; no model names in repo files.
+
+- **Against AI slop: the seven studio rules** (owner, 2026-12-08, after the AI-slop audit `docs/ai-slop-audit-2026-12-08.md`,
+  every channel). The audit found no classic slop (facts and sources are good) but one template per channel and checks that
+  find problems without stopping them. YouTube reads exactly that as mass-produced.
+  1. **Checks block (fail closed).** Any open HIGH finding (critic, fact check, combined review, layout or visual check)
+     stops the upload on every run, manual or scheduled. A review that crashes, is skipped or times out counts as failed.
+     A rewrite is reviewed again; a saved script is reviewed again before it is reused. A critic must be able to give
+     HIGH. Pacing and variety rules (holds, repeated place, stage share) are blocking, not warnings; fix only the scenes
+     that break them.
+  2. **Originality on structure, not only words.** Compare each new video with the last 10 of the same channel on
+     premise and angle, cold-open shape, chapter sequence, ending image, music cues and title shape (plus overlapping
+     source URLs). Mask numbers, names and dates before comparing. A repeated premise or structure blocks. The history
+     file is merged, never overwritten, and kept somewhere that does not expire.
+  3. **No template lines in any prompt.** Never: "This is the story of", a stack of two or more questions in the cold
+     open, "did not live to see what came next", "And so can you", "Master your…", second-person advice or lesson
+     cards, a rule that every chapter ends on a question, an obligatory "where it stands" chapter, earlier videos fed
+     in as style examples, or fixed example gags. Each channel keeps a cliché list in code that blocks them, plus the
+     usual AI tells ("let's dive in", "buckle up", "here's the thing", "game-changer", "the answer might surprise you").
+  4. **A sound of its own.** One voice per channel (the voice register above), different from every other channel.
+     Music chosen for the mood of the scene, not the most-used Creative Commons tracks; vary tracks and their offsets
+     per video. No identical whoosh on every cut: vary or drop transition sounds. Loudness to a target, not only peak.
+  5. **The picture fits time and place.** Costumes, props, places, habits and prices belong to the period told. Every
+     archive photo carries a date from its own time or says "date unknown" (never a scan or upload date). Anything the
+     voice names must exist as a drawing, photo or asset, checked in code before the voice-over. No full-screen photo
+     below 1080 px on the short side.
+  6. **Shorts give a payoff, not a teaser.** Checked in code: the last line answers what the Short opened with, and the
+     title is a hook, not a chapter label. No slogan cards as endings.
+  7. **Disclosure from the real content.** Description and disclosure are built from the assets and process the video
+     actually used: AI images only when there are some; no model or vendor names; "reviewed by a human" only when a
+     person has ticked that video's checklist.
 
 ## 3-month plan: focus on the channels that work (owner, 7 Dec 2026 to 7 Mar 2027)
 
@@ -295,3 +325,4 @@ the Studio session reports it in the daily review and in a monthly summary on 7 
 - 2026-12-07 The Greatness Code: the owner's 3-month plan in greatness-code/PLAN.md (after the pilot is approved: at most 1 Short a day and 1 long video a week until 7 Mar 2027); own narrator voice: Kokoro blend `am_fenrir:0.5+am_onyx:0.5`, used by no other channel (replaces the am_michael blend). Only in market-room/greatness-code.
 - 2026-12-07 Voice register added under Channels (no two channels share a Kokoro voice). Deep Dive 3-month pace on its branch (8309c1a, main after the owner's OK there): long episodes odd dates until 6 Jan 2027, then Mon and Thu 05:23 UTC; a HIGH finding in the combined review stops the upload; deep-dive-stats has yt-analytics.readonly. Planlægger told about the slot change from 7 Jan.
 - 2026-12-07 The Human Experiment: own voice af_sarah 0.6 + bf_emma 0.4 (speed 0.95; its pilot had used af_heart + af_bella, both taken, re-voiced before any upload). Built in from day one: years, Voice & Delivery `speakable()`, money check, names (pronounce + shared SAY_AS + Whisper check), STORY gate (Short holds flag-only until 14 Dec), no shake, one combined review (`studio/review.py`, ported from odd-footnotes; upload refuses without it or with open high findings), originality gate. Budget figures kept out of the public repo.
+- 2026-12-08 AI-slop audit of all channels (`docs/ai-slop-audit-2026-12-08.md`, Danish, for the owner): no classic slop, but one template per channel and checks that warn instead of block. Owner approved the **seven studio rules** (Rules for every channel) and sending each channel its fixes. Voice register corrected: Market Rewind (six voices, three of them other channels') and Money Twins (am_michael, Greatness') must move to their own. Held for fixes: Odd Footnotes Emperor Norton, Greatness Goddard (fixed in 2da9d76, re-rendering), Deep Dive One Piece (two private copies), Money Twins first long video. TODO every channel session: implement rules 1-7 and its own fixes, then a change-log line.
