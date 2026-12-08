@@ -25,7 +25,7 @@ C = [
     ("patent_1900", "US Patent 645576 Nikola Tesla 1897 System of transmission of electrical energy.png", "filed 1897",
      "", "Tesla's patent drawing: system of transmission of electrical energy"),
     ("ee_1919", "Electrical Experimenter - 1919.02 - Cover.png", "February 1919", "",
-     "The Electrical Experimenter, February 1919, the issue that began Tesla's \"My Inventions\""),
+     "The Electrical Experimenter, the issue that began Tesla's \"My Inventions\""),
 ]
 
 if __name__ == "__main__":
